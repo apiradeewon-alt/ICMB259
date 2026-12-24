@@ -59,7 +59,7 @@
 
 <section id="v-assess" hidden>
   <div class="agrid">
-    <a href="#assess-exam"><b>30%</b><span>Final exam</span></a><a href="#assess-project"><b>30%</b><span>Group project</span></a><a href="#assess-midterm"><b>20%</b><span>Midterm trend video</span></a><a href="#assess-inclass"><b>20%</b><span>Group work 15 · Reflection 5</span></a>
+    <a href="#assess-exam"><b>30%</b><span>Final exam</span></a><a href="#assess-project"><b>30%</b><span>Group project</span></a><a href="#assess-midterm"><b>20%</b><span>Midterm trend video</span></a><a href="#assess-inclass"><b>20%</b><span>Group work 15 · Weekly notes 5</span></a>
   </div>
 
   <div class="panel" style="margin-bottom:18px">
@@ -73,6 +73,7 @@
       <div><b>The plan</b>Current price, place and promotion; the challenges and opportunities</div>
     </div>
     <p style="margin:0 0 6px">Pick out specific numbers from the case — growth, prices, consumer behaviour — and use them in each answer.</p>
+    <p style="margin:0 0 6px"><b>You can bring one cheat sheet:</b> one sheet of paper, both sides, handwritten or typed. You start it in week 10 from your weekly notes.</p>
     <a class="go" href="week-10.html#session-10-2-case">Practise with a mock case →</a><a class="go" href="week-10.html#session-10-1-watch">Nine weeks on one page →</a><a class="go" href="#assess-case">How to read a case →</a>
   </div>
 
@@ -155,8 +156,15 @@
 
   <div class="panel" style="margin-bottom:18px">
     <p class="ey">Weeks 1–9 · Individual · 5%</p>
-    <h2>Weekly check-in and reflection</h2>
-    <p style="margin:0">At the end of each week's session 2 page: three quick questions on the week's ideas and one short reflection, in a Google Form. About 5 minutes each week. Sign in with Google; one response per person. No check-in in week 10.</p>
+    <h2>My weekly note</h2>
+    <p style="margin:0">One short note a week, 100–150 words in a Google Form. The link is at the end of each week's session 2 page.</p>
+    <div class="four">
+      <div><b>1 · Three ideas to keep</b>In your own words, one line each</div>
+      <div><b>2 · My example</b>Something you saw, bought or used, not an example from class</div>
+      <div><b>3 · Easy to mix up</b>Two ideas you could confuse, and how you tell them apart</div>
+    </div>
+    <p style="margin:0 0 6px"><b>How it's marked:</b> all three parts, on time. English isn't graded. No note in week 10.</p>
+    <p style="margin:0"><b>Keep your notes.</b> In week 10 you turn them into your exam cheat sheet. The warm-up quizzes and practice games are optional and not graded.</p>
   </div>
 
   <div class="panel" style="margin-bottom:18px">
@@ -176,7 +184,7 @@
     <div class="steps4">
       <div><span>1</span><b>Before class</b>Open the week and the session. Do the <i>Before class</i> task if there is one, then watch the short videos. Check yourself with the <i>At a glance</i> summary beside each video.</div>
       <div><span>2</span><b>In class</b>Follow along under <i>In class</i>: three parts, each a short idea and an activity. Labels tell you the format — Discuss, Writing · group slide, Presentation, Hands-on.</div>
-      <div><span>3</span><b>After class</b>Under <i>Review after class</i>: read the key takeaways and play the review games — tap an answer to see why it's right or wrong. In session 2, do the weekly check-in form.</div>
+      <div><span>3</span><b>After class</b>Under <i>Review after class</i>: read the key takeaways. In session 2, write your <i>weekly note</i>: it's the only thing to submit. The practice games are optional.</div>
       <div><span>4</span><b>Before the exam</b>Week 10 has all nine weeks on one page and a mock exam case with six questions. Try each question before you open its guide.</div>
     </div>
     <h4>Finding your way</h4>
@@ -189,7 +197,7 @@
     </ul>
     <h4>Good to know</h4>
     <ul class="rm">
-      <li>Submit work in <b>Google Classroom</b>, not on this site. The check-in forms ask you to sign in with Google.</li>
+      <li>Submit work in <b>Google Classroom</b>, not on this site. The weekly note forms ask you to sign in with Google.</li>
       <li>Videos marked <i>coming soon</i> will be added before that class.</li>
       <li>Cases and examples change every term; the concepts in the videos don't.</li>
       <li>On your phone, add this site to your home screen to open it like an app.</li>
@@ -263,7 +271,7 @@ const C=[
 ].map(([s,t,u,w,why])=>({s,t,u,w,why}));
 
 const CLO=[["CLO1","Describe and discuss key terms and frameworks in marketing."],["CLO2","Discuss the role that marketing plays in the organization and the economy."],["CLO3","Describe steps in the marketing process/marketing strategy and the effect of the marketing environment.","LO3.1 identify business opportunities/problems · LO3.2 propose new, practical ideas"],["CLO4","Demonstrate knowledge of consumer behavior and the consumer buying decision process."],["CLO5","Demonstrate knowledge of marketing mix elements and their role in the marketing plan.","LO5.1 demonstrate knowledge of main business functions and organizational management"],["CLO6","Demonstrate practical understanding of marketing concepts and strategic planning through project and group work."]];
-const GRADE=[["Group project (final presentation, week 12)",30],["Final exam: new-product case, STP and 4Ps",30],["Consumer in the Wild trend video",20],["In-class group work and presentations",15],["Weekly reflection in Google Forms (weeks 1–9)",5]];
+const GRADE=[["Group project (final presentation, week 12)",30],["Final exam: new-product case, STP and 4Ps",30],["Consumer in the Wild trend video",20],["In-class group work and presentations",15],["Weekly notes in Google Forms (weeks 1–9)",5]];
 
 /* ---------- helpers ---------- */
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
@@ -302,7 +310,7 @@ function renderCases(){
 }
 
 /* ---------- assessment accordion ---------- */
-(function(){const box=$("#v-assess");if(!box)return;const ids={"Final exam":"exam","How to read a case":"case","Consumer in the Wild":"midterm","Group project":"project","In-class assignments":"inclass","Presentations":"pres","Weekly check-in":"checkin","Participation":"part"};
+(function(){const box=$("#v-assess");if(!box)return;const ids={"Final exam":"exam","How to read a case":"case","Consumer in the Wild":"midterm","Group project":"project","In-class assignments":"inclass","Presentations":"pres","My weekly note":"checkin","Participation":"part"};
   [...box.querySelectorAll(":scope>.panel")].forEach((p,i)=>{const ey=p.querySelector(":scope>.ey"),h=p.querySelector(":scope>h2");if(!h)return;
     const d=document.createElement("details");d.className="card acard";if(i===0)d.open=true;
     const key=Object.keys(ids).find(k=>h.textContent.startsWith(k));if(key)d.id="assess-"+ids[key];
@@ -338,7 +346,7 @@ renderWeeks();renderCases();show();addEventListener("hashchange",show);
   function draw(){const d=Q.read(),ws=Object.keys(N).map(Number).sort((a,b)=>a-b),
       r=ws.map(w=>{const v=Object.values(d[w]||{});return {w,n:N[w],ok:v.filter(x=>x).length,bad:v.filter(x=>!x).length}}),
       ok=r.reduce((a,x)=>a+x.ok,0),bad=r.reduce((a,x)=>a+x.bad,0),G=10,full=r.filter(x=>x.ok>=G).length;
-    if(!ok&&!bad){box.innerHTML=`<div class="phead"><div><h2>My progress</h2><p>Play the warm-up quizzes and review games in any week. Get 10 right in a week to fill its bar.</p></div></div>`;return}
+    if(!ok&&!bad){box.innerHTML=`<div class="phead"><div><h2>My progress</h2><p>Optional practice, not graded. Warm-up quizzes and practice games both count: get 10 right in a week to fill its bar.</p></div></div>`;return}
     box.innerHTML=`<div class="phead"><div><h2>My progress</h2><p>${full?`<b>${full} ${full==1?"week":"weeks"} filled.</b> `:""}Get 10 right in a week to fill its bar.</p></div><div class="pbtns">${bad?`<button type="button" class="btn-p" data-pr="miss">Practise ${Math.min(bad,10)} you missed</button>`:""}<button type="button" class="btn-s" data-pr="mix">10 mixed questions</button></div></div>
      <div class="pbars">${r.map(x=>`<a href="week-${x.w}.html" class="${x.ok>=G?"pdone":""}" aria-label="Week ${x.w}: ${x.ok} right, goal ${G}"><i><u style="height:${Math.min(x.ok/G,1)*100}%"></u></i><b>${x.w}</b><small>${x.ok>=G?"Done":x.ok?x.ok+"/"+G:"–"}</small></a>`).join("")}</div>${PLAY}
      <p class="pnote">Saved on this device only. It isn’t graded and your instructor can’t see it. <button type="button" class="plink" data-pr="clear">Clear my progress</button></p>`}
