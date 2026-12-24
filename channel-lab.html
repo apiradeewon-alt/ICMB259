@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ICMB259 Channel lab</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="pro.css">
+<link rel="stylesheet" href="lab.css">
+<style>
+.lensel{display:flex;gap:6px;flex-wrap:wrap}
+.lensel .btn[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.wf{display:flex;height:38px;border-radius:10px;overflow:hidden;margin-top:14px;border:1px solid var(--line)}
+.wf div{display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600;color:#fff;white-space:nowrap;overflow:hidden;min-width:2px;transition:flex-basis .2s}
+.wfl{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:8px;font-size:12.5px;color:var(--ink2)}
+.wfl i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+table.ct{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:12px}
+table.ct th{text-align:left;font-size:11.5px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--mute);padding:6px 8px;border-bottom:1px solid var(--line)}
+table.ct td{padding:8px;border-bottom:1px solid var(--line)}
+table.ct td:not(:first-child),table.ct th:not(:first-child){text-align:right}
+.chain{display:flex;flex-wrap:wrap;align-items:center;gap:4px;padding:14px 16px 6px}
+.chain .node{background:var(--soft);border-radius:10px;padding:6px 10px;font-size:12.5px;font-weight:600;text-align:center;line-height:1.25}
+.chain .node small{display:block;font-weight:500;color:var(--mute);font-size:11px}
+.chain .node.mk{background:#0E3B2E;color:#fff}.chain .node.mk small{color:#C6F24E}
+.chain .ar{color:var(--mute);font-size:14px}
+.ovt{padding:0 16px 14px}
+.ovt h3{margin:0 0 2px;font:600 16px "Inter Tight",sans-serif}.ovt p{margin:0;font-size:13px;color:var(--mute)}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.vs>div{border:1px solid var(--line);border-radius:14px;padding:12px}
+.vs h4{margin:0 0 6px;font-size:13px;color:var(--mute);font-weight:600}
+.vs b{display:block;font:600 24px "Inter Tight",sans-serif}
+.vs span{font-size:12.5px;color:var(--ink2)}
+.vs .win{border-color:var(--ok);background:var(--okS)}
+svg.net{width:100%;height:auto;display:block;margin-top:10px;color:var(--ink)}
+.q4{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+select{font:inherit;font-size:14.5px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;min-height:44px;padding:0 10px;width:100%}
+@media(max-width:520px){.q4{grid-template-columns:minmax(0,1fr)}.vs b{font-size:20px}table.ct{font-size:12.5px}}
+</style>
+</head>
+<body class="lab">
+<header class="wtop">
+  <a class="iconbtn" href="week-8.html" onclick="if(document.referrer&&new URL(document.referrer).origin===location.origin&&history.length>1){history.back();return false}" aria-label="Back"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></a>
+  <b>Channel lab</b>
+  <span></span>
+</header>
+
+<div class="mbar" aria-label="Channel summary">
+  <div class="row"><div class="big" style="font-size:22px;min-width:0;flex:1" id="mtop">–</div></div>
+  <div class="dots" id="dots"></div>
+</div>
+
+<div class="lhero">
+  <p class="eyebrow">Week 8 · Place</p>
+  <h1>Channel lab</h1>
+  <p class="sub">Follow one product from the maker to the shopper: who takes what share of the price, whether selling direct really pays, why middlemen exist, and how many outlets you need. All numbers are examples — real margins vary by category and retailer, so replace them with what you find.</p>
+  <ol class="how3"><li><b>1</b>Build the chain</li><li><b>2</b>Compare with selling direct</li><li><b>3</b>Choose your coverage</li></ol>
+</div>
+
+<main class="labgrid">
+<div class="col-in">
+
+  <details class="card lstep" open id="s1">
+    <summary><span class="lnum">1</span><span><h2>Product and price</h2><span class="res" id="r1"></span></span><span></span><svg class="lchev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <div class="lbody">
+      <p class="lead">What the shopper pays on the shelf, and what one unit costs the maker to produce.</p>
+      <div class="fields">
+        <label class="fld">Product<div class="ig"><input id="prod" type="text" value="Bottled green tea, 500 ml"></div></label>
+        <label class="fld">Shelf price<div class="ig"><i>฿</i><input id="shelf" type="number" inputmode="decimal" min="1" step="0.5" value="20"></div></label>
+        <label class="fld">Maker's cost per unit<div class="ig"><i>฿</i><input id="cost" type="number" inputmode="decimal" min="0" step="0.5" value="7"></div><small>Making, packing and shipping to the first buyer</small></label>
+      </div>
+    </div>
+  </details>
+
+  <details class="card lstep" open id="s2">
+    <summary><span class="lnum">2</span><span><h2>The chain · who takes what</h2><span class="res" id="r2"></span></span><span id="b2"></span><svg class="lchev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <div class="lbody">
+      <p class="lead">Pick the channel length. Each middleman keeps a margin: a share of the price it sells at. Work backwards from the shelf to see what the maker receives.</p>
+      <div class="lensel" id="lenbtn">
+        <button class="btn sm" type="button" data-l="0">0 · Direct</button>
+        <button class="btn sm" type="button" data-l="1">1 · Retailer</button>
+        <button class="btn sm" type="button" data-l="2">2 · + Wholesaler</button>
+        <button class="btn sm" type="button" data-l="3">3 · + Distributor</button>
+      </div>
+      <input type="hidden" id="len" value="2">
+      <div class="fields" style="margin-top:12px">
+        <label class="fld" id="f_ret">Retailer's margin<div class="ig"><input id="m_ret" type="number" inputmode="decimal" min="0" max="80" step="1" value="22"><em>% of its price</em></div></label>
+        <label class="fld" id="f_whs">Wholesaler's margin<div class="ig"><input id="m_whs" type="number" inputmode="decimal" min="0" max="80" step="1" value="8"><em>% of its price</em></div></label>
+        <label class="fld" id="f_dis">Distributor's margin<div class="ig"><input id="m_dis" type="number" inputmode="decimal" min="0" max="80" step="1" value="6"><em>% of its price</em></div></label>
+      </div>
+      <div class="kpi"><b id="k2">–</b><span id="k2s"></span></div>
+      <div class="wf" id="wf" aria-hidden="true"></div>
+      <div class="wfl" id="wfl"></div>
+      <table class="ct" id="ct"></table>
+      <div class="note" id="v2"></div>
+      <details class="how"><summary>How this is worked out</summary><p>Each member's margin is a share of the price it sells at. A retailer with a 22% margin selling at ฿20 buys at ฿20 × (1 − 0.22) = ฿15.60. The wholesaler sells at ฿15.60, so with an 8% margin it buys at ฿14.35 — which is what the maker receives. Taxes are left out to keep it simple.</p></details>
+    </div>
+  </details>
+
+  <details class="card lstep" open id="s3">
+    <summary><span class="lnum">3</span><span><h2>Sell direct instead?</h2><span class="res" id="r3"></span></span><span id="b3"></span><svg class="lchev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <div class="lbody">
+      <p class="lead">Cut out the middlemen and you keep the whole price — but you take over their work: storing, packing, delivering, promoting, taking payment. You can cut out a middleman, not the work it did.</p>
+      <div class="grp">Selling online yourself, at the same shelf price</div>
+      <div class="fields">
+        <label class="fld">Platform and payment fees<div class="ig"><input id="d_fee" type="number" inputmode="decimal" min="0" max="60" step="0.5" value="10"><em>% of sales</em></div></label>
+        <label class="fld">Packing and delivery<div class="ig"><i>฿</i><input id="d_ship" type="number" inputmode="decimal" min="0" step="1" value="40"><em>per order</em></div></label>
+        <label class="fld">Ads to win each order<div class="ig"><i>฿</i><input id="d_ads" type="number" inputmode="decimal" min="0" step="1" value="30"><em>per order</em></div></label>
+        <label class="fld">Units in an average order<div class="ig"><input id="d_units" type="number" inputmode="decimal" min="1" step="1" value="12"><em>units</em></div></label>
+      </div>
+      <div class="grp">Units a month you could sell</div>
+      <div class="fields">
+        <label class="fld">Through the chain<div class="ig"><input id="u_ind" type="number" inputmode="numeric" min="0" step="100" value="20000"><em>units</em></div></label>
+        <label class="fld">Direct<div class="ig"><input id="u_dir" type="number" inputmode="numeric" min="0" step="100" value="2000"><em>units</em></div></label>
+      </div>
+      <div class="vs" id="vs"></div>
+      <div class="note" id="v3"></div>
+    </div>
+  </details>
+
+  <details class="card lstep" open id="s4">
+    <summary><span class="lnum">4</span><span><h2>Why middlemen exist</h2><span class="res" id="r4"></span></span><span id="b4"></span><svg class="lchev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <div class="lbody">
+      <p class="lead">Every maker dealing with every customer means a lot of contacts. A middleman in between cuts them down.</p>
+      <div class="fields">
+        <label class="fld">Makers<div class="ig"><input id="c_m" type="number" inputmode="numeric" min="1" max="50" step="1" value="3"></div></label>
+        <label class="fld">Customers<div class="ig"><input id="c_c" type="number" inputmode="numeric" min="1" max="500" step="1" value="5"></div></label>
+        <label class="fld">Middlemen<div class="ig"><input id="c_i" type="number" inputmode="numeric" min="1" max="20" step="1" value="1"></div></label>
+      </div>
+      <div class="kpi"><b id="k4">–</b><span>contacts</span></div>
+      <svg class="net" id="net" viewBox="0 0 600 220" role="img" aria-label="Contacts with and without a middleman"></svg>
+      <div class="note" id="v4"></div>
+    </div>
+  </details>
+
+  <details class="card lstep" open id="s5">
+    <summary><span class="lnum">5</span><span><h2>Coverage · how many outlets?</h2><span class="res" id="r5"></span></span><span id="b5"></span><svg class="lchev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <div class="lbody">
+      <p class="lead">Describe how people buy your product. The lab suggests a coverage level — then you choose, and explain if you differ.</p>
+      <div class="q4">
+        <label class="fld">How often do people buy it?<select id="q_f"><option value="0">Often, without much thought</option><option value="1">Now and then, after comparing</option><option value="2">Rarely, with a lot of thought</option></select></label>
+        <label class="fld">Price<select id="q_p"><option value="0">Low</option><option value="1">Medium</option><option value="2">High</option></select></label>
+        <label class="fld">Advice or service needed when buying<select id="q_a"><option value="0">Little</option><option value="1">Some</option><option value="2">A lot</option></select></label>
+        <label class="fld">How much control of the brand's image matters<select id="q_c"><option value="0">Not much</option><option value="1">Matters</option><option value="2">Critical</option></select></label>
+      </div>
+      <label class="fld" style="margin-top:12px">Your choice<select id="choice"><option value="">Choose…</option><option value="0">Intensive — as many outlets as possible</option><option value="1">Selective — some chosen outlets</option><option value="2">Exclusive — one or a few per area</option></select></label>
+      <div class="note" id="v5"></div>
+    </div>
+  </details>
+</div>
+
+<aside class="col-out" aria-label="Results">
+  <div class="card" style="padding:0">
+    <div class="chain" id="chain"></div>
+    <div class="ovt"><h3 id="ovh">–</h3><p id="ovp"></p></div>
+  </div>
+  <div class="card lenses" id="lenses"></div>
+  <div class="acts"><button class="btn pri" id="copy" type="button"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Copy summary</button><button class="btn" id="reset" type="button">Reset example</button></div>
+  <p class="meta" style="margin:0;font-size:12px">Your entries are saved on this device only.</p>
+</aside>
+</main>
+<footer>ICMB259 Principles of Marketing · Mahidol University International College</footer>
+
+<script>
+(function(){
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const KEY="icmb-chanlab-v1";
+const ids=["prod","shelf","cost","len","m_ret","m_whs","m_dis","d_fee","d_ship","d_ads","d_units","u_ind","u_dir","c_m","c_c","c_i","q_f","q_p","q_a","q_c","choice"];
+const defaults={};ids.forEach(i=>defaults[i]=$("#"+i).value);
+try{const s=JSON.parse(localStorage.getItem(KEY)||"{}");ids.forEach(i=>{if(s[i]!==undefined)$("#"+i).value=s[i]})}catch(e){}
+const save=()=>{try{const s={};ids.forEach(i=>s[i]=$("#"+i).value);localStorage.setItem(KEY,JSON.stringify(s))}catch(e){}};
+const n=id=>{const v=parseFloat($("#"+id).value);return isFinite(v)?v:0};
+const B=v=>(v<0?"−฿":"฿")+(Math.round(Math.abs(v)*100)/100).toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2});
+const B0=v=>(v<0?"−฿":"฿")+Math.round(Math.abs(v)).toLocaleString("en-US");
+const P=v=>(Math.round(v*10)/10).toLocaleString("en-US")+"%";
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const ICON={ok:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>',warn:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 7v6M12 17h.01"/></svg>',bad:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M7 7l10 10M17 7L7 17"/></svg>',none:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M7 12h10"/></svg>',info:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>'};
+const pill=(s,t)=>`<span class="st ${s}">${ICON[s]}${t}</span>`;
+const note=(id,s,h)=>{const e=$(id);e.className="note"+(s&&s!=="none"?" "+s:"");e.innerHTML=ICON[!s||s==="none"?"info":s]+`<span>${h}</span>`};
+const MEM=[["Retailer","m_ret","#D08A2B"],["Wholesaler","m_whs","#3D6FB6"],["Distributor","m_dis","#A04F8F"]];
+const INT=["Intensive","Selective","Exclusive"];
+
+function update(){
+  const shelf=Math.max(0.01,n("shelf")),cost=n("cost"),L=Math.max(0,Math.min(3,Math.round(n("len"))));
+  $$("#lenbtn .btn").forEach(b=>b.setAttribute("aria-pressed",String(+b.dataset.l===L)));
+  ["f_ret","f_whs","f_dis"].forEach((f,i)=>$("#"+f).style.display=i<L?"":"none");
+  $("#r1").textContent=`${$("#prod").value} · ${B(shelf)} on the shelf · costs ${B(cost)} to make`;
+
+  // chain backwards from shelf
+  const rows=[];let sell=shelf;
+  for(let i=0;i<L;i++){const m=Math.min(.95,n(MEM[i][1])/100),buy=sell*(1-m);rows.push({name:MEM[i][0],col:MEM[i][2],sell,buy,keep:sell-buy,m});sell=buy}
+  const makerGets=sell,makerProfit=makerGets-cost,share=makerGets/shelf;
+  // waterfall: maker cost, maker profit, then members from first (closest to maker) to retailer
+  const ep=Math.abs(makerProfit)<0.005,segs=(makerProfit<0&&!ep?[["Maker receives (less than cost)",makerGets,"#B3473B"]]:[["Covers maker's cost",Math.min(cost,makerGets),"#5D6862"],["Maker's profit",Math.max(0,makerProfit),"#0E3B2E"]]).concat(rows.slice().reverse().map(r=>[r.name,r.keep,r.col]));
+  $("#wf").innerHTML=segs.filter(s=>s[1]>0).map(s=>`<div style="flex:0 0 ${s[1]/shelf*100}%;background:${s[2]}" title="${s[0]} ${B(s[1])}">${s[1]/shelf>.09?B(s[1]):""}</div>`).join("");
+  $("#wfl").innerHTML=segs.filter(s=>s[1]>0||s[0]==="Maker's profit").map(s=>`<span><i style="background:${s[2]}"></i>${s[0]} ${B(s[1])} · ${P(s[1]/shelf*100)}</span>`).join("")+`<span style="flex-basis:100%"><b>Maker: ${B(makerGets)} received − ${B(cost)} cost = ${ep?"break-even (no profit)":makerProfit>0?B(makerProfit)+" profit":B(-makerProfit)+" loss"}</b></span>`;
+  $("#ct").innerHTML=`<tr><th>Member</th><th>Buys at</th><th>Sells at</th><th>Keeps</th></tr>`+
+    `<tr><td><b>Maker</b></td><td>${B(cost)} cost</td><td>${B(makerGets)}</td><td>${B(makerProfit)}</td></tr>`+
+    rows.slice().reverse().map(r=>`<tr><td>${r.name}</td><td>${B(r.buy)}</td><td>${B(r.sell)}</td><td>${B(r.keep)} (${P(r.m*100)})</td></tr>`).join("");
+  $("#k2").textContent=B(makerGets);$("#k2s").textContent=`of every ${B(shelf)} reaches the maker (${P(share*100)})`;
+  let s2;
+  if(ep){s2="warn";note("#v2","warn",`The maker just breaks even: ${B(makerGets)} in, ${B(cost)} out, nothing left to invest. Raise the shelf price, cut the cost, shorten the chain, or find partners who'll take less.`)}
+  else if(makerProfit<0){s2="bad";note("#v2","bad",`The maker loses ${B(-makerProfit)} on every unit. Raise the shelf price, cut the cost, shorten the chain, or find partners who'll take less.`)}
+  else if(L===0){s2="ok";note("#v2","ok",`Selling direct, the maker keeps the full ${B(shelf)} — but must do every job a middleman would. See step 3 for what that costs.`)}
+  else{s2="ok";note("#v2","ok",`Middlemen keep ${B(shelf-makerGets)} of each unit (${P((1-share)*100)}). That's the price of their work: stocking, delivering, selling and taking the risk. The maker earns ${B(makerProfit)} a unit.`)}
+  $("#r2").textContent=L===0?"Direct · maker keeps the full price":`${L} level${L>1?"s":""} · maker receives ${B(makerGets)} (${P(share*100)})`;
+  $("#b2").innerHTML=pill(s2,s2==="ok"?`${P(share*100)} to maker`:s2==="warn"?"Breaks even":"Loses money");
+
+  // direct
+  const fee=n("d_fee")/100,units=Math.max(1,n("d_units")),perOrder=n("d_ship")+n("d_ads");
+  const dirUnit=shelf*(1-fee)-cost-perOrder/units;
+  const indUnit=L===0?null:makerProfit, uI=n("u_ind"),uD=n("u_dir");
+  const mI=indUnit==null?null:indUnit*uI, mD=dirUnit*uD;
+  const better=indUnit==null?"dir":(mD>mI?"dir":"ind");
+  $("#vs").innerHTML=`<div class="${better==="ind"?"win":""}"><h4>Through the chain${L===0?" (pick 1–3 levels)":""}</h4><b>${indUnit==null?"—":B(indUnit)}</b><span>a unit · ${indUnit==null?"":B0(mI)+" a month"}</span></div><div class="${better==="dir"?"win":""}"><h4>Direct online</h4><b>${B(dirUnit)}</b><span>a unit · ${B0(mD)} a month</span></div>`;
+  let s3;
+  if(indUnit==null){s3="none";note("#v3","none","Choose a channel with at least one middleman in step 2 to compare.")}
+  else if(dirUnit<=0){s3="bad";note("#v3","bad",`Selling direct loses ${B(-dirUnit)} a unit: fees, delivery and ads eat more than the price. Bigger orders (more units each) help most.`)}
+  else{const perU=dirUnit>indUnit?"more":"less";s3=better==="ind"?"warn":"ok";
+    note("#v3",s3==="ok"?"ok":"warn",`Direct earns ${B(Math.abs(dirUnit-indUnit))} ${perU} per unit than the chain — ${better==="dir"?"and more in total, at these volumes.":`but the chain reaches ${uI.toLocaleString("en-US")} units a month against ${uD.toLocaleString("en-US")}, so it earns more in total. Reach is what you buy from middlemen.`}`)}
+  $("#r3").textContent=indUnit==null?"Pick a channel to compare":`Direct ${B(dirUnit)} vs chain ${B(indUnit)} a unit`;
+  $("#b3").innerHTML=pill(s3,{ok:"Direct pays",warn:"Chain pays",bad:"Direct loses",none:"—"}[s3]);
+
+  // contacts
+  const cm=Math.max(1,Math.round(n("c_m"))),cc=Math.max(1,Math.round(n("c_c"))),ci=Math.max(1,Math.round(n("c_i")));
+  const without=cm*cc,withI=cm*ci+ci*cc,saved=without-withI;
+  $("#k4").textContent=`${without.toLocaleString("en-US")} → ${withI.toLocaleString("en-US")}`;
+  drawNet(cm,cc,ci);
+  const s4=saved>0?"ok":"warn";
+  note("#v4",s4,saved>0?`One middleman cuts ${saved.toLocaleString("en-US")} contacts (${P(saved/without*100)}). Fewer contacts means less selling, shipping and paperwork — that's the value a middleman adds.`:`With so few makers and customers, a middleman adds contacts instead of saving them. Direct selling makes sense here.`);
+  $("#r4").textContent=`${without} contacts direct, ${withI} through ${ci} middle${ci>1?"men":"man"}`;
+  $("#b4").innerHTML=pill(s4,saved>0?`−${saved}`:"No saving");
+
+  // coverage
+  const sc=["q_f","q_p","q_a","q_c"].map(i=>+$("#"+i).value),avg=sc.reduce((a,b)=>a+b,0)/4,rec=avg<0.75?0:avg<1.5?1:2,ch=$("#choice").value;
+  let s5;
+  if(ch===""){s5="none";note("#v5","none",`Your answers point to <b>${INT[rec].toLowerCase()}</b> distribution. Now make your own choice.`)}
+  else if(+ch===rec){s5="ok";note("#v5","ok",`<b>${INT[rec]}</b> fits how people buy it. Watch the warning signs as you grow: more sales but no more profit, outlets that clash with the brand, angry partners.`)}
+  else{s5="warn";note("#v5","warn",`You chose <b>${INT[+ch].toLowerCase()}</b>; your answers point to <b>${INT[rec].toLowerCase()}</b>. That can be right — a deliberate move to build image or reach — but explain why in your slides.`)}
+  $("#r5").textContent=ch===""?`Suggested: ${INT[rec]}`:`You: ${INT[+ch]} · suggested: ${INT[rec]}`;
+  $("#b5").innerHTML=pill(s5,ch===""?"Choose":+ch===rec?"Fits":"Explain");
+
+  // aside chain
+  const names=["Maker"].concat(rows.slice().reverse().map(r=>r.name)).concat(["Shopper"]);
+  const prices=[B(makerGets)].concat(rows.slice().reverse().map(r=>B(r.sell)));
+  $("#chain").innerHTML=names.map((nm,i)=>`${i?'<span class="ar">→</span>':""}<span class="node${i===0?" mk":""}">${nm}<small>${i===0?"gets "+B(makerGets):i<names.length-1?"sells at "+prices[i]:"pays "+B(shelf)}</small></span>`).join("");
+  $("#ovh").textContent=`${esc($("#prod").value)}: the maker keeps ${P(share*100)}`;
+  $("#ovp").textContent=L===0?"Selling direct — compare the real cost in step 3.":`${L}-level channel · middlemen keep ${B(shelf-makerGets)} of ${B(shelf)}`;
+  $("#mtop").textContent=`Maker gets ${B(makerGets)} of ${B(shelf)}`;
+  const LS=[["s2","Maker's share",s2,`${B(makerGets)} of ${B(shelf)} · profit ${B(makerProfit)}`],["s3","Direct or chain",s3,indUnit==null?"Pick a channel":`Direct ${B(dirUnit)} vs chain ${B(indUnit)}`],["s4","Contacts",s4,`${without} → ${withI}`],["s5","Coverage",s5,ch===""?`Suggested ${INT[rec].toLowerCase()}`:INT[+ch]]];
+  $("#lenses").innerHTML=LS.map(([id,t,s,d])=>`<a class="lens" href="#${id}">${pill(s,{ok:"OK",warn:"Check",bad:"Fix",none:"—"}[s])}<span><span class="t">${t}</span><span class="d" style="display:block">${d}</span></span></a>`).join("");
+  $("#dots").innerHTML=LS.map(([id,t,s])=>pill(s,t)).join("");
+  window.__sum=`${$("#prod").value} · shelf price ${B(shelf)} · maker's cost ${B(cost)}
+Channel: ${names.join(" → ")}
+Maker receives ${B(makerGets)} (${P(share*100)}); profit ${B(makerProfit)} a unit
+${rows.slice().reverse().map(r=>`${r.name}: buys ${B(r.buy)}, sells ${B(r.sell)}, keeps ${B(r.keep)} (${P(r.m*100)})`).join("\n")}
+Direct online: ${B(dirUnit)} a unit (fees ${P(fee*100)}, ${B0(perOrder)} delivery + ads per order of ${units})${indUnit==null?"":` vs chain ${B(indUnit)}; monthly ${B0(mD)} vs ${B0(mI)}`}
+Contacts: ${without} without a middleman, ${withI} with ${ci}
+Coverage: ${ch===""?"not chosen":INT[+ch]} (answers suggest ${INT[rec].toLowerCase()})`;
+  save();
+}
+function drawNet(m,c,i){
+  const svg=$("#net"),cap=(k,mx)=>Math.min(k,mx),M=cap(m,8),C=cap(c,12),I=cap(i,4);
+  const col=(x,k,top,bot)=>Array.from({length:k},(_,j)=>[x,k===1?(top+bot)/2:top+j*(bot-top)/(k-1)]);
+  const dot=(p,f,r=6)=>`<circle cx="${p[0]}" cy="${p[1]}" r="${r}" fill="${f}"/>`;
+  const ln=(a,b,o)=>`<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="currentColor" stroke-opacity="${o}" stroke-width="1.2"/>`;
+  let h=`<g font-size="12" font-weight="600" fill="currentColor"><text x="150" y="16" text-anchor="middle">Without a middleman</text><text x="450" y="16" text-anchor="middle">With ${i} middle${i>1?"men":"man"}</text></g>`;
+  const L1=col(40,M,40,200),R1=col(260,C,40,200);L1.forEach(a=>R1.forEach(b=>h+=ln(a,b,.28)));L1.forEach(p=>h+=dot(p,"#0E3B2E"));R1.forEach(p=>h+=dot(p,"#D08A2B",5));
+  const L2=col(340,M,40,200),Mi=col(450,I,70,170),R2=col(560,C,40,200);L2.forEach(a=>Mi.forEach(b=>h+=ln(a,b,.35)));Mi.forEach(a=>R2.forEach(b=>h+=ln(a,b,.35)));
+  L2.forEach(p=>h+=dot(p,"#0E3B2E"));Mi.forEach(p=>h+=`<rect x="${p[0]-9}" y="${p[1]-9}" width="18" height="18" rx="4" fill="#C6F24E" stroke="#0E3B2E" stroke-width="1.5"/>`);R2.forEach(p=>h+=dot(p,"#D08A2B",5));
+  h+=`<g font-size="11" fill="currentColor" opacity=".6"><text x="40" y="216" text-anchor="middle">Makers</text><text x="260" y="216" text-anchor="middle">Customers</text><text x="340" y="216" text-anchor="middle">Makers</text><text x="560" y="216" text-anchor="middle">Customers</text></g>`;
+  if(m>8||c>12||i>4)h+=`<text x="300" y="34" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".55">(drawing shows up to 8 makers, 12 customers)</text>`;
+  svg.innerHTML=h;
+}
+$$("#lenbtn .btn").forEach(b=>b.addEventListener("click",()=>{$("#len").value=b.dataset.l;update()}));
+document.addEventListener("input",e=>{if(e.target.matches("input,select"))update()});
+document.addEventListener("change",e=>{if(e.target.matches("select"))update()});
+$("#copy").addEventListener("click",()=>{const b=$("#copy"),old=b.innerHTML;(navigator.clipboard?navigator.clipboard.writeText(window.__sum):Promise.reject()).then(()=>{b.textContent="Copied ✓"},()=>{prompt("Copy this summary:",window.__sum)});setTimeout(()=>b.innerHTML=old,1800)});
+$("#reset").addEventListener("click",()=>{ids.forEach(i=>$("#"+i).value=defaults[i]);update()});
+if(innerWidth<600)$("#s1").open=false;
+update();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,312 @@
+1
+00:00:00,358 --> 00:00:03,041
+Afternoon sales are down 18%.
+
+2
+00:00:03,569 --> 00:00:07,004
+The manager's first idea?
+A 20% discount.
+
+3
+00:00:07,004 --> 00:00:09,004
+Is that a decision or a guess?
+
+4
+00:00:09,532 --> 00:00:14,140
+Welcome to Soi & Slice,
+a small chain of bakery cafés in Bangkok.
+
+5
+00:00:14,140 --> 00:00:17,554
+For three months, weekday afternoon
+sales have been falling.
+
+6
+00:00:17,554 --> 00:00:20,727
+Mali, the manager,
+wants to bring customers back.
+
+7
+00:00:20,955 --> 00:00:25,286
+It's a decision based on a guess.
+Mali assumes price is the problem.
+
+8
+00:00:25,286 --> 00:00:29,766
+But imagine you were going to buy
+a pastry for a hundred baht anyway.
+
+9
+00:00:29,766 --> 00:00:31,815
+With the discount, you pay eighty.
+
+10
+00:00:31,815 --> 00:00:35,457
+The bakery gives up twenty baht
+and gets no extra sale.
+
+11
+00:00:35,985 --> 00:00:39,420
+Now imagine you're working from home,
+far from the bakery.
+
+12
+00:00:39,420 --> 00:00:41,932
+Would a lower price bring you
+back to that street?
+
+13
+00:00:42,460 --> 00:00:46,146
+A wrong guess can cost money
+and leave the problem unsolved.
+
+14
+00:00:46,374 --> 00:00:48,721
+So how can Mali make a better decision?
+
+15
+00:00:48,721 --> 00:00:52,961
+Follow four steps. Data,
+information, insight, and action.
+
+16
+00:00:53,189 --> 00:00:55,536
+First, data. These are raw facts.
+
+17
+00:00:55,536 --> 00:00:57,413
+Here's one sale from the till.
+
+18
+00:00:57,413 --> 00:01:01,739
+Branch 2. 3:15 pm.
+One croissant. Paid by card.
+
+19
+00:01:01,967 --> 00:01:03,716
+What does this record tell us?
+
+20
+00:01:03,716 --> 00:01:05,381
+Someone bought a croissant.
+
+21
+00:01:05,381 --> 00:01:07,999
+Can it tell us why other
+people stayed away?
+
+22
+00:01:08,527 --> 00:01:11,210
+No. It only records
+the sale that happened.
+
+23
+00:01:11,438 --> 00:01:15,406
+Second, information.
+Organise the facts to answer a question.
+
+24
+00:01:15,406 --> 00:01:17,732
+Mali asks, “Where did sales fall?”
+
+25
+00:01:17,732 --> 00:01:22,249
+She groups the sales by branch
+and compares weekday afternoons over time.
+
+26
+00:01:22,477 --> 00:01:26,147
+At all three branches near offices,
+afternoon sales fell.
+
+27
+00:01:26,147 --> 00:01:28,680
+At the branch near the station,
+they didn't.
+
+28
+00:01:29,208 --> 00:01:31,870
+The total was hiding
+an important difference.
+
+29
+00:01:32,098 --> 00:01:34,253
+Notice how the question changes.
+
+30
+00:01:34,253 --> 00:01:37,154
+Mali was asking how much
+to take off the price.
+
+31
+00:01:37,154 --> 00:01:40,136
+Now she asks what's different
+about the office branches.
+
+32
+00:01:40,364 --> 00:01:43,201
+Third, insight.
+What might explain the pattern?
+
+33
+00:01:43,201 --> 00:01:47,042
+Suppose many office workers
+now follow a hybrid schedule.
+
+34
+00:01:47,042 --> 00:01:49,943
+They work some days at home
+and others in the office.
+
+35
+00:01:49,943 --> 00:01:53,138
+That could leave fewer people
+in the building in the afternoon.
+
+36
+00:01:53,366 --> 00:01:56,822
+Someone can still love the croissants
+and visit less often.
+
+37
+00:01:56,822 --> 00:01:59,284
+Maybe it’s the trip to the bakery
+that changed.
+
+38
+00:01:59,284 --> 00:02:01,062
+Would a discount fix that?
+
+39
+00:02:01,290 --> 00:02:03,141
+Is that explanation true?
+
+40
+00:02:03,669 --> 00:02:06,016
+The sales records alone can't tell us.
+
+41
+00:02:06,016 --> 00:02:08,708
+At this point, the insight is
+a hypothesis,
+
+42
+00:02:08,708 --> 00:02:10,640
+an explanation we can check.
+
+43
+00:02:10,868 --> 00:02:13,364
+What would we expect to see
+if Mali were right?
+
+44
+00:02:13,364 --> 00:02:16,046
+On afternoons with fewer people
+in the office,
+
+45
+00:02:16,046 --> 00:02:18,250
+the bakery should see fewer visits.
+
+46
+00:02:18,250 --> 00:02:21,274
+What if the buildings are
+just as busy as before?
+
+47
+00:02:21,802 --> 00:02:23,765
+Then Mali needs to look again.
+
+48
+00:02:23,765 --> 00:02:27,008
+Maybe a new snack cart opened
+inside the offices.
+
+49
+00:02:27,008 --> 00:02:29,968
+Research helps her tell
+these explanations apart.
+
+50
+00:02:30,196 --> 00:02:32,692
+Fourth, action. What should Mali try?
+
+51
+00:02:32,692 --> 00:02:36,341
+Suppose the evidence supports
+the hybrid work explanation.
+
+52
+00:02:36,341 --> 00:02:38,944
+Some teams still come into
+the office together.
+
+53
+00:02:38,944 --> 00:02:42,714
+Could the bakery reach them
+without asking everyone to walk over?
+
+54
+00:02:43,242 --> 00:02:47,637
+Mali could test an afternoon delivery
+bundle for teams in the office.
+
+55
+00:02:47,637 --> 00:02:51,350
+One person orders a box of pastries
+for the whole team.
+
+56
+00:02:51,350 --> 00:02:53,670
+The bakery delivers it to their building.
+
+57
+00:02:53,898 --> 00:02:55,754
+How would Mali know if it worked?
+
+58
+00:02:55,754 --> 00:02:58,890
+Compare similar afternoons
+with and without the offer.
+
+59
+00:02:58,890 --> 00:03:01,707
+Check whether the bundle brings in
+extra orders.
+
+60
+00:03:01,707 --> 00:03:05,413
+Then check what's left after paying
+for packaging and delivery.
+
+61
+00:03:05,641 --> 00:03:07,412
+Follow the ladder once more.
+
+62
+00:03:07,412 --> 00:03:09,397
+Data. One sale at the till.
+
+63
+00:03:09,397 --> 00:03:12,512
+Information. Sales fell
+at the office branches.
+
+64
+00:03:12,512 --> 00:03:15,243
+Insight. Hybrid work might explain why.
+
+65
+00:03:15,243 --> 00:03:18,267
+Action. Test a delivery bundle
+for office teams.
+
+66
+00:03:18,495 --> 00:03:20,537
+Think of an app you use every day.
+
+67
+00:03:21,065 --> 00:03:24,609
+What data does it have about you,
+and what insight could it draw?
+

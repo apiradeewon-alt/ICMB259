@@ -1,0 +1,288 @@
+1
+00:00:00,358 --> 00:00:02,273
+Mali has four tabs open.
+
+2
+00:00:02,771 --> 00:00:07,166
+Her sales system, a trend report,
+a survey tool, and an AI chatbot.
+
+3
+00:00:07,166 --> 00:00:08,760
+Which one can she trust?
+
+4
+00:00:09,258 --> 00:00:12,736
+At Soi & Slice,
+weekday afternoon sales are down.
+
+5
+00:00:12,736 --> 00:00:15,339
+The three cafés near
+offices are struggling.
+
+6
+00:00:15,339 --> 00:00:17,345
+The station branch is holding up.
+
+7
+00:00:17,345 --> 00:00:20,966
+Mali wants to know if office
+teams would order a snack box.
+
+8
+00:00:21,194 --> 00:00:24,202
+Each tab can help
+with a different part of that question.
+
+9
+00:00:24,202 --> 00:00:27,610
+Let's look at what each one can tell her,
+and where it falls short.
+
+10
+00:00:27,838 --> 00:00:30,015
+First, internal databases.
+
+11
+00:00:30,015 --> 00:00:32,618
+These are records
+the bakery already keeps.
+
+12
+00:00:32,618 --> 00:00:36,522
+Sales show what sold.
+Loyalty records show repeat visits.
+
+13
+00:00:36,522 --> 00:00:39,034
+Complaints show
+where customers had trouble.
+
+14
+00:00:39,262 --> 00:00:42,633
+Mali can check these records
+quickly and at little cost.
+
+15
+00:00:42,633 --> 00:00:45,001
+But they mainly cover her own customers.
+
+16
+00:00:45,001 --> 00:00:47,727
+Where are the people who buy
+from the cart next door?
+
+17
+00:00:48,225 --> 00:00:50,209
+Second, market intelligence.
+
+18
+00:00:50,209 --> 00:00:53,793
+Mali keeps track of competitors
+and public conversations.
+
+19
+00:00:53,793 --> 00:00:57,271
+She notices a rival offering
+free delivery to offices.
+
+20
+00:00:57,271 --> 00:01:00,423
+She also follows what people say
+about office snacks.
+
+21
+00:01:00,651 --> 00:01:03,553
+This gives her a broad picture
+as things change.
+
+22
+00:01:03,553 --> 00:01:07,430
+But seeing an offer tells her very
+little about why people choose it.
+
+23
+00:01:07,658 --> 00:01:09,493
+Third, marketing research.
+
+24
+00:01:09,493 --> 00:01:12,288
+Mali designs a study around one question.
+
+25
+00:01:12,288 --> 00:01:16,278
+What stops nearby office workers
+from buying an afternoon snack?
+
+26
+00:01:16,278 --> 00:01:19,371
+She can include people
+who have never entered the bakery.
+
+27
+00:01:19,371 --> 00:01:23,121
+That focus is valuable,
+but the study takes time and money.
+
+28
+00:01:23,349 --> 00:01:24,885
+Fourth, AI search.
+
+29
+00:01:24,885 --> 00:01:28,768
+It can quickly summarise a long report
+or suggest where to look.
+
+30
+00:01:28,768 --> 00:01:31,280
+It can also sound confident and be wrong.
+
+31
+00:01:31,508 --> 00:01:36,351
+Imagine the chatbot says that most Bangkok
+offices order snacks every day.
+
+32
+00:01:36,351 --> 00:01:40,042
+Before using that claim,
+Mali asks for the original study.
+
+33
+00:01:40,042 --> 00:01:44,245
+She opens it and checks the exact words,
+the sample and the location.
+
+34
+00:01:44,245 --> 00:01:47,120
+If she can't verify the claim,
+she leaves it out.
+
+35
+00:01:47,348 --> 00:01:50,121
+Searches and social
+posts offer another clue.
+
+36
+00:01:50,121 --> 00:01:53,450
+Suppose more people are searching
+for “office snack delivery”.
+
+37
+00:01:53,450 --> 00:01:56,943
+Some posts ask for smaller boxes
+that teams can share.
+
+38
+00:01:57,171 --> 00:01:59,326
+This could signal interest right now.
+
+39
+00:01:59,326 --> 00:02:01,268
+But a search is not a purchase.
+
+40
+00:02:01,268 --> 00:02:05,316
+And people who post online may differ
+from people who stay silent.
+
+41
+00:02:05,544 --> 00:02:09,533
+Mali finds a report that someone
+else produced for another purpose.
+
+42
+00:02:09,533 --> 00:02:12,008
+For her project, that's secondary data.
+
+43
+00:02:12,008 --> 00:02:14,648
+Before she uses it, she runs five checks.
+
+44
+00:02:14,876 --> 00:02:17,949
+Relevant. Does it cover her customers
+and her question?
+
+45
+00:02:17,949 --> 00:02:20,552
+Current.
+Is it recent enough for this decision?
+
+46
+00:02:20,552 --> 00:02:23,682
+Reliable.
+Can she see how the evidence was collected?
+
+47
+00:02:24,180 --> 00:02:27,679
+Purpose. Why was it made?
+Was someone trying to sell something?
+
+48
+00:02:27,679 --> 00:02:31,066
+Authority. Who made it,
+and what expertise do they have?
+
+49
+00:02:31,564 --> 00:02:36,599
+Compare two examples. First,
+a recent study of Bangkok office workers.
+
+50
+00:02:36,599 --> 00:02:40,695
+It covers afternoon snacks
+and explains how workers were selected.
+
+51
+00:02:40,695 --> 00:02:45,069
+A university research team names
+the authors and describes its purpose.
+
+52
+00:02:45,069 --> 00:02:48,349
+It passes the five checks
+for a first look at this market.
+
+53
+00:02:48,577 --> 00:02:52,012
+Now consider a supplier's post
+about a national snack boom.
+
+54
+00:02:52,012 --> 00:02:54,743
+It gives no date,
+no sample and no author.
+
+55
+00:02:54,743 --> 00:02:57,175
+The supplier wants to sell more boxes.
+
+56
+00:02:57,175 --> 00:03:00,818
+Mali can't tell whether the claim
+applies to her office branches.
+
+57
+00:03:01,046 --> 00:03:03,030
+So, which tab should she trust?
+
+58
+00:03:03,030 --> 00:03:05,804
+Start with the question.
+Match it to a source.
+
+59
+00:03:05,804 --> 00:03:10,620
+For secondary data, check relevance,
+timing, methods, purpose and authority.
+
+60
+00:03:10,848 --> 00:03:13,686
+Ask an AI one fact
+about your favourite brand.
+
+61
+00:03:13,686 --> 00:03:15,532
+How would you check if it's true?
+

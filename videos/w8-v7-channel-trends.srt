@@ -1,0 +1,462 @@
+1
+00:00:00,508 --> 00:00:02,989
+You test a sunscreen at a pharmacy.
+
+2
+00:00:04,030 --> 00:00:05,774
+Before you reach the door,
+
+3
+00:00:06,065 --> 00:00:09,214
+you find it cheaper
+on your phone and place an order.
+
+4
+00:00:09,504 --> 00:00:11,295
+Who just lost the sale?
+
+5
+00:00:12,336 --> 00:00:16,934
+Sunly makes sunscreen.
+A pharmacy usually sells it to shoppers.
+
+6
+00:00:17,225 --> 00:00:20,304
+But what if Sunly opens
+its own online store?
+
+7
+00:00:20,595 --> 00:00:23,766
+What if the pharmacy
+develops its own sunscreen?
+
+8
+00:00:24,057 --> 00:00:27,252
+The roles of producer
+and retailer can overlap,
+
+9
+00:00:27,542 --> 00:00:30,046
+even when the two businesses
+work together.
+
+10
+00:00:30,796 --> 00:00:34,381
+When Sunly sells from its website
+straight to the person who
+
+11
+00:00:34,672 --> 00:00:38,189
+will use the product,
+that's a direct to consumer route.
+
+12
+00:00:38,480 --> 00:00:40,754
+It can hear questions first hand,
+
+13
+00:00:41,044 --> 00:00:45,389
+test new offers and learn
+which products customers come back to buy.
+
+14
+00:00:46,139 --> 00:00:50,599
+Removing a middle step
+from a channel is called disintermediation.
+
+15
+00:00:50,889 --> 00:00:54,130
+Think of the order that used
+to pass through a retailer.
+
+16
+00:00:54,421 --> 00:00:57,822
+The product now goes straight
+from Sunly to a shopper.
+
+17
+00:00:58,113 --> 00:01:01,400
+Which parts of the retailer's
+job still have to happen?
+
+18
+00:01:02,440 --> 00:01:04,990
+Somebody still has to process payment,
+
+19
+00:01:05,281 --> 00:01:08,475
+pack the order and deal
+with a damaged parcel.
+
+20
+00:01:08,766 --> 00:01:11,454
+If customers need help
+choosing a texture,
+
+21
+00:01:11,745 --> 00:01:14,157
+somebody must answer their questions.
+
+22
+00:01:14,448 --> 00:01:19,322
+A shorter route can be expensive
+when the maker takes on unfamiliar work.
+
+23
+00:01:20,072 --> 00:01:24,233
+An online marketplace might
+introduce Sunly to new buyers.
+
+24
+00:01:24,523 --> 00:01:28,270
+A delivery platform might handle
+the journey to their homes.
+
+25
+00:01:28,561 --> 00:01:32,791
+New intermediaries can appear even
+as older ones disappear.
+
+26
+00:01:33,082 --> 00:01:36,690
+Compare what each partner contributes
+with what it charges.
+
+27
+00:01:37,440 --> 00:01:39,461
+Imagine three ways to buy.
+
+28
+00:01:39,751 --> 00:01:42,739
+There's a shop,
+a phone app and a chat service.
+
+29
+00:01:43,029 --> 00:01:45,096
+You reserve a sample in the app.
+
+30
+00:01:45,387 --> 00:01:47,960
+In the shop, nobody can see your booking.
+
+31
+00:01:48,251 --> 00:01:51,653
+Chat support asks
+you to explain everything again.
+
+32
+00:01:51,943 --> 00:01:53,435
+How does that feel?
+
+33
+00:01:54,475 --> 00:01:59,189
+An omnichannel approach connects
+those contacts into one experience.
+
+34
+00:01:59,479 --> 00:02:01,339
+You choose a store in the app.
+
+35
+00:02:01,630 --> 00:02:04,848
+A member of staff confirms
+the sample is ready.
+
+36
+00:02:05,138 --> 00:02:09,598
+If you change your plans, chat support
+can help you move the same booking.
+
+37
+00:02:10,348 --> 00:02:14,440
+For that experience to work,
+the stock record must be accurate.
+
+38
+00:02:14,730 --> 00:02:19,260
+People need a shared way to find an order
+and clear rules for returns.
+
+39
+00:02:19,550 --> 00:02:22,561
+Only collect information
+needed for the service,
+
+40
+00:02:22,851 --> 00:02:25,402
+and explain how the customer can use it.
+
+41
+00:02:26,151 --> 00:02:28,425
+Now return to the opening scene.
+
+42
+00:02:28,716 --> 00:02:32,900
+You examine a product
+in a physical shop and then buy online.
+
+43
+00:02:33,190 --> 00:02:34,613
+That's showrooming.
+
+44
+00:02:34,904 --> 00:02:38,581
+The store has helped you reduce
+uncertainty about the texture.
+
+45
+00:02:38,872 --> 00:02:41,422
+The online seller might get the order.
+
+46
+00:02:42,172 --> 00:02:45,136
+Did the pharmacy lose the sale?
+It depends.
+
+47
+00:02:45,427 --> 00:02:48,230
+Perhaps you ordered through
+the pharmacy's own app.
+
+48
+00:02:48,521 --> 00:02:50,910
+Its store helped its online business.
+
+49
+00:02:51,201 --> 00:02:53,290
+If another seller took the order,
+
+50
+00:02:53,581 --> 00:02:57,696
+the pharmacy provided advice
+while someone else earned the revenue.
+
+51
+00:02:58,445 --> 00:03:01,824
+Reverse the route.
+You compare ingredients online,
+
+52
+00:03:02,115 --> 00:03:06,805
+read reviews and check whether
+your usual version is available nearby.
+
+53
+00:03:07,096 --> 00:03:09,531
+Then you walk into the pharmacy and pay.
+
+54
+00:03:09,822 --> 00:03:14,489
+Researching online and buying
+in a physical shop is called webrooming.
+
+55
+00:03:15,238 --> 00:03:17,213
+Why bother going to the shop?
+
+56
+00:03:17,504 --> 00:03:19,847
+Perhaps you leave on a trip tomorrow.
+
+57
+00:03:20,138 --> 00:03:22,458
+You want the product in your bag today.
+
+58
+00:03:22,748 --> 00:03:24,654
+Or two reviews disagree,
+
+59
+00:03:24,945 --> 00:03:27,702
+and a conversation with an assistant will
+
+60
+00:03:27,993 --> 00:03:30,543
+help you decide which texture you prefer.
+
+61
+00:03:31,292 --> 00:03:34,579
+The pharmacy worries
+that Sunly's website benefits
+
+62
+00:03:34,870 --> 00:03:37,374
+from its staff
+without sharing the return.
+
+63
+00:03:37,665 --> 00:03:41,664
+One option is a store collection
+service with a handling fee.
+
+64
+00:03:41,955 --> 00:03:44,321
+Another is to give the store credit
+
+65
+00:03:44,612 --> 00:03:47,668
+for orders that began
+with an assisted trial.
+
+66
+00:03:48,418 --> 00:03:53,315
+Experiential retail gives customers
+something useful to do in the store.
+
+67
+00:03:53,606 --> 00:03:56,915
+Imagine a skin testing booth
+where you can compare
+
+68
+00:03:57,206 --> 00:03:59,572
+how two textures feel on your hand.
+
+69
+00:03:59,863 --> 00:04:03,241
+You can ask questions
+and choose whether to take part.
+
+70
+00:04:03,532 --> 00:04:05,783
+No personal record is needed.
+
+71
+00:04:06,532 --> 00:04:10,233
+Add an element of play
+and you get retail entertainment,
+
+72
+00:04:10,524 --> 00:04:12,798
+sometimes called retailtainment.
+
+73
+00:04:13,089 --> 00:04:15,202
+The booth might invite you to guess
+
+74
+00:04:15,492 --> 00:04:19,032
+which sample feels lighter
+before revealing the two names.
+
+75
+00:04:19,323 --> 00:04:22,402
+The game works best
+when it helps you make a choice.
+
+76
+00:04:23,151 --> 00:04:25,379
+Consider three store descriptions.
+
+77
+00:04:25,670 --> 00:04:28,934
+A multi-brand store carries
+more than one brand.
+
+78
+00:04:29,225 --> 00:04:34,214
+Someone comparing sunscreens can try
+several alternatives in one visit.
+
+79
+00:04:34,505 --> 00:04:37,492
+Sunly gains access
+to interested shoppers,
+
+80
+00:04:37,783 --> 00:04:40,609
+but staff must give them
+a reason to notice it.
+
+81
+00:04:41,358 --> 00:04:45,588
+A curated store selects items
+around a particular idea.
+
+82
+00:04:45,879 --> 00:04:49,764
+Picture a small display
+for people who commute by bicycle.
+
+83
+00:04:50,055 --> 00:04:53,963
+It includes sunscreen,
+a compact towel and a water bottle.
+
+84
+00:04:54,253 --> 00:04:57,908
+The selection saves shoppers
+the work of building a kit.
+
+85
+00:04:58,657 --> 00:05:02,197
+A specialised retailer
+concentrates on a category
+
+86
+00:05:02,488 --> 00:05:05,751
+and can offer deeper choice
+or expertise within it.
+
+87
+00:05:06,042 --> 00:05:10,525
+A shop devoted to sun care might
+carry many textures and sizes.
+
+88
+00:05:10,816 --> 00:05:14,333
+It could also be multi-brand
+and carefully curated.
+
+89
+00:05:14,623 --> 00:05:16,805
+These descriptions can overlap.
+
+90
+00:05:17,554 --> 00:05:20,266
+Imagine a shopper checks reviews at home,
+
+91
+00:05:20,556 --> 00:05:24,994
+tries a texture at a pharmacy,
+buys there and reorders through an app.
+
+92
+00:05:25,284 --> 00:05:27,466
+Which contact deserves credit?
+
+93
+00:05:27,757 --> 00:05:31,665
+Ask what would have happened
+if one of those contacts had been missing.
+
+94
+00:05:32,414 --> 00:05:36,230
+Keep three points.
+Direct selling moves work to the maker.
+
+95
+00:05:36,521 --> 00:05:39,232
+Connected channels make switching easier.
+
+96
+00:05:39,523 --> 00:05:42,717
+Give partners a reason
+to help customers even
+
+97
+00:05:43,008 --> 00:05:45,213
+when the purchase happens somewhere else.
+
+98
+00:05:45,962 --> 00:05:48,006
+Bring this question to class.
+
+99
+00:05:48,297 --> 00:05:50,824
+When did you last showroom or webroom?
+
+100
+00:05:51,115 --> 00:05:53,196
+What would have kept you in one place?
+

@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ICMB259 Research lab</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="pro.css">
+<link rel="stylesheet" href="lab.css">
+<style>
+select{font:inherit;font-size:14.5px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;min-height:44px;padding:0 10px;width:100%}
+.q4{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+textarea.big{min-height:150px;font:15px/1.55 Inter,sans-serif}
+.qlist{display:flex;flex-direction:column;gap:8px;margin-top:12px}
+.qi{border:1px solid var(--line);border-radius:14px;padding:10px 12px;background:var(--bg)}
+.qi .qt{font-size:14.5px;font-weight:500;margin-bottom:6px}
+.qi ul{margin:0;padding-left:18px;font-size:13.5px;color:var(--ink2)}
+.qi ul li{margin:3px 0}
+.qi ul li b{color:var(--ink)}
+.qi.clean{border-color:var(--ok);background:var(--okS)}
+.qi.clean .qt{margin:0}
+.range{position:relative;height:44px;margin:18px 4px 6px}
+.range .tr{position:absolute;left:0;right:0;top:18px;height:8px;border-radius:4px;background:var(--soft)}
+.range .bd{position:absolute;top:14px;height:16px;border-radius:8px;transition:left .2s,width .2s}
+.range .pt{position:absolute;top:10px;width:4px;height:24px;margin-left:-2px;border-radius:2px;background:var(--ink)}
+.range .tk{position:absolute;top:34px;font-size:11px;color:var(--mute);transform:translateX(-50%)}
+.light{display:flex;align-items:center;gap:10px;margin-top:10px;font-size:14px}
+.light i{width:14px;height:14px;border-radius:7px;flex:none}
+table.rt{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:12px}
+table.rt td,table.rt th{padding:8px;border-bottom:1px solid var(--line);text-align:left}
+table.rt th{font-size:11.5px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--mute)}
+table.rt tr.on td{background:var(--limeS);color:var(--limeT);font-weight:600}
+.ladder{display:flex;flex-direction:column;gap:8px}
+.ladder .fld{position:relative}
+@media(max-width:520px){.q4{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body class="lab">
+<header class="wtop">
+  <a class="iconbtn" href="week-2.html" onclick="if(document.referrer&&new URL(document.referrer).origin===location.origin&&history.length>1){history.back();return false}" aria-label="Back"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></a>
+  <b>Research lab</b>
+  <span></span>
+</header>
+
+<div class="mbar" aria-label="Research summary"><div class="dots" id="dots" style="margin-top:0"></div></div>
+
+<div class="lhero">
+  <p class="eyebrow">Week 2 · Marketing research</p>
+  <h1>Research lab</h1>
+  <p class="sub">Plan research that answers a real business question: write the brief, check your survey questions, see how sure your results can be, and turn data into an action. The examples are made up — replace them with your own.</p>
+  <ol class="how3"><li><b>1</b>Write the brief</li><li><b>2</b>Check the questions</li><li><b>3</b>Know how sure you are</li><li><b>4</b>Turn data into action</li></ol>
+</div>
+
+<main class="labgrid">
+<div class="col-in">
+
+  <details class="card lstep" open id="s1">
+    <summary><span class="lnum">1</span><span><h2>Research brief</h2><span class="res" id="r1"></span></span><span id="b1"></span><svg class="lchev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <div class="lbody">
+      <p class="lead">Start from the decision the business has to make. The question decides the research type, and the type decides the method.</p>
+      <label class="fld">Business problem, written as a question<div class="ig"><input id="prob" type="text" value="Why are students choosing delivery apps over our café near campus?"></div></label>
+      <div class="q4" style="margin-top:10px">
+        <label class="fld">Objective 1<div class="ig"><input id="obj1" type="text" value="Identify the main reasons students order delivery instead of visiting"></div></label>
+        <label class="fld">Objective 2<div class="ig"><input id="obj2" type="text" value="Compare how much students spend per visit and per delivery order"></div></label>
+        <label class="fld">Research type<select id="rtype"><option value="exploratory">Exploratory — why is this happening?</option><option value="descriptive">Descriptive — who, what, how much?</option><option value="causal">Causal — what if we change X?</option></select></label>
+        <label class="fld">Main method<select id="meth"><option value="interviews">In-depth interviews</option><option value="focus">Focus groups</option><option value="observation">Observation</option><option value="social">Social listening</option><option value="survey">Survey</option><option value="experiment">Experiment or A/B test</option></select></label>
+      </div>
+      <label class="fld" style="margin-top:10px">Secondary sources to check first<div class="ig"><input id="sec" type="text" value="Euromonitor report on Thai food delivery (Mahidol library), café's own sales data"></div><small>Check what already exists before you collect anything new.</small></label>
+      <div class="note" id="v1"></div>
+    </div>
+  </details>
+
+  <details class="card lstep" open id="s2">
+    <summary><span class="lnum">2</span><span><h2>Survey checker</h2><span class="res" id="r2"></span></span><span id="b2"></span><svg class="lchev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <div class="lbody">
+      <p class="lead">One question per line, in English. Put answer options after the question mark, separated by commas.</p>
+      <textarea class="big" id="qs" spellcheck="false">Don't you agree that our coffee is better than delivery?
+How affordable and convenient is our café?
+Do you order delivery regularly?
+How many times did you order food delivery in the last 7 days? 0, 1–2, 3–5, 6 or more
+How much do you spend on coffee a week? ฿0–100, ฿100–200, ฿200–300</textarea>
+      <div class="qlist" id="qlist"></div>
+      <div class="note" id="v2"></div>
+      <details class="how"><summary>What it checks — and what it can't</summary><p>It looks for patterns: leading wording, two questions in one, vague words like "regularly", "always/never", double negatives, unexplained abbreviations, assumptions, very long questions, and answer ranges that overlap or leave gaps. It reads words, not meaning — so it can miss problems and flag things that are fine. Always test your questions on two or three real people.</p></details>
+    </div>
+  </details>
+
+  <details class="card lstep" open id="s3">
+    <summary><span class="lnum">3</span><span><h2>How sure can you be? <small style="font:400 12px Inter,sans-serif;color:var(--mute)">(margin of error)</small></h2><span class="res" id="r3"></span></span><span id="b3"></span><svg class="lchev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <div class="lbody">
+      <p class="lead">A survey only asks some of your target. Enter what you found, and see where the real answer for your whole target probably lies.</p>
+      <div class="fields">
+        <label class="fld">People you asked<div class="ig"><input id="n" type="number" inputmode="numeric" min="1" step="1" value="10"><em>people</em></div></label>
+        <label class="fld">Gave the answer you're counting<div class="ig"><input id="k" type="number" inputmode="numeric" min="0" step="1" value="6"><em>people</em></div></label>
+        <label class="fld">What they said<div class="ig"><input id="what" type="text" value="would try a study-friendly café"></div></label>
+      </div>
+      <div class="kpi"><b id="k3">–</b><span id="k3s"></span></div>
+      <div class="range" id="range" aria-hidden="true"></div>
+      <div class="light" id="light"></div>
+      <table class="rt" id="rt"><tr><th>People asked</th><th>Real answer within about</th><th>Good enough for</th></tr></table>
+      <div class="grp">Who you ask matters more than how many</div>
+      <div class="checks" style="display:flex;flex-direction:column;gap:8px">
+        <label class="fld" style="flex-direction:row;align-items:flex-start;gap:10px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-weight:400"><input type="checkbox" id="w1" style="width:18px;height:18px;accent-color:#0E3B2E;flex:none;margin-top:1px"><span><b style="color:var(--ink)">They are our target</b> — not just friends who happened to be around.</span></label>
+        <label class="fld" style="flex-direction:row;align-items:flex-start;gap:10px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-weight:400"><input type="checkbox" id="w2" style="width:18px;height:18px;accent-color:#0E3B2E;flex:none;margin-top:1px"><span><b style="color:var(--ink)">A mix of people</b> — different places, times and kinds of people in the target.</span></label>
+        <label class="fld" style="flex-direction:row;align-items:flex-start;gap:10px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-weight:400"><input type="checkbox" id="w3" style="width:18px;height:18px;accent-color:#0E3B2E;flex:none;margin-top:1px"><span><b style="color:var(--ink)">Fair questions</b> — they passed the survey checker in step 2.</span></label>
+      </div>
+      <div class="note" id="v3"></div>
+      <details class="how"><summary>How this is worked out</summary><p>It uses the standard 95% confidence range for a percentage: share ± 1.96 × √(share × (1 − share) ÷ people asked). The rule of thumb in the table assumes a 50% answer, the widest case. It only covers chance — it can't fix a biased sample or a leading question.</p></details>
+    </div>
+  </details>
+
+  <details class="card lstep" open id="s4">
+    <summary><span class="lnum">4</span><span><h2>From data to action</h2><span class="res" id="r4"></span></span><span id="b4"></span><svg class="lchev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <div class="lbody">
+      <p class="lead">Climb one rung at a time. The insight is a human reason — why people do it — not the number said again.</p>
+      <div class="ladder">
+        <label class="fld">1 · Data — raw facts<div class="ig"><input id="l1" type="text" value="Delivery orders from the campus area peak between 9 pm and midnight"></div></label>
+        <label class="fld">2 · Information — organised so you can read it<div class="ig"><input id="l2" type="text" value="Most late orders are snacks and drinks, during exam weeks"></div></label>
+        <label class="fld">3 · Insight — why it happens<div class="ig"><input id="l3" type="text" value="Students study late and don't want to leave their desk, but they need fuel and a break"></div></label>
+        <label class="fld">4 · Action — what you'll do<div class="ig"><input id="l4" type="text" value="Open late in exam weeks with a quiet study zone and a coffee-and-snack set"></div></label>
+      </div>
+      <div class="note" id="v4"></div>
+    </div>
+  </details>
+</div>
+
+<aside class="col-out" aria-label="Results">
+  <div class="card lenses" id="lenses"></div>
+  <div class="acts"><button class="btn pri" id="copy" type="button"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Copy research plan</button><button class="btn" id="reset" type="button">Reset example</button></div>
+  <p class="meta" style="margin:0;font-size:12px">Your entries are saved on this device only.</p>
+</aside>
+</main>
+<footer>ICMB259 Principles of Marketing · Mahidol University International College</footer>
+
+<script>
+(function(){
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const KEY="icmb-reslab-v1";
+const ids=["prob","obj1","obj2","rtype","meth","sec","qs","n","k","what","w1","w2","w3","l1","l2","l3","l4"];
+const defaults={};ids.forEach(i=>{const e=$("#"+i);defaults[i]=e.type==="checkbox"?e.checked:e.value});
+try{const s=JSON.parse(localStorage.getItem(KEY)||"{}");ids.forEach(i=>{const e=$("#"+i);if(s[i]!==undefined){if(e.type==="checkbox")e.checked=s[i];else e.value=s[i]}})}catch(e){}
+const save=()=>{try{const s={};ids.forEach(i=>{const e=$("#"+i);s[i]=e.type==="checkbox"?e.checked:e.value});localStorage.setItem(KEY,JSON.stringify(s))}catch(e){}};
+const val=id=>$("#"+id).value.trim();
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const ICON={ok:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>',warn:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 7v6M12 17h.01"/></svg>',bad:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M7 7l10 10M17 7L7 17"/></svg>',none:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M7 12h10"/></svg>',info:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>'};
+const pill=(s,t)=>`<span class="st ${s}">${ICON[s]}${t}</span>`;
+const note=(id,s,h)=>{const e=$(id);e.className="note"+(s&&s!=="none"?" "+s:"");e.innerHTML=ICON[!s||s==="none"?"info":s]+`<span>${h}</span>`};
+const TYPE={exploratory:"Exploratory",descriptive:"Descriptive",causal:"Causal"};
+const FIT={exploratory:["interviews","focus","observation","social"],descriptive:["survey","observation","social"],causal:["experiment"]};
+const MNAME={interviews:"in-depth interviews",focus:"focus groups",observation:"observation",social:"social listening",survey:"a survey",experiment:"an experiment"};
+
+/* ---------- 1 brief ---------- */
+function brief(){
+  const p=val("prob"),t=$("#rtype").value,m=$("#meth").value,issues=[];
+  const pl=p.toLowerCase();
+  let sug=null;
+  if(/^(why|how come|what makes|what drives)\b/.test(pl))sug="exploratory";
+  else if(/^(how many|how much|how often|who|what share|what percentage|which|what proportion)\b/.test(pl))sug="descriptive";
+  else if(/\b(if we|will .* (increase|raise|boost|lift|cut)|does .* (increase|raise|cause)|would .* (increase|raise))\b/.test(pl))sug="causal";
+  if(!p)issues.push("Write the business problem.");
+  else if(!p.endsWith("?"))issues.push("Write the problem as a question the business wants answered.");
+  [val("obj1"),val("obj2")].forEach((o,i)=>{if(!o)issues.push(`Add objective ${i+1}.`);else if(o.split(/\s+/).length<5)issues.push(`Objective ${i+1} is vague — say exactly what you'll find out or measure.`)});
+  if(sug&&sug!==t)issues.push(`A "${p.split(/\s+/).slice(0,2).join(" ")}…" question usually calls for <b>${TYPE[sug].toLowerCase()}</b> research, not ${TYPE[t].toLowerCase()}.`);
+  if(!FIT[t].includes(m))issues.push(`${TYPE[t]} research usually uses ${FIT[t].map(x=>MNAME[x]).join(", ")} — not ${MNAME[m]}.`);
+  if(!val("sec"))issues.push("List secondary sources to check first — Euromonitor or Mintel through the Mahidol library, or the company's own data.");
+  const s=issues.length?"warn":"ok";
+  note("#v1",s,issues.length?issues.join("<br>"):`A clear question, two objectives, and ${t==="exploratory"?"an":"a"} ${TYPE[t].toLowerCase()} design that uses ${MNAME[m]}. Check the secondary sources before you collect anything new.`);
+  $("#r1").textContent=`${TYPE[t]} · ${MNAME[m]}`;$("#b1").innerHTML=pill(s,s==="ok"?"Fits":`${issues.length} to fix`);
+  return[s,issues.length?`${issues.length} thing${issues.length>1?"s":""} to fix`:`${TYPE[t]} · ${MNAME[m]}`];
+}
+
+/* ---------- 2 survey ---------- */
+function checkQ(line){
+  const out=[];let q=line,opts=null;
+  const qm=line.lastIndexOf("?");if(qm>-1&&qm<line.length-1){const rest=line.slice(qm+1).trim();if(rest.includes(",")){opts=rest.split(",").map(s=>s.trim()).filter(Boolean);q=line.slice(0,qm+1)}}
+  const l=" "+q.toLowerCase()+" ";
+  if(/\b(don'?t|doesn'?t|isn'?t|aren'?t|wouldn'?t|won'?t|shouldn'?t) you\b/.test(l)||/\bagree that\b/.test(l)||/\b(how (much|great|amazing|good|delicious|wonderful)|best|amazing|delicious|wonderful|terrible|awful)\b/.test(l)&&!/\b(how much (do|did|would|will) you (spend|pay))\b/.test(l))
+    out.push(["Leading","The wording pushes people towards one answer. Ask neutrally: \"How would you rate…?\""]);
+  if(/\b\w+ (and|or) \w+\b/.test(q.replace(/\b(more or less|pros and cons|food and drink|rock and roll)\b/gi,""))&&/\b(how|do|does|are|is|would|did)\b/i.test(q)&&!/\b(between|both)\b/i.test(q))
+    out.push(["Two questions in one","It asks about two things with one answer. Split it into two questions."]);
+  const vague=q.match(/\b(regularly|often|frequently|usually|sometimes|occasionally|recently|a lot|many|much|rarely)\b/i);
+  if(vague&&!/\bhow (much|many)\b/i.test(q))out.push(["Vague word",`"${vague[0]}" means different things to different people. Use a time frame: "in the last 7 days".`]);
+  const abs=q.match(/\b(always|never|every|everyone|all|nobody)\b/i);if(abs)out.push(["Absolute word",`"${abs[0]}" forces a yes or no that few people can honestly give.`]);
+  const neg=(l.match(/\b(not|no|never)\b|n't\b/g)||[]).length+(l.match(/\b(un|in|dis|ir|il|im)(regulated|necessary|healthy|safe|able|agree|like|legal|possible|responsible|fair|happy)\w*\b/g)||[]).length;
+  if(neg>=2)out.push(["Double negative","Two negatives make people think twice. Say it positively."]);
+  const ac=q.match(/\b[A-Z]{2,}\b/g);if(ac)out.push(["Abbreviation",`Will everyone know "${ac.join(", ")}"? Spell it out.`]);
+  if(/\b(why do you (like|love|prefer|enjoy|use)|your favou?rite|how much do you love)\b/i.test(q))out.push(["Assumption","It assumes something that may not be true for everyone. Ask a filter question first."]);
+  if(q.split(/\s+/).length>25)out.push(["Too long","Over 25 words. Shorter questions get better answers."]);
+  if(opts){
+    const nums=opts.map(o=>{const m=o.replace(/,/g,"").match(/(\d+(?:\.\d+)?)\s*(?:–|-|to)\s*(\d+(?:\.\d+)?)/);if(m)return[+m[1],+m[2]];const m2=o.match(/(\d+(?:\.\d+)?)\s*(\+|or more|and over|or above)/i);if(m2)return[+m2[1],Infinity];const m3=o.match(/^\D*(\d+(?:\.\d+)?)\D*$/);return m3?[+m3[1],+m3[1]]:null});
+    if(nums.every(Boolean)&&nums.length>1){
+      let ov=false,gap=false;for(let i=1;i<nums.length;i++){if(nums[i][0]<=nums[i-1][1])ov=true;else if(nums[i][0]>nums[i-1][1]+1)gap=true}
+      if(ov)out.push(["Overlapping options","Someone at a boundary could pick two answers (e.g. 2 is in \"0–2\" and \"2–4\"). Make ranges like 0–2, 3–5."]);
+      if(gap)out.push(["Gap in options","Some answers have no option. Make the ranges continuous."]);
+      if(nums[nums.length-1][1]!==Infinity)out.push(["No top option","Add an open-ended top choice, like \"6 or more\"."]);
+    }
+  }
+  return{q:line,out};
+}
+function survey(){
+  const lines=$("#qs").value.split(/\n+/).map(s=>s.trim()).filter(Boolean),res=lines.map(checkQ),bad=res.filter(r=>r.out.length).length;
+  $("#qlist").innerHTML=res.map((r,i)=>r.out.length?`<div class="qi"><div class="qt">${i+1}. ${esc(r.q)}</div><ul>${r.out.map(o=>`<li><b>${o[0]}.</b> ${esc(o[1])}</li>`).join("")}</ul></div>`:`<div class="qi clean"><div class="qt">${i+1}. ${esc(r.q)} — no problems found</div></div>`).join("");
+  const s=!lines.length?"none":bad?"warn":"ok";
+  note("#v2",s,!lines.length?"Add your questions, one per line.":bad?`${bad} of ${lines.length} questions may need fixing. Rewrite them, then test on two or three real people.`:`No pattern problems in ${lines.length} questions. Now test them on two or three real people.`);
+  $("#r2").textContent=lines.length?`${lines.length} questions · ${bad} flagged`:"No questions yet";$("#b2").innerHTML=pill(s,!lines.length?"—":bad?`${bad} flagged`:"Clean");
+  return[s,lines.length?`${bad} of ${lines.length} flagged`:"No questions"];
+}
+
+/* ---------- 3 how sure ---------- */
+const LEVELS=[[43,15,"a hint only — good for ideas, not for numbers","bad"],[96,10,"seeing the direction — choosing between clearly different options","warn"],[385,5,"decisions with money at stake — the usual level for market surveys","ok"]];
+function sure(){
+  const n=Math.max(1,Math.round(+$("#n").value||0)),k=Math.max(0,Math.min(n,Math.round(+$("#k").value||0))),p=k/n;
+  const z=1.96,z2=z*z,den=1+z2/n,mid=(p+z2/(2*n))/den,hw=z*Math.sqrt(p*(1-p)/n+z2/(4*n*n))/den,lo=Math.max(0,mid-hw),hi=Math.min(1,mid+hw),w=["w1","w2","w3"].filter(i=>$("#"+i).checked).length;
+  const pc=v=>Math.round(v*100)+"%";
+  $("#k3").textContent=`${pc(lo)} to ${pc(hi)}`;
+  $("#k3s").textContent=`of your whole target probably ${val("what")||"say the same"} — you found ${pc(p)} (${k} of ${n}). This 95% range assumes a random sample of your target; with friends or whoever was nearby, report only “${k} of ${n}” and who you asked.`;
+  const col=hw*100>12.5?"var(--bad)":hw*100>7?"var(--warn)":"var(--ok)";
+  $("#range").innerHTML=`<div class="tr"></div><div class="bd" style="left:${lo*100}%;width:${(hi-lo)*100}%;background:color-mix(in srgb,${col} 35%,transparent)"></div><div class="pt" style="left:${p*100}%"></div>`+[0,25,50,75,100].map(t=>`<span class="tk" style="left:${t}%">${t}%</span>`).join("");
+  const lvl=n<96?0:n<385?1:2,L=["🔴","🟡","🟢"],shown=lvl===2&&w<3?1:lvl;
+  $("#light").innerHTML=`<i style="background:${["var(--bad)","var(--warn)","var(--ok)"][shown]}"></i><span><b>${["A hint only","Enough to see the direction","Enough to decide"][shown]}.</b> ${lvl===2&&w<3?"Enough people — but tick the three checks below first. The wrong people give a precise wrong answer.":["With so few people, treat it as an idea to test — not a number to quote.","You can compare options that differ a lot. Small differences may just be chance.","Good enough for most marketing decisions, because you asked the right people."][lvl]}</span>`;
+  $("#rt").innerHTML=`<tr><th>People asked</th><th>Real answer within about</th><th>Good enough for</th></tr>`+LEVELS.map((r,i)=>`<tr class="${i===lvl?"on":""}"><td>${i===0?"fewer than ~100":i===1?"~100 to ~400":"~400 or more"}</td><td>${i===0?"±10% or wider":i===1?"±5% to ±10%":"±5% or closer"}</td><td>${L[i]} ${r[2]}</td></tr>`).join("");
+  const s=lvl===2&&w===3?"ok":lvl===0||w<2?"warn":"warn";
+  note("#v3",w===3?(lvl===2?"ok":"warn"):"warn",w===3?(lvl===2?"Enough people, and the right ones.":`The right people — now ask more of them for a firmer answer (~${LEVELS[Math.min(2,lvl+1)][0]} for the next level).`):`Even 1,000 answers mislead if they're the wrong people or a leading question. Tick only what's true (${w} of 3).`);
+  $("#r3").textContent=`${n} people · ${pc(lo)}–${pc(hi)}`;$("#b3").innerHTML=pill(s,["Hint","Direction","Decide"][shown]);
+  return[s,`${n} people · ${["a hint only","direction","decision-grade"][lvl]}`];
+}
+
+/* ---------- 4 ladder ---------- */
+function ladder(){
+  const [d,i,ins,a]=["l1","l2","l3","l4"].map(val),issues=[];
+  if(!d||!i||!ins||!a)issues.push("Fill in all four rungs.");
+  if(ins){const l=ins.toLowerCase();
+    if(/\d/.test(ins)&&!/\b(because|so|want|need|feel|worry|afraid|hate|love|prefer|don'?t want|can'?t|avoid|enjoy|bored|tired|busy|lonely|stress)/.test(l))issues.push("Your insight still sounds like information. Say <b>why</b> people do it — a need, a feeling, a tension.");
+    else if(!/\b(they|people|students|customers|buyers|shoppers|users|we|he|she|i)\b/.test(l))issues.push("An insight is about people. Who feels or needs what?");
+    if(i&&ins.toLowerCase()===i.toLowerCase())issues.push("The insight repeats the information.");}
+  if(a&&a.split(/\s+/).length<5)issues.push("Make the action specific: what, for whom, when.");
+  const s=issues.length?"warn":"ok";
+  note("#v4",s,issues.length?issues.join("<br>"):"Each rung builds on the one before. Next: how would you test whether the action works?");
+  $("#r4").textContent=a?`Action: ${a}`:"Climb the ladder";$("#b4").innerHTML=pill(s,s==="ok"?"Clear":"Check");
+  return[s,s==="ok"?"Insight → action":"Insight needs a why"];
+}
+
+function update(){
+  const R=[["s1","Brief",...brief()],["s2","Survey",...survey()],["s3","How sure",...sure()],["s4","Insight",...ladder()]];
+  $("#lenses").innerHTML=R.map(([id,t,s,d])=>`<a class="lens" href="#${id}">${pill(s,{ok:"OK",warn:"Check",bad:"Fix",none:"—"}[s])}<span><span class="t">${t}</span><span class="d" style="display:block">${d}</span></span></a>`).join("");
+  $("#dots").innerHTML=R.map(([id,t,s])=>pill(s,t)).join("");
+  const n=+$("#n").value||0,k=+$("#k").value||0;
+  window.__sum=`Business problem: ${val("prob")}
+Objectives: 1) ${val("obj1")} 2) ${val("obj2")}
+Design: ${TYPE[$("#rtype").value]} research using ${MNAME[$("#meth").value]}
+Secondary sources first: ${val("sec")}
+Survey questions:
+${$("#qs").value.split(/\n+/).filter(s=>s.trim()).map((s,i)=>`${i+1}. ${s.trim()}`).join("\n")}
+Result: ${k} of ${n} ${val("what")} → ${$("#k3").textContent} of the target
+Data: ${val("l1")}
+Information: ${val("l2")}
+Insight: ${val("l3")}
+Action: ${val("l4")}`;
+  save();
+}
+document.addEventListener("input",e=>{if(e.target.matches("input,textarea,select"))update()});
+document.addEventListener("change",e=>{if(e.target.matches("select,input[type=checkbox]"))update()});
+$("#copy").addEventListener("click",()=>{const b=$("#copy"),old=b.innerHTML;(navigator.clipboard?navigator.clipboard.writeText(window.__sum):Promise.reject()).then(()=>{b.textContent="Copied ✓"},()=>{prompt("Copy this:",window.__sum)});setTimeout(()=>b.innerHTML=old,1800)});
+$("#reset").addEventListener("click",()=>{ids.forEach(i=>{const e=$("#"+i);if(e.type==="checkbox")e.checked=defaults[i];else e.value=defaults[i]});update()});
+if(innerWidth<600)["s1"].forEach(id=>$("#"+id).open=false);
+update();
+})();
+</script>
+</body>
+</html>

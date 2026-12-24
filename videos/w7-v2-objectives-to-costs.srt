@@ -1,0 +1,462 @@
+1
+00:00:00,508 --> 00:00:04,347
+The owner of Flow writes three costs
+on a whiteboard. Rent.
+
+2
+00:00:05,334 --> 00:00:07,240
+Teacher pay. Mats.
+
+3
+00:00:07,477 --> 00:00:12,191
+Is that enough information
+to decide what one yoga class should cost?
+
+4
+00:00:13,178 --> 00:00:16,856
+A price decision matters
+because it affects both revenue
+
+5
+00:00:17,093 --> 00:00:19,022
+and how many people attend.
+
+6
+00:00:19,259 --> 00:00:22,247
+Revenue is the amount
+collected from sales.
+
+7
+00:00:22,484 --> 00:00:24,827
+In a simple pay-per-visit model,
+
+8
+00:00:25,065 --> 00:00:28,305
+multiply the fee
+by the number of paid visits.
+
+9
+00:00:29,001 --> 00:00:32,403
+Imagine ten people each
+pay four hundred baht.
+
+10
+00:00:32,640 --> 00:00:34,638
+Revenue is four thousand.
+
+11
+00:00:34,876 --> 00:00:38,116
+At three hundred and fifty,
+suppose twelve attend.
+
+12
+00:00:38,354 --> 00:00:43,021
+Revenue reaches four thousand two hundred.
+Did profit also rise?
+
+13
+00:00:43,259 --> 00:00:46,361
+We still need to know what
+those extra visits cost.
+
+14
+00:00:47,057 --> 00:00:49,607
+Internal factors come from the business.
+
+15
+00:00:49,845 --> 00:00:54,305
+Flow can choose its objectives,
+class format and target customers.
+
+16
+00:00:54,542 --> 00:00:56,885
+External factors include demand,
+
+17
+00:00:57,123 --> 00:01:00,916
+competing offers and the rent
+available in its neighbourhood.
+
+18
+00:01:01,153 --> 00:01:04,670
+Which of these can the owner change
+before the next class?
+
+19
+00:01:05,657 --> 00:01:09,473
+Use six steps. Choose an objective.
+Estimate demand.
+
+20
+00:01:09,710 --> 00:01:12,721
+Understand costs. Compare competitors.
+
+21
+00:01:12,958 --> 00:01:14,864
+Select a pricing method.
+
+22
+00:01:15,102 --> 00:01:18,480
+Then set the price
+and review what actually happens.
+
+23
+00:01:18,718 --> 00:01:20,785
+We'll work through the first four now.
+
+24
+00:01:21,480 --> 00:01:24,606
+An objective is the result
+the company wants.
+
+25
+00:01:24,843 --> 00:01:28,245
+Imagine Flow has few bookings
+and bills due soon.
+
+26
+00:01:28,482 --> 00:01:32,252
+A survival objective puts
+immediate cash needs first.
+
+27
+00:01:32,490 --> 00:01:35,960
+Filling unused places may help
+in the short run.
+
+28
+00:01:36,198 --> 00:01:39,323
+It won't solve a permanently
+unprofitable offer.
+
+29
+00:01:40,019 --> 00:01:44,548
+A profit objective asks
+which price leaves the most after costs.
+
+30
+00:01:44,786 --> 00:01:47,773
+The highest price might
+attract too few students.
+
+31
+00:01:48,011 --> 00:01:51,159
+The fullest class might
+require a deep discount.
+
+32
+00:01:51,397 --> 00:01:56,823
+Compare several combinations of price,
+expected attendance and total costs.
+
+33
+00:01:57,519 --> 00:02:02,141
+A market share objective aims
+to win a larger fraction of the market.
+
+34
+00:02:02,378 --> 00:02:05,319
+Flow could make the first
+visit easier to try.
+
+35
+00:02:05,557 --> 00:02:07,440
+Decide how to measure share.
+
+36
+00:02:07,677 --> 00:02:10,918
+Would you count memberships,
+paid visits or revenue?
+
+37
+00:02:11,155 --> 00:02:13,360
+The answer can change the ranking.
+
+38
+00:02:14,056 --> 00:02:18,194
+A quality leadership objective
+might mean experienced teachers
+
+39
+00:02:18,432 --> 00:02:20,568
+and more individual attention.
+
+40
+00:02:20,805 --> 00:02:23,332
+A higher fee could fund smaller groups.
+
+41
+00:02:23,570 --> 00:02:26,948
+The studio has to demonstrate
+what students receive.
+
+42
+00:02:27,186 --> 00:02:30,288
+A premium label alone
+won't pay the bills.
+
+43
+00:02:30,984 --> 00:02:36,342
+Demand is how much customers are willing
+and able to buy at different prices.
+
+44
+00:02:36,579 --> 00:02:39,613
+Compare similar class times
+and instructors.
+
+45
+00:02:39,850 --> 00:02:43,896
+If a cheaper class is always held
+at a more popular hour,
+
+46
+00:02:44,134 --> 00:02:46,224
+can we tell which factor filled it?
+
+47
+00:02:47,211 --> 00:02:49,600
+Imagine a room with twelve spaces.
+
+48
+00:02:49,837 --> 00:02:53,446
+Both a low price
+and a higher price sell all twelve.
+
+49
+00:02:53,684 --> 00:02:57,730
+Do customers have exactly
+the same demand at each price?
+
+50
+00:02:57,967 --> 00:03:00,770
+Check waiting lists
+and turned-away bookings.
+
+51
+00:03:01,008 --> 00:03:03,811
+Capacity can hide differences in demand.
+
+52
+00:03:04,507 --> 00:03:08,921
+A fixed cost stays the same
+over a relevant range of activity.
+
+53
+00:03:09,159 --> 00:03:13,297
+Rent might stay unchanged
+whether ten or twelve people attend.
+
+54
+00:03:13,534 --> 00:03:16,383
+It could jump when Flow
+needs a second room.
+
+55
+00:03:16,621 --> 00:03:20,069
+Always state the period
+and activity you're considering.
+
+56
+00:03:20,764 --> 00:03:23,775
+A variable cost changes with activity.
+
+57
+00:03:24,012 --> 00:03:28,288
+If every visitor uses a towel,
+laundry rises with visits.
+
+58
+00:03:28,526 --> 00:03:32,733
+A teacher paid per class costs
+more when the studio adds classes.
+
+59
+00:03:32,970 --> 00:03:37,937
+But adding one student to an existing
+class may leave that payment unchanged.
+
+60
+00:03:38,633 --> 00:03:40,976
+This is why we name the cost driver.
+
+61
+00:03:41,213 --> 00:03:43,418
+Count teacher fees by sessions.
+
+62
+00:03:43,656 --> 00:03:45,539
+Count laundry by visits.
+
+63
+00:03:45,776 --> 00:03:49,592
+Mats may be purchased in batches
+and replaced over time.
+
+64
+00:03:49,829 --> 00:03:52,633
+Adding every expense
+as if it changed with
+
+65
+00:03:52,870 --> 00:03:55,927
+each new student gives
+a misleading estimate.
+
+66
+00:03:56,623 --> 00:04:00,369
+An unused space in a class
+is perishable capacity.
+
+67
+00:04:00,607 --> 00:04:04,699
+Once the class ends,
+Flow cannot save that space for tomorrow.
+
+68
+00:04:04,936 --> 00:04:07,855
+A discount could fill
+an otherwise empty mat.
+
+69
+00:04:08,092 --> 00:04:12,069
+It could also move a full-price customer
+into the cheaper session.
+
+70
+00:04:12,765 --> 00:04:15,913
+Economists distinguish
+four market structures.
+
+71
+00:04:16,151 --> 00:04:20,841
+Perfect competition has many sellers
+with nearly identical offers.
+
+72
+00:04:21,079 --> 00:04:25,378
+Monopolistic competition has many
+sellers that differentiate.
+
+73
+00:04:25,615 --> 00:04:28,280
+Neighbourhood studios
+with different teachers
+
+74
+00:04:28,518 --> 00:04:31,114
+and routines may fit that second pattern.
+
+75
+00:04:31,810 --> 00:04:37,007
+In an oligopoly a few major sellers
+watch each other's decisions closely.
+
+76
+00:04:37,244 --> 00:04:40,853
+A monopoly has a single seller
+in the relevant market.
+
+77
+00:04:41,090 --> 00:04:43,410
+How you define that market matters.
+
+78
+00:04:43,648 --> 00:04:46,727
+One yoga studio can still
+compete with gyms,
+
+79
+00:04:46,965 --> 00:04:49,377
+home videos and other activities.
+
+80
+00:04:50,073 --> 00:04:53,428
+Before selecting a method,
+bring the evidence together.
+
+81
+00:04:53,666 --> 00:04:56,101
+Does the price support the objective?
+
+82
+00:04:56,339 --> 00:04:58,083
+Will enough people book?
+
+83
+00:04:58,321 --> 00:05:01,400
+Can the studio serve them
+at the expected cost?
+
+84
+00:05:01,638 --> 00:05:04,142
+What alternative
+could they choose instead?
+
+85
+00:05:05,129 --> 00:05:07,357
+Put yourself in the owner's position.
+
+86
+00:05:07,595 --> 00:05:11,802
+Every evening class is full,
+but half the morning mats are empty.
+
+87
+00:05:12,039 --> 00:05:15,671
+Would a discount across
+the entire timetable make sense?
+
+88
+00:05:15,908 --> 00:05:20,460
+It would lower receipts from customers
+who already fill the evening class.
+
+89
+00:05:20,698 --> 00:05:23,478
+Try a small offer
+for one morning session.
+
+90
+00:05:23,716 --> 00:05:26,404
+Check how many bookings are genuinely new
+
+91
+00:05:26,641 --> 00:05:29,146
+and how many simply moved
+from the evening.
+
+92
+00:05:29,383 --> 00:05:32,140
+Then check whether
+the freed places fill again.
+
+93
+00:05:32,836 --> 00:05:36,077
+Remember three things.
+Name the objective first.
+
+94
+00:05:36,314 --> 00:05:39,555
+Estimate demand within
+the limits of capacity.
+
+95
+00:05:39,792 --> 00:05:42,826
+Match each cost to what
+actually makes it rise.
+
+96
+00:05:43,063 --> 00:05:45,866
+Now we're ready
+to compare pricing methods.
+
+97
+00:05:46,562 --> 00:05:48,606
+Bring this question to class.
+
+98
+00:05:48,844 --> 00:05:53,249
+Which costs would you expect a café
+to forget when it sets prices?
+

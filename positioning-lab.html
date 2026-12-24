@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ICMB259 Positioning lab</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="pro.css">
+<link rel="stylesheet" href="lab.css">
+<style>
+.mapcard{padding:14px}
+.mapcard h3{margin:0 0 2px;font:600 16px "Inter Tight",sans-serif}
+.mapcard p{margin:0;font-size:12.5px;color:var(--mute)}
+svg.posmap{width:100%;height:auto;aspect-ratio:1;display:block;margin-top:8px;touch-action:none;user-select:none;-webkit-user-select:none;color:var(--ink)}
+svg.posmap .dot{cursor:grab}
+svg.posmap .dot:active{cursor:grabbing}
+.brow{display:grid;grid-template-columns:14px minmax(0,1fr) 74px 74px 36px;gap:8px;align-items:center;margin-bottom:8px}
+.brow .sw{width:14px;height:14px;border-radius:7px}
+.brow .ig{padding:0 8px}
+.brow .ig input{text-align:center}
+.brow .x{width:36px;height:36px;border-radius:18px;border:1px solid var(--line);background:var(--bg);color:var(--mute);cursor:pointer;font-size:16px}
+.brow.hd{margin-bottom:4px;font-size:11px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--mute)}
+.brow.you .sw{background:var(--lime);border:2px solid #0E3B2E}
+.axrow{display:grid;grid-template-columns:70px minmax(0,1fr) minmax(0,1fr);gap:8px;align-items:center;margin-bottom:8px}
+.axrow>span{font-size:13px;font-weight:600;color:var(--ink2)}
+select{font:inherit;font-size:14.5px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;min-height:44px;padding:0 10px;width:100%}
+.stmt{font-size:17px;line-height:1.55;background:var(--soft);border-radius:14px;padding:14px 16px;margin-top:12px}
+.stmt mark{background:color-mix(in srgb,var(--lime) 45%,transparent);color:inherit;border-radius:4px;padding:0 3px}
+.stmt mark.empty{background:var(--badS);color:var(--bad)}
+.checks{display:flex;flex-direction:column;gap:8px;margin-top:12px}
+.checks label{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--ink2);cursor:pointer;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.checks input{width:18px;height:18px;margin-top:1px;accent-color:#0E3B2E;flex:none}
+.checks b{color:var(--ink)}
+@media(max-width:960px){.col-out .mapcard{order:-1}}
+@media(max-width:520px){.brow{grid-template-columns:12px minmax(0,1fr) 58px 58px 32px;gap:6px}.brow .x{width:32px;height:32px}.axrow{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.axrow>span{grid-column:1/-1}}
+</style>
+</head>
+<body class="lab">
+<header class="wtop">
+  <a class="iconbtn" href="week-5.html" onclick="if(document.referrer&&new URL(document.referrer).origin===location.origin&&history.length>1){history.back();return false}" aria-label="Back"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></a>
+  <b>Positioning lab</b>
+  <span></span>
+</header>
+
+<div class="lhero">
+  <p class="eyebrow">Week 5 · Segmentation, targeting &amp; positioning</p>
+  <h1>Positioning lab</h1>
+  <p class="sub">Map a market the way customers see it, find a gap worth owning, and write the positioning statement for it. The brands below are made-up examples — replace them with the market your group studied.</p>
+  <ol class="how3"><li><b>1</b>Pick two criteria customers use</li><li><b>2</b>Place the rivals</li><li><b>3</b>Claim a gap and write the statement</li></ol>
+</div>
+
+<main class="labgrid">
+<div class="col-in">
+
+  <details class="card lstep" open id="s1">
+    <summary><span class="lnum">1</span><span><h2>Market and customer</h2><span class="res" id="r1"></span></span><span></span><svg class="lchev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <div class="lbody">
+      <p class="llead lead">A map only means something for one kind of customer. Different customers see the same brands differently.</p>
+      <div class="fields">
+        <label class="fld">Category<div class="ig"><input id="cat" type="text" value="bubble tea"></div></label>
+        <label class="fld">Target customer<div class="ig"><input id="tgt" type="text" value="university students"></div></label>
+        <label class="fld">Where<div class="ig"><input id="where" type="text" value="a mall near campus"></div></label>
+      </div>
+    </div>
+  </details>
+
+  <details class="card lstep" open id="s2">
+    <summary><span class="lnum">2</span><span><h2>Two criteria customers use</h2><span class="res" id="r2"></span></span><span id="b2"></span><svg class="lchev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <div class="lbody">
+      <p class="lead">Choose the two things your target really compares when they pick a brand — from your interviews or survey, not your guess. Avoid price against quality: they usually move together and show no gaps.</p>
+      <div class="axrow"><span>Across →</span><div class="ig"><input id="xl" type="text" value="Indulgent" aria-label="Left end of the horizontal axis"></div><div class="ig"><input id="xh" type="text" value="Healthy" aria-label="Right end of the horizontal axis"></div></div>
+      <div class="axrow"><span>Up ↑</span><div class="ig"><input id="yl" type="text" value="Grab and go" aria-label="Bottom end of the vertical axis"></div><div class="ig"><input id="yh" type="text" value="Stay and hang out" aria-label="Top end of the vertical axis"></div></div>
+      <div class="grp">Or start from a common pair</div>
+      <select id="preset" aria-label="Preset criteria">
+        <option value="">Choose a pair…</option>
+        <option value="Indulgent|Healthy|Grab and go|Stay and hang out">Indulgent ↔ healthy · grab and go ↔ stay</option>
+        <option value="Budget|Premium|Standard menu|Make it my way">Budget ↔ premium · standard ↔ make it my way</option>
+        <option value="Global feel|Local feel|For everyone|For people like me">Global ↔ local · for everyone ↔ for people like me</option>
+        <option value="Functional|Fun|Familiar|New and surprising">Functional ↔ fun · familiar ↔ new and surprising</option>
+        <option value="Slow|Fast|Hard to find|Always nearby">Slow ↔ fast · hard to find ↔ always nearby</option>
+      </select>
+      <label class="fld" style="margin-top:12px">Evidence that customers use these<div class="ig"><input id="evid" type="text" placeholder="e.g. 7 of 10 people we interviewed mentioned sugar and where they can sit"></div></label>
+      <div class="note" id="v2"></div>
+    </div>
+  </details>
+
+  <details class="card lstep" open id="s3">
+    <summary><span class="lnum">3</span><span><h2>Place the rivals</h2><span class="res" id="r3"></span></span><span id="b3"></span><svg class="lchev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <div class="lbody">
+      <p class="lead">Score each brand 1–10 on both criteria, as your target sees it — or drag the dots on the map. Place at least five.</p>
+      <div class="brow hd"><span></span><span>Brand</span><span>Across</span><span>Up</span><span></span></div>
+      <div id="brands"></div>
+      <button class="btn sm" id="add" type="button">+ Add a brand</button>
+      <div class="grp">Your brand</div>
+      <div class="brow you"><span class="sw"></span><div class="ig"><input id="ourn" type="text" value="Our new brand" aria-label="Your brand"></div><div class="ig"><input id="ourx" type="number" inputmode="decimal" min="1" max="10" step="0.5" value="8" aria-label="Your brand across"></div><div class="ig"><input id="oury" type="number" inputmode="decimal" min="1" max="10" step="0.5" value="7.5" aria-label="Your brand up"></div><span></span></div>
+      <div class="note" id="v3"></div>
+    </div>
+  </details>
+
+  <details class="card lstep" open id="s4">
+    <summary><span class="lnum">4</span><span><h2>Is the gap worth owning?</h2><span class="res" id="r4"></span></span><span id="b4"></span><svg class="lchev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <div class="lbody">
+      <p class="lead">The dashed circle marks the biggest empty space on your map. Empty doesn't mean good — sometimes a space is empty because nobody wants it. Tick only what your evidence supports.</p>
+      <div class="checks">
+        <label><input type="checkbox" id="g1"><span><b>Enough customers want it.</b> Your target says this combination matters to them.</span></label>
+        <label><input type="checkbox" id="g2"><span><b>We can deliver it.</b> The product, people and place can really live up to it.</span></label>
+        <label><input type="checkbox" id="g3"><span><b>Rivals can't copy it fast.</b> Or we'll be first in customers' minds.</span></label>
+      </div>
+      <div class="note" id="v4"></div>
+    </div>
+  </details>
+
+  <details class="card lstep" open id="s5">
+    <summary><span class="lnum">5</span><span><h2>Positioning statement</h2><span class="res" id="r5"></span></span><span id="b5"></span><svg class="lchev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <div class="lbody">
+      <p class="lead">For [target] who [need], [brand] is the [category] that [key benefit], because [reason to believe].</p>
+      <div class="fields">
+        <label class="fld">Target<div class="ig"><input id="st_t" type="text" placeholder="from step 1"></div></label>
+        <label class="fld">Need or problem<div class="ig"><input id="st_n" type="text" value="want a treat that doesn't undo their workout"></div></label>
+        <label class="fld">Brand<div class="ig"><input id="st_b" type="text" placeholder="your brand"></div></label>
+        <label class="fld">Category<div class="ig"><input id="st_c" type="text" placeholder="from step 1"></div></label>
+        <label class="fld">Key benefit<div class="ig"><input id="st_k" type="text" value="tastes like a treat with half the sugar"></div><small><a href="#" id="sugg">Suggest from my map position</a></small></label>
+        <label class="fld">Reason to believe<div class="ig"><input id="st_r" type="text" value="every drink is sweetened with real fruit, and the sugar is printed on the cup"></div></label>
+      </div>
+      <label class="fld" style="margin-top:12px">Positioning base<select id="base"><option>Attribute or benefit</option><option>Price and quality</option><option>Competitor</option><option>Use or occasion</option><option>User</option><option>Product class</option></select></label>
+      <div class="stmt" id="stmt"></div>
+      <div class="grp">Test it</div>
+      <div class="checks">
+        <label><input type="checkbox" id="t1"><span><b>Important</b> — the benefit matters to this target.</span></label>
+        <label><input type="checkbox" id="t2"><span><b>Distinctive</b> — no rival on the map already owns it.</span></label>
+        <label><input type="checkbox" id="t3"><span><b>Believable</b> — the reason to believe proves it.</span></label>
+      </div>
+      <div class="note" id="v5"></div>
+    </div>
+  </details>
+</div>
+
+<aside class="col-out" aria-label="Map and results">
+  <div class="card mapcard">
+    <h3 id="maph">Positioning map</h3>
+    <p>Drag any dot to move it. Dashed circle = biggest gap.</p>
+    <svg class="posmap" id="map" viewBox="0 0 400 400" role="img" aria-label="Positioning map"></svg>
+  </div>
+  <div class="card lenses" id="lenses"></div>
+  <div class="acts"><button class="btn pri" id="copy" type="button"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Copy statement</button><button class="btn" id="png" type="button">Download map</button></div>
+  <div class="acts"><button class="btn" id="reset" type="button">Reset example</button></div>
+  <p class="meta" style="margin:0;font-size:12px">Your entries are saved on this device only.</p>
+</aside>
+</main>
+<footer>ICMB259 Principles of Marketing · Mahidol University International College</footer>
+
+<script>
+(function(){
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const KEY="icmb-poslab-v1";
+const COLORS=["#2F7D5B","#D08A2B","#3D6FB6","#A04F8F","#6B8E23","#C0392B","#5D6862","#1C9CA0"];
+const DEF_BRANDS=[["Food-court tea stall",3,2],["Global tea chain",2.5,4],["Convenience-store bottled tea",6,1.5],["Premium tea café",4,8],["Fruit-tea bar",7,3.5]];
+const ids=["cat","tgt","where","xl","xh","yl","yh","evid","ourn","ourx","oury","st_t","st_n","st_b","st_c","st_k","st_r","base","g1","g2","g3","t1","t2","t3"];
+const defaults={};ids.forEach(i=>{const e=$("#"+i);defaults[i]=e.type==="checkbox"?e.checked:e.value});
+let brands=DEF_BRANDS.map(b=>b.slice());
+try{const s=JSON.parse(localStorage.getItem(KEY)||"null");if(s){ids.forEach(i=>{const e=$("#"+i);if(s[i]!==undefined){if(e.type==="checkbox")e.checked=s[i];else e.value=s[i]}});if(Array.isArray(s.brands))brands=s.brands}}catch(e){}
+const save=()=>{try{const s={brands};ids.forEach(i=>{const e=$("#"+i);s[i]=e.type==="checkbox"?e.checked:e.value});localStorage.setItem(KEY,JSON.stringify(s))}catch(e){}};
+const val=id=>$("#"+id).value.trim();
+const clamp=v=>Math.max(1,Math.min(10,Math.round(v*2)/2));
+const num=(v,d)=>{v=parseFloat(v);return isFinite(v)?clamp(v):d};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const ICON={ok:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>',warn:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 7v6M12 17h.01"/></svg>',bad:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M7 7l10 10M17 7L7 17"/></svg>',none:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M7 12h10"/></svg>',info:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>'};
+const pill=(s,t)=>`<span class="st ${s}">${ICON[s]}${t}</span>`;
+const note=(id,s,h)=>{const e=$(id);e.className="note"+(s&&s!=="none"?" "+s:"");e.innerHTML=ICON[!s||s==="none"?"info":s]+`<span>${h}</span>`};
+
+function renderRows(){
+  $("#brands").innerHTML=brands.map((b,i)=>`<div class="brow"><span class="sw" style="background:${COLORS[i%COLORS.length]}"></span><div class="ig"><input data-k="n" data-i="${i}" type="text" value="${esc(b[0])}" aria-label="Brand ${i+1}"></div><div class="ig"><input data-k="x" data-i="${i}" type="number" inputmode="decimal" min="1" max="10" step="0.5" value="${b[1]}" aria-label="Across"></div><div class="ig"><input data-k="y" data-i="${i}" type="number" inputmode="decimal" min="1" max="10" step="0.5" value="${b[2]}" aria-label="Up"></div><button class="x" type="button" data-del="${i}" aria-label="Remove ${esc(b[0])}">✕</button></div>`).join("");
+  $("#add").disabled=brands.length>=8;
+}
+const P=36,S=328,px=s=>P+(s-1)/9*S,py=s=>P+S-(s-1)/9*S;
+function gap(){
+  if(brands.length<2)return null;let best=null;
+  for(let x=1;x<=10;x+=0.25)for(let y=1;y<=10;y+=0.25){
+    let r=Math.min(x-1,10-x,y-1,10-y)*1.0+0.6;
+    for(const b of brands){const d=Math.hypot(x-b[1],y-b[2]);if(d<r)r=d}
+    if(!best||r>best[2])best=[x,y,r]}
+  return best;
+}
+function draw(g){
+  const ox=num($("#ourx").value,8),oy=num($("#oury").value,7.5);
+  let h=`<defs><clipPath id="plot"><rect x="${P}" y="${P}" width="${S}" height="${S}" rx="12"/></clipPath></defs><rect x="${P}" y="${P}" width="${S}" height="${S}" rx="12" fill="currentColor" fill-opacity=".03" stroke="currentColor" stroke-opacity=".12"/>`;
+  h+=`<line x1="${P}" x2="${P+S}" y1="${py(5.5)}" y2="${py(5.5)}" stroke="currentColor" stroke-opacity=".35" stroke-width="1.5"/><line y1="${P}" y2="${P+S}" x1="${px(5.5)}" x2="${px(5.5)}" stroke="currentColor" stroke-opacity=".35" stroke-width="1.5"/>`;
+  h+=`<g font-size="12" font-weight="600" fill="currentColor" opacity=".7"><text x="${P+4}" y="${py(5.5)-8}">← ${esc(val("xl"))}</text><text x="${P+S-4}" y="${py(5.5)-8}" text-anchor="end">${esc(val("xh"))} →</text><text x="${px(5.5)}" y="${P-10}" text-anchor="middle">↑ ${esc(val("yh"))}</text><text x="${px(5.5)}" y="${P+S+20}" text-anchor="middle">↓ ${esc(val("yl"))}</text></g>`;
+  if(g)h+=`<g clip-path="url(#plot)"><circle cx="${px(g[0])}" cy="${py(g[1])}" r="${Math.max(10,g[2]/9*S)}" fill="#C6F24E" fill-opacity=".18" stroke="#7BA31A" stroke-width="1.5" stroke-dasharray="6 5"/><text x="${px(g[0])}" y="${py(g[1])+4}" text-anchor="middle" font-size="11" font-weight="600" fill="#5B7E10">Gap</text></g>`;
+  brands.forEach((b,i)=>{const x=px(b[1]),y=py(b[2]),anchor=b[1]>7.5?"end":"start",dx=b[1]>7.5?-12:12;
+    h+=`<g class="dot" data-i="${i}"><circle cx="${x}" cy="${y}" r="16" fill="transparent"/><circle cx="${x}" cy="${y}" r="8" fill="${COLORS[i%COLORS.length]}" stroke="var(--card)" stroke-width="2"/><text x="${x+dx}" y="${y+4}" text-anchor="${anchor}" font-size="11.5" font-weight="500" fill="currentColor">${esc(b[0])}</text></g>`});
+  const x=px(ox),y=py(oy),anchor=ox>7.5?"end":"start",dx=ox>7.5?-16:16;
+  h+=`<g class="dot" data-i="you"><circle cx="${x}" cy="${y}" r="18" fill="transparent"/><path d="${star(x,y,11,5)}" fill="#C6F24E" stroke="#0E3B2E" stroke-width="2"/><text x="${x+dx}" y="${y+4}" text-anchor="${anchor}" font-size="12" font-weight="700" fill="currentColor">${esc(val("ourn")||"You")}</text></g>`;
+  $("#map").innerHTML=h;
+}
+function star(cx,cy,R,r){let d="";for(let i=0;i<10;i++){const a=Math.PI/5*i-Math.PI/2,rr=i%2?r:R;d+=(i?"L":"M")+(cx+rr*Math.cos(a)).toFixed(1)+","+(cy+rr*Math.sin(a)).toFixed(1)}return d+"Z"}
+
+function update(){
+  const cat=val("cat")||"category",tgt=val("tgt")||"your target";
+  $("#r1").textContent=`${cat} · for ${tgt}${val("where")?" · "+val("where"):""}`;
+  $("#maph").textContent=`${cat[0].toUpperCase()+cat.slice(1)} for ${tgt}`;
+  // axes
+  const axes=[val("xl"),val("xh"),val("yl"),val("yh")].map(s=>s.toLowerCase());
+  const pq=axes.some(a=>/price|cheap|expensive|budget|premium/.test(a))&&axes.some(a=>/quality/.test(a));
+  let s2;
+  if(axes.some(a=>!a)){s2="warn";note("#v2","warn","Name both ends of both axes.")}
+  else if(new Set(axes).size<4||[axes[0],axes[1]].sort().join("|")==[axes[2],axes[3]].sort().join("|")){s2="warn";note("#v2","warn","The two axes repeat each other. Each axis needs its own criterion, with two different ends.")}
+  else if(pq){s2="warn";note("#v2","warn","Price and quality usually move together, so brands line up on a diagonal and no real gap appears. Swap one for something customers actually choose on.")}
+  else if(val("evid").trim().length<15){s2="warn";note("#v2","warn","Add your evidence: how do you know your target compares brands on these two things? One real observation per axis.")}
+  else{s2="ok";note("#v2","ok","Two different criteria, and evidence entered. Ask a partner: which customer observation supports each axis?")}
+  $("#r2").textContent=`${val("xl")} ↔ ${val("xh")} · ${val("yl")} ↔ ${val("yh")}`;
+  $("#b2").innerHTML=pill(s2,s2==="ok"?"Ready":"Check");
+  // brands
+  const n=brands.length,s3=n>=5?"ok":"warn";
+  note("#v3",s3,n>=5?`${n} brands mapped. Are any two sitting on top of each other? Then customers can't tell them apart — and neither can you.`:`Map at least five brands — you have ${n}.`);
+  $("#r3").textContent=`${n} rival${n===1?"":"s"} · you at ${num($("#ourx").value,8)}, ${num($("#oury").value,7.5)}`;
+  $("#b3").innerHTML=pill(s3,`${n} mapped`);
+  // gap
+  const g=gap();draw(g);
+  const ox=num($("#ourx").value,8),oy=num($("#oury").value,7.5);
+  const near=brands.map(b=>[b[0],Math.hypot(ox-b[1],oy-b[2])]).sort((a,b)=>a[1]-b[1])[0];
+  const inGap=g&&Math.hypot(ox-g[0],oy-g[1])<=Math.max(1,g[2]);
+  const gx=g?(g[0]>=5.5?val("xh"):val("xl")):"",gy=g?(g[1]>=5.5?val("yh"):val("yl")):"";
+  const gc=["g1","g2","g3"].filter(i=>$("#"+i).checked).length;
+  let s4;
+  if(!g){s4="none";note("#v4","none","Map at least two rivals to find the gap.")}
+  else if(near&&near[1]<1.5){s4="bad";note("#v4","bad",`Your brand sits right next to <b>${esc(near[0])}</b>. Customers will see you as a copy. Move into open space — the biggest gap is towards <b>${esc(gx.toLowerCase())}</b> and <b>${esc(gy.toLowerCase())}</b>.`)}
+  else if(gc===3){s4="ok";note("#v4","ok",`${inGap?"You're in the biggest gap":"You're in open space"}, and your evidence says it's worth owning.`)}
+  else{s4="warn";note("#v4","warn",`${inGap?"You're in the biggest gap":`The biggest gap is towards ${esc(gx.toLowerCase())} and ${esc(gy.toLowerCase())}`}. Before you claim it, check the three questions below with evidence (${gc} of 3 ticked).`)}
+  $("#r4").textContent=g?`Biggest gap: ${gx.toLowerCase()} and ${gy.toLowerCase()}`:"Map rivals first";
+  $("#b4").innerHTML=pill(s4,{ok:"Worth it",warn:`${gc} of 3`,bad:"Too close",none:"—"}[s4]);
+  // statement
+  const f={t:val("st_t")||val("tgt"),n:val("st_n"),b:val("st_b")||val("ourn"),c:val("st_c")||val("cat"),k:val("st_k"),r:val("st_r")};
+  $("#st_t").placeholder=val("tgt");$("#st_c").placeholder=val("cat");$("#st_b").placeholder=val("ourn");
+  const m=(v,l)=>v?`<mark>${esc(v)}</mark>`:`<mark class="empty">[${l}]</mark>`;
+  $("#stmt").innerHTML=`For ${m(f.t,"target")} who ${m(f.n,"need")}, ${m(f.b,"brand")} is the ${m(f.c,"category")} that ${m(f.k,"key benefit")}, because ${m(f.r,"reason to believe")}.`;
+  const filled=Object.values(f).every(Boolean),tc=["t1","t2","t3"].filter(i=>$("#"+i).checked).length;
+  let s5;
+  if(!filled){s5="warn";note("#v5","warn","Fill in every part of the statement.")}
+  else if(tc<3){s5="warn";note("#v5","warn",`Test it with another group: is the benefit important, distinctive and believable? ${tc} of 3 ticked.`)}
+  else{s5="ok";note("#v5","ok",`A complete statement that passes all three tests, using a <b>${esc($("#base").value.toLowerCase())}</b> position. Now make sure every P delivers it.`)}
+  $("#r5").textContent=filled?`${f.b}: ${f.k}`:"Fill in the statement";
+  $("#b5").innerHTML=pill(s5,s5==="ok"?"Passes":"Check");
+  // lenses
+  const L=[["s2","Criteria",s2,s2==="ok"?"Two real criteria":"Needs a check"],["s3","Rivals",s3,`${n} brands mapped`],["s4","Gap",s4,{ok:"Worth owning",warn:`${gc} of 3 checks`,bad:`Too close to ${near?near[0]:"a rival"}`,none:"Map rivals first"}[s4]],["s5","Statement",s5,s5==="ok"?"Passes all 3 tests":filled?`${tc} of 3 tests`:"Incomplete"]];
+  $("#lenses").innerHTML=L.map(([id,t,s,d])=>`<a class="lens" href="#${id}">${pill(s,{ok:"OK",warn:"Check",bad:"Fix",none:"—"}[s])}<span><span class="t">${t}</span><span class="d" style="display:block">${esc(d)}</span></span></a>`).join("");
+  window.__stmt=`${f.c[0]?f.c[0].toUpperCase()+f.c.slice(1):""} for ${f.t}${val("where")?" · "+val("where"):""}
+Map: ${val("xl")} ↔ ${val("xh")} (across) · ${val("yl")} ↔ ${val("yh")} (up)
+Evidence: ${val("evid")||"—"}
+Rivals: ${brands.map(b=>`${b[0]} (${b[1]}, ${b[2]})`).join(", ")}
+${f.b}: (${ox}, ${oy})
+Positioning base: ${$("#base").value}
+For ${f.t} who ${f.n}, ${f.b} is the ${f.c} that ${f.k}, because ${f.r}.`;
+  save();
+}
+
+// events
+$("#brands").addEventListener("input",e=>{const t=e.target,i=+t.dataset.i,k=t.dataset.k;if(isNaN(i))return;if(k==="n")brands[i][0]=t.value;else brands[i][k==="x"?1:2]=num(t.value,brands[i][k==="x"?1:2]);update()});
+$("#brands").addEventListener("click",e=>{const d=e.target.closest("[data-del]");if(!d)return;brands.splice(+d.dataset.del,1);renderRows();update()});
+$("#add").addEventListener("click",()=>{if(brands.length>=8)return;brands.push([`Brand ${brands.length+1}`,5.5,5.5]);renderRows();update();const ins=$$("#brands input[data-k='n']");ins[ins.length-1].select()});
+document.addEventListener("input",e=>{if(e.target.closest("#brands"))return;if(e.target.matches("input,select"))update()});
+document.addEventListener("change",e=>{if(e.target.matches("input[type=checkbox],select"))update()});
+$("#preset").addEventListener("change",e=>{const v=e.target.value;if(!v)return;const [a,b,c,d]=v.split("|");$("#xl").value=a;$("#xh").value=b;$("#yl").value=c;$("#yh").value=d;e.target.value="";update()});
+$("#sugg").addEventListener("click",e=>{e.preventDefault();const ox=num($("#ourx").value,8),oy=num($("#oury").value,7.5);$("#st_k").value=`is ${(ox>=5.5?val("xh"):val("xl")).toLowerCase()} and ${(oy>=5.5?val("yh"):val("yl")).toLowerCase()}`;update();$("#st_k").focus()});
+// drag on map
+const svg=$("#map");let drag=null;
+const toScore=ev=>{const pt=svg.createSVGPoint();pt.x=ev.clientX;pt.y=ev.clientY;const p=pt.matrixTransform(svg.getScreenCTM().inverse());return[clamp(1+(p.x-P)/S*9),clamp(1+(P+S-p.y)/S*9)]};
+svg.addEventListener("pointerdown",e=>{const g=e.target.closest(".dot");if(!g)return;drag=g.dataset.i;svg.setPointerCapture(e.pointerId);e.preventDefault()});
+svg.addEventListener("pointermove",e=>{if(drag==null)return;const [x,y]=toScore(e);if(drag==="you"){$("#ourx").value=x;$("#oury").value=y}else{brands[+drag][1]=x;brands[+drag][2]=y;const r=$$("#brands .brow")[+drag];if(r){r.querySelector("[data-k=x]").value=x;r.querySelector("[data-k=y]").value=y}}update()});
+const end=()=>{drag=null};svg.addEventListener("pointerup",end);svg.addEventListener("pointercancel",end);
+// buttons
+$("#copy").addEventListener("click",()=>{const b=$("#copy"),old=b.innerHTML;(navigator.clipboard?navigator.clipboard.writeText(window.__stmt):Promise.reject()).then(()=>{b.textContent="Copied ✓"},()=>{prompt("Copy this:",window.__stmt)});setTimeout(()=>b.innerHTML=old,1800)});
+$("#png").addEventListener("click",()=>{
+  const clone=svg.cloneNode(true),cs=getComputedStyle(document.body);
+  clone.setAttribute("xmlns","http://www.w3.org/2000/svg");clone.setAttribute("width","1200");clone.setAttribute("height","1200");
+  clone.setAttribute("style",`color:${cs.color};font-family:Inter,Arial,sans-serif`);
+  clone.innerHTML=`<rect width="400" height="400" fill="${getComputedStyle($(".mapcard")).backgroundColor}"/>`+clone.innerHTML.replace(/var\(--card\)/g,"#fff");
+  const url=URL.createObjectURL(new Blob([new XMLSerializer().serializeToString(clone)],{type:"image/svg+xml"}));
+  const img=new Image();img.onload=()=>{const c=document.createElement("canvas");c.width=1200;c.height=1200;c.getContext("2d").drawImage(img,0,0,1200,1200);URL.revokeObjectURL(url);
+    c.toBlob(b=>{const a=document.createElement("a");a.href=URL.createObjectURL(b);a.download="positioning-map.png";document.body.appendChild(a);a.click();a.remove()})};
+  img.src=url});
+$("#reset").addEventListener("click",()=>{ids.forEach(i=>{const e=$("#"+i);if(e.type==="checkbox")e.checked=defaults[i];else e.value=defaults[i]});brands=DEF_BRANDS.map(b=>b.slice());renderRows();update()});
+if(innerWidth<600)$("#s1").open=false;
+renderRows();update();
+})();
+</script>
+</body>
+</html>

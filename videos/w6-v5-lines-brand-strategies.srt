@@ -1,0 +1,376 @@
+1
+00:00:00,508 --> 00:00:03,380
+Ruam's plain oat milk is selling well.
+
+2
+00:00:04,329 --> 00:00:06,649
+The team has money for one launch.
+
+3
+00:00:06,849 --> 00:00:10,710
+Chocolate oat milk, oat yoghurt
+or a cheaper second brand?
+
+4
+00:00:10,910 --> 00:00:12,631
+Which move would you make?
+
+5
+00:00:13,580 --> 00:00:16,545
+Ruam is a fictional Thai oat milk brand.
+
+6
+00:00:16,744 --> 00:00:20,283
+Before adding anything to the shelf,
+let's name what's there.
+
+7
+00:00:20,483 --> 00:00:25,771
+One specific carton, with a particular
+flavour and size, is a product item.
+
+8
+00:00:25,970 --> 00:00:28,866
+Think about the exact
+item a cashier scans.
+
+9
+00:00:29,523 --> 00:00:33,500
+A product line is a family
+of closely related items.
+
+10
+00:00:33,699 --> 00:00:35,490
+Imagine a plain drink,
+
+11
+00:00:35,689 --> 00:00:40,011
+a version that foams easily
+for coffee and a chocolate version.
+
+12
+00:00:40,211 --> 00:00:42,462
+They belong to the oat milk line.
+
+13
+00:00:42,661 --> 00:00:45,993
+A barista is someone
+who prepares coffee drinks.
+
+14
+00:00:46,651 --> 00:00:51,732
+The product mix is the full collection
+of lines and items the company offers.
+
+15
+00:00:51,932 --> 00:00:55,034
+Imagine adding oat yoghurt
+as a second line.
+
+16
+00:00:55,233 --> 00:00:59,440
+The manager now needs three different
+measures to describe the shelf.
+
+17
+00:01:00,098 --> 00:01:02,556
+Width counts the number of product lines.
+
+18
+00:01:02,755 --> 00:01:04,822
+Milk and yoghurt give us two.
+
+19
+00:01:05,021 --> 00:01:09,504
+If the drinks come in ten sizes,
+does that make the mix wider? No.
+
+20
+00:01:09,704 --> 00:01:12,461
+The sizes still belong to the same line.
+
+21
+00:01:13,119 --> 00:01:16,428
+Depth describes the versions
+offered within a product,
+
+22
+00:01:16,627 --> 00:01:19,408
+such as different sizes
+of plain oat milk.
+
+23
+00:01:19,607 --> 00:01:22,548
+Imagine the team offers plain
+in two sizes,
+
+24
+00:01:22,747 --> 00:01:25,574
+barista in one and chocolate in one.
+
+25
+00:01:25,773 --> 00:01:28,645
+How many distinct drink
+cartons can we scan?
+
+26
+00:01:29,594 --> 00:01:33,065
+Length counts all the distinct
+items across the mix.
+
+27
+00:01:33,264 --> 00:01:37,103
+Here we have four drink items.
+Add two yoghurt items.
+
+28
+00:01:37,302 --> 00:01:39,438
+The total length becomes six.
+
+29
+00:01:39,637 --> 00:01:44,488
+If we add a new size of chocolate,
+length changes but width stays at two.
+
+30
+00:01:45,146 --> 00:01:47,443
+Now return to the launch decision.
+
+31
+00:01:47,642 --> 00:01:52,793
+A line extension uses an existing brand
+in its existing category.
+
+32
+00:01:52,992 --> 00:01:55,404
+Ruam chocolate oat milk is one.
+
+33
+00:01:55,603 --> 00:02:00,362
+Buyers recognise the name, and the new
+flavour may bring a new occasion.
+
+34
+00:02:01,020 --> 00:02:05,411
+But what if existing customers simply
+switch from plain to chocolate?
+
+35
+00:02:05,610 --> 00:02:08,874
+Cannibalisation happens
+when sales of the new
+
+36
+00:02:09,073 --> 00:02:12,037
+item take sales away
+from an existing one.
+
+37
+00:02:12,237 --> 00:02:16,167
+Compare the change in total
+contribution across the line,
+
+38
+00:02:16,367 --> 00:02:18,871
+including the cost of another version.
+
+39
+00:02:19,528 --> 00:02:21,940
+A different move is multibranding.
+
+40
+00:02:22,140 --> 00:02:25,587
+The company operates several
+brands in one category.
+
+41
+00:02:25,787 --> 00:02:28,475
+Imagine a second oat drink called Field.
+
+42
+00:02:28,674 --> 00:02:31,523
+The team can give
+it a different personality
+
+43
+00:02:31,722 --> 00:02:34,848
+and price without
+changing Ruam's identity.
+
+44
+00:02:35,506 --> 00:02:38,631
+A fighter brand
+is a second offer designed
+
+45
+00:02:38,830 --> 00:02:41,242
+to compete with a lower-priced rival.
+
+46
+00:02:41,442 --> 00:02:45,211
+Field could defend the company
+against a budget competitor.
+
+47
+00:02:45,410 --> 00:02:49,019
+But what if loyal Ruam
+customers trade down instead?
+
+48
+00:02:49,218 --> 00:02:51,699
+Track where Field's customers came from.
+
+49
+00:02:52,357 --> 00:02:56,564
+A brand extension uses a familiar name
+in a new category.
+
+50
+00:02:56,763 --> 00:02:59,452
+Ruam oat yoghurt is an example.
+
+51
+00:02:59,651 --> 00:03:03,536
+Customers may transfer trust
+in the oat milk to the yoghurt.
+
+52
+00:03:03,735 --> 00:03:08,402
+Ask whether the expertise they value
+in a drink is meaningful for a snack.
+
+53
+00:03:09,060 --> 00:03:13,106
+Brand dilution means the name
+loses some of its clear meaning.
+
+54
+00:03:13,305 --> 00:03:15,970
+If the new yoghurt disappoints customers,
+
+55
+00:03:16,169 --> 00:03:19,249
+their opinion
+of the original drink could suffer.
+
+56
+00:03:19,448 --> 00:03:23,609
+An extension should make the brand's
+promise easier to understand.
+
+57
+00:03:24,266 --> 00:03:28,151
+A new brand strategy uses
+a new name in a new category.
+
+58
+00:03:28,350 --> 00:03:32,465
+Ruam's parent company might
+create a separate yoghurt brand.
+
+59
+00:03:32,665 --> 00:03:35,905
+That provides freedom
+to build a different identity.
+
+60
+00:03:36,104 --> 00:03:39,598
+It also means paying to build
+awareness from the beginning.
+
+61
+00:03:40,256 --> 00:03:44,370
+Draw a grid. Across the top,
+existing or new category.
+
+62
+00:03:44,570 --> 00:03:47,488
+Down the side, existing or new brand.
+
+63
+00:03:47,687 --> 00:03:49,938
+Place the chocolate drink, Field,
+
+64
+00:03:50,137 --> 00:03:53,838
+Ruam yoghurt and a separately
+named yoghurt inside.
+
+65
+00:03:54,037 --> 00:03:58,474
+Which two options use the recognition
+Ruam has already earned?
+
+66
+00:03:59,423 --> 00:04:01,789
+One further option is co-branding.
+
+67
+00:04:01,989 --> 00:04:04,792
+Two brands appear together
+on a joint offer.
+
+68
+00:04:04,991 --> 00:04:09,221
+Ruam could create an oat latte
+with a fictional café chain.
+
+69
+00:04:09,420 --> 00:04:12,270
+The café brings recipes and customers.
+
+70
+00:04:12,469 --> 00:04:16,008
+Ruam brings the oat drink
+and a reason to try it.
+
+71
+00:04:16,666 --> 00:04:20,574
+What happens if the latte tastes
+different across branches?
+
+72
+00:04:20,773 --> 00:04:23,070
+Buyers may blame both partners.
+
+73
+00:04:23,269 --> 00:04:27,499
+Agree on preparation, quality checks
+and who handles complaints.
+
+74
+00:04:27,699 --> 00:04:29,996
+A visible partnership works best
+
+75
+00:04:30,195 --> 00:04:33,642
+when both sides contribute
+something customers value.
+
+76
+00:04:34,300 --> 00:04:38,530
+Three ideas. Measure the shelf
+using width, length and depth.
+
+77
+00:04:38,729 --> 00:04:41,717
+Ask what happens to the brand
+and the category.
+
+78
+00:04:41,916 --> 00:04:43,799
+Then check for lost sales,
+
+79
+00:04:43,998 --> 00:04:47,860
+confused buyers and damage
+to trust before expanding.
+
+80
+00:04:48,517 --> 00:04:50,561
+Bring this question to class.
+
+81
+00:04:50,760 --> 00:04:53,578
+Name a brand extension that went too far.
+

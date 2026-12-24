@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ICMB259 Week 4</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="pro.css">
+</head>
+<body>
+
+<header class="wtop">
+  <a class="iconbtn" href="index.html" aria-label="Back to course"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></a>
+  <b>Week 4</b>
+  <button class="hp" id="hpres"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg>Present</button>
+</header>
+<div class="wintro">
+  <p class="eyebrow">Week 4 of 10 · 2 sessions</p>
+  <h1>Inside the consumer's mind</h1>
+  <div class="prog"><i style="width:40%"></i></div>
+  <nav class="tabs seg" aria-label="Sessions" role="tablist"><a class="tab" role="tab" href="#session-4-1" data-v="session-4-1">4.1 Psychology</a><a class="tab" role="tab" href="#session-4-2" data-v="session-4-2">4.2 Decisions</a></nav>
+</div>
+<main class="band" style="padding-top:18px"><div class="wrap">
+<section id="v-session-4-1" hidden></section>
+<section id="v-session-4-2" hidden></section>
+<div class="wfoot"><nav class="wnav" aria-label="Course"><a href="index.html#weeks">All weeks</a><a href="index.html#cases">Cases</a><a href="index.html#course">Course info</a></nav><label class="sw"><input type="checkbox" id="inst"> Teaching notes</label></div>
+</div></main>
+<footer>ICMB259 Principles of Marketing · Mahidol University International College</footer>
+<div class="timer" id="timer" hidden role="dialog" aria-label="Activity timer"><div><div class="lbl" id="tl"></div><div class="big" id="tb">--:--</div><div class="row" id="tpre"><button data-m="3">3 min</button><button data-m="5">5 min</button><button data-m="10">10 min</button><button data-m="15">15 min</button><button data-m="20">20 min</button></div><div class="row"><button id="tp">Pause</button><button id="ta">+1 min</button><button id="tx">Close</button></div></div></div>
+
+<div class="pres" id="pres" hidden role="dialog" aria-label="Present mode">
+ <div class="pbar"><b id="pt"></b><span class="sp"></span><span id="pc"></span><button id="ptim" hidden>⏱ Timer</button><button id="pclose">✕ Close</button></div>
+ <div class="ptrack" id="ptrack"></div>
+ <div class="pfoot"><button id="pprev">← Back</button><button id="pnext">Next →</button></div>
+</div>
+<script src="forms.js"></script>
+<script>
+{
+/* ---------- lessons ---------- */
+// step kinds: hook, act (activity, timer), con (concept), web (interactive on this page)
+const caseChip=(k,t,u)=>{const y=(u.match(/\/(20\d\d)\//)||[])[1];return `<p class="casechip"><span class="src ${k}">Kerin</span> <a href="${u}" target="_blank" rel="noopener">${t}</a>${y?`<span class="cy">${y}</span>`:""}</p>`};
+const bars=(rows,src)=>`<div class="fig sd2">${rows.map(([l,v,d])=>`<div${d?' class="do"':''}><span>${l}</span><i style="width:${v}%"></i><b>${v}%</b></div>`).join("")}${src?`<small class="src">${src}</small>`:""}</div>`;
+const workedExample = `<details class="cv-example" open><summary>Worked example · One pair of headphones, three decision rules</summary><div class="cv-inner"><table class="ig-mx ig-spec"><thead><tr><th></th><th>Battery</th><th>Noise cancelling</th><th>Price</th><th>Reviews</th></tr></thead><tbody><tr><th>Pair A</th><td>30 h</td><td>Basic</td><td>฿2,490</td><td>2,100</td></tr><tr><th>Pair B</th><td>40 h</td><td>Strong</td><td>฿3,290</td><td>860</td></tr><tr class="sep"><td colspan="5">What each rule looks at</td></tr><tr><th>Attributes</th><td><i class="same"></i></td><td><i class="same"></i></td><td><i class="same"></i></td><td><i class="off"></i></td></tr><tr class="res"><td colspan="5">Weighs the features against ฿800 more → B, if the features are worth it</td></tr><tr><th>Attitude</th><td><i class="off"></i></td><td><i class="off"></i></td><td><i class="off"></i></td><td><i class="off"></i></td></tr><tr class="res"><td colspan="5">“I just like this brand.” Uses none of the table → whichever feels right</td></tr><tr><th>Shortcut</th><td><i class="off"></i></td><td><i class="off"></i></td><td><i class="off"></i></td><td><i class="same"></i></td></tr><tr class="res"><td colspan="5">“Most reviews wins.” One cue only → A</td></tr></tbody></table><div class="cv-caption">Same two products, three different amounts of information. Before you design a message, ask which rule your buyer uses.</div></div></details>`;
+const FIG={
+wantflow:`<div class="ig-flow"><div><em>1</em><b>Pain point</b>What goes wrong for people before this product exists?</div><div><em>2</em><b>Target</b>Who feels that pain most?</div><div><em>3</em><b>Barriers</b>Price, cost, risk, negative beliefs</div><div><em>4</em><b>Change the attitude</b>Work on feelings, beliefs or behaviour</div></div>`,
+jflow:`<div class="ig-flow ig-flow5"><div><em>1</em><b>Trigger</b>What started it?</div><div><em>2</em><b>Search</b>Where did they look?</div><div><em>3</em><b>Compare</b>Which brands, which criteria?</div><div><em>4</em><b>Buy</b>Where, when, what tipped it?</div><div><em>5</em><b>After</b>Happy? Buy again? Tell others?</div></div>`,
+
+maslow:`<div class="fig pyr"><div style="width:44%" class="dark"><b>Self-actualisation</b>Reach my potential<i>Courses, travel, creative tools</i></div><div style="width:58%" class="mid"><b>Esteem</b>Be respected, show success<i>Luxury brands, premium cards</i></div><div style="width:72%"><b>Belonging</b>Fit in, be loved<i>Gifts, team kits, social apps</i></div><div style="width:86%"><b>Safety</b>Feel secure<i>Insurance, locks, trusted brands</i></div><div style="width:100%"><b>Physiological</b>Survive<i>Food, water, sleep, shelter</i></div></div><p class="meta">One product can serve several levels at once.</p>`,
+motives:`<div class="fig grid2"><div><b>Manifest motives</b>Reasons people admit. <i>A luxury car: "It's safe, comfortable and well made."</i> → Use direct appeals.</div><div><b>Latent motives</b>Reasons people hide or don't notice. <i>"It shows I've made it. People will look up to me."</i> → Use indirect appeals: imagery, settings, who's in the ad.</div></div>`,
+info:`<div class="fig flow"><div><small>1</small><b>Exposure</b>A stimulus reaches the senses</div><div><small>2</small><b>Attention</b>Most of it is screened out</div><div class="mid"><small>3</small><b>Perception</b>We add meaning, shaped by needs and past experience</div><div class="dark"><small>4</small><b>Memory</b>Stored and recalled later</div></div>`,
+memory:`<div class="fig flow"><div><small>Sensory memory</small><b>1–2 seconds</b>Huge capacity, mostly lost</div><div class="mid"><small>Short-term memory</small><b>15–30 seconds</b>Only a handful of items at once</div><div class="dark"><small>Long-term memory</small><b>Can last for life</b>Stored as a network of linked ideas</div></div><p class="meta">Attention moves information to short-term memory; repetition and meaning move it to long-term memory.</p>`,
+abc:`<div class="fig rt3"><div><b>Cognitive · beliefs</b>"Moving apartment is hard work."</div><div><b>Affective · feelings</b>"I'm tired of searching."</div><div><b>Behavioural · intentions</b>"I'd like to own a house within two years."</div></div>`,
+change:`<div class="fig rt3"><div><b>Change feelings</b>Pair the brand with things people already like · make a likeable ad · repeat exposure</div><div><b>Change beliefs</b>About your brand, a rival, or what the ideal product needs · add a new belief · change what the product does for the self</div><div><b>Change behaviour</b>Free samples, trials, discounts, easy access · then loyalty perks and testimonials so people stay</div></div>`,
+process:`<div class="fig flow"><div><small>1</small><b>Need recognition</b>Gap between actual and desired<i>Make the problem visible</i></div><div><small>2</small><b>Information search</b>Memory, people, media<i>Be found, be helpful</i></div><div><small>3</small><b>Evaluation</b>Compare on criteria<i>Set the criteria you win on</i></div><div class="mid"><small>4</small><b>Purchase</b>Where, when, how<i>Make buying easy</i></div><div class="dark"><small>5</small><b>Post-purchase</b>Satisfied or not<i>Reassure, support, keep in touch</i></div></div>`,
+roles:`<div class="fig grid3"><div><b>Initiator</b>Spots the need</div><div><b>Influencer</b>Shapes the choice</div><div><b>Decider</b>Makes the call</div><div><b>Buyer</b>Pays</div><div><b>User</b>Uses it</div><div><b>Often different people</b>Market to each role</div></div>`,
+risks:`<div class="fig grid3"><div><b>Monetary</b>Not worth the money</div><div><b>Functional</b>Won't work as promised</div><div><b>Physical</b>Could harm me</div><div><b>Social</b>Could embarrass me</div><div><b>Psychological</b>Could make me feel bad about myself</div><div><b>Time</b>Could waste my time</div></div><p class="meta">The more risk people feel, the longer they search.</p>`,
+jam:bars([["6 jams on display: shoppers who stopped to taste",40],["24 jams: shoppers who stopped to taste",60],["6 jams: tasters who then bought",30,1],["24 jams: tasters who then bought",3,1]],"Source: Iyengar &amp; Lepper, 2000 (a US supermarket). Later studies found the effect varies a lot."),
+evalm:`<div class="fig rt3"><div><b>Attribute-based</b>Compare brands on criteria that matter: battery, price, size. Common for rational, high-stakes buys.</div><div><b>Attitude-based</b>Go with an overall feeling: "I just like this brand." Common for emotional buys.</div><div><b>Heuristics</b>A shortcut: cheapest, best-known, highest-rated, what I always buy. Fast, but not always the best choice.</div></div>`,
+decoy:`<div class="fig grid2"><div><b>Two options</b>${bars([["Online only · $59",68],["Print + online · $125",32,1]])}</div><div><b>Add a decoy</b>${bars([["Online only · $59",16],["Print only · $125",0],["Print + online · $125",84,1]])}</div></div><p class="meta">Source: Dan Ariely's classroom experiment with The Economist's subscription offer, <i>Predictably Irrational</i> (2008). Nobody chose the decoy, but it made the bundle look like a bargain.</p>`,
+belk:`<div class="fig grid3"><div><b>Physical surroundings</b>Music, smell, lighting, layout, weather</div><div><b>Social surroundings</b>Crowds, queues, staff, who you're with</div><div><b>Time</b>Time of day, season, time pressure</div><div><b>Task</b>For me or a gift? Routine or emergency?</div><div><b>Mood and state</b>Tired, hungry, happy, stressed</div><div><b>Context</b>Options look better or worse next to each other</div></div>`,
+post:`<div class="fig flow"><div><small>After buying</small><b>Dissonance</b>"Did I choose right?"<i>Reassure: reviews, warranty, easy returns</i></div><div><small>Using it</small><b>Consumption</b>Can they use it well?<i>Clear guides, quick support</i></div><div class="mid"><small>Judging it</small><b>Satisfaction</b>Performance vs expectation<i>Don't over-promise</i></div><div class="dark"><small>Coming back</small><b>Loyalty loop</b>Fans skip the search and buy again<i>Build a real bond</i></div></div>`};
+const L={
+"session-4-1":{wk:4,title:"Session 4.1 · Why consumers buy",sub:"Week 4 · Block 1",
+ goals:["Explain motives and needs with Maslow's hierarchy","Tell manifest from latent motives and use the right appeal","Trace how people notice, perceive and remember marketing","Change attitudes through feelings, beliefs or behaviour"],
+ vids:[["Motivation: why we buy", 4.9, "1–5, 8, 11–13", "Motives and motivation; Maslow's hierarchy of needs and how products meet several levels; what arouses a need; manifest vs latent motives; positive and negative motivation.", "videos/w4-v1-motivation.mp4"], ["Perception, learning and memory", 5.9, "15–22", "Exposure, attention and what grabs it; perception through the five senses; perceived vs real quality; behavioural and cognitive learning; sensory, short-term and long-term memory; brand associations.", "videos/w4-v2-perception-learning-memory.mp4"], ["Attitudes and how to change them", 4.9, "23–27", "The three parts of an attitude — beliefs, feelings, intentions — and how marketers change each: conditioning and repeated exposure, new or changed beliefs, the functions a product serves, and samples, trials and loyalty.", "videos/w4-v3-attitudes.mp4"]],
+ steps:[
+ ["hook","What are they really buying?",`<p>People don't buy products; they buy what the product does for them. For each item, list every reason someone might buy it — including the ones they wouldn't say out loud:</p><ul><li>A gym membership</li><li>A perfume</li><li>A luxury watch</li><li>Health insurance</li><li>A coffee at a café you study in</li></ul><p>Circle the reasons people would <b>admit</b>. What's left?</p>`],
+ ["key","Maslow's hierarchy of needs",`${FIG.maslow}`],
+ ["brain","One product, five needs",`<p class="ig-how"><span><b>Groups</b>car, restaurant or smartphone</span><span><b>8 min</b>write</span><span><b>Class</b>guesses the level</span></p><p>Each group takes one product. Write one ad line for each level of Maslow's hierarchy, before you look at the car example.</p><p>Read out two of your lines in random order; the class shows fingers 1–5 to guess the level. Then: which level would you lead with for a first-jobber in Bangkok, and why?</p>`,
+   "Slide 14 has the filled-in car column: economical and easy to drive (physiological), safety features and a trusted name (safety), the most popular car with friends in the ad (belonging), luxury and exclusive options (esteem), go anywhere you want (self-actualisation). Show it after the groups have tried."],
+ ["key","Manifest and latent motives",`${FIG.motives}<p>Motivation can also be <b>positive</b> (get something good: be fit, treat yourself) or <b>negative</b> (avoid something bad: embarrassment, illness, missing out).</p>`],
+ ["disc","Gain or avoid?",`<p>Find two ads on your phone right now: one that promises a gain, one that warns about a loss or embarrassment.</p><ol><li>Which feels more persuasive to you?</li><li>For which products does a negative appeal work best — and when does it backfire?</li></ol>`],
+ ["key","From exposure to memory",`${FIG.info}${FIG.memory}`],
+ ["act","Sense check",`<p>Pick a nearby café, shop or a product package you have with you. Go through the five senses:</p><ul><li><b>See:</b> colours, shapes, lighting, logo</li><li><b>Hear:</b> music, product sounds</li><li><b>Smell:</b> scent, coffee, bakery</li><li><b>Taste:</b> samples, welcome drinks</li><li><b>Touch:</b> texture, weight, temperature</li></ul><p>Which sense does the brand use best? Which does it ignore — and what would you add?</p>`,
+   "Slide 18 has classic examples: a heavier item feels higher quality; bakery smells lift mood. Keep it to observation — what do students notice?"],
+ ["brain","Map a brand's memory",`<p>Our memory links ideas in a network. Put one brand in the centre of a page — a bubble-tea chain, a bank app, a phone brand. In two minutes, write everything it makes you think of: places, people, feelings, colours, moments.</p><ol><li>Compare with another group. Which links are shared?</li><li>Which links would the brand <b>want</b>, and which would it want to break?</li></ol>`],
+ ["key","Attitudes: think, feel, do",`${FIG.abc}<p>Attitudes are hard to change. Marketers work on one part at a time:</p>${FIG.change}`,
+   "Slide 28: a fast-food chain facing 'unhealthy' beliefs shifted focus to happy experiences (feelings), added lighter options (beliefs about the menu) and ran active-lifestyle campaigns (behaviour)."],
+ ["disc","Case: why does nostalgia sell?",caseChip("K","Nostalgia Economy","https://kerinmarketing.com/2026/02/23/nostalgia-economy/")+`<ol><li>Which motives does nostalgia tap — manifest or latent?</li><li>Which part of the attitude does it change: beliefs, feelings or behaviour?</li><li>Why might it work even on people too young to remember the original?</li></ol>`],
+ ["brain","Make people want something new",`<p class="ig-how"><span><b>6 groups</b>one product each</span><span><b>15 min</b>work</span><span><b>Shared deck</b>one slide per group</span><span><b>6 min</b>show and ask</span></p>${FIG.wantflow}<p>Each group gets a product most people don't know they need yet: a home light-based hair-removal device · a smart indoor garden · a shoe deodoriser · headphones that purify the air · a ride-on go-kart kit · an ionic facial steamer.</p><ol><li><b>Pain point:</b> what problems do people have before this product exists, and how does it solve them?</li><li><b>Target:</b> which customers do you want?</li><li><b>Barriers:</b> what negative perceptions, prices, costs or risks stop them buying?</li><li><b>Overcome them:</b> one idea each, using feelings, beliefs or behaviour from the attitude slide.</li></ol>`,
+   "Slides 29–31; past sections' answers are in the customer psychology deck. Watch for groups that list features instead of pain points, and barriers with no fix. Pick two or three groups at random to show their slide; others ask one question. Link each fix back to the attitude model: affect, belief or behaviour."],
+ ["refl","Exit ticket",`<p><b>Tell your group</b> (1 minute): name one thing you bought for a reason you wouldn't usually admit.</p><p class="meta">One or two groups then share with the class.</p>`]],
+ recap:["Motives drive behaviour; Maslow's hierarchy shows that one product can meet several needs.","Manifest motives call for direct appeals; latent motives need indirect ones.","Information goes from exposure to attention, perception and memory; most of it is screened out.","Attitudes combine beliefs, feelings and intentions; change one part at a time."],
+ figs:["maslow","info","abc","change"],
+ review:[["Which level of need?","SORT_MASLOW"],["Manifest or latent?","SORT_MOTIVE"],["Belief, feeling or intention?","SORT_ABC"],["What is the brand changing?","SORT_CHANGE"]],
+ map:[["1–4","Consumer psychology, motives, motivation","v","Video 1"],["5–9","Maslow, products and ads at each level","v","Video 1 + key idea + brainstorm"],["10","Luxury brands and recent trends","x","Dropped — examples date quickly"],["11–12","Need arousal, multiple motives","v","Video 1 + key idea + review"],["13","Positive vs negative motivation","l","Gain-or-avoid discussion"],["14","Motivate for a car, restaurant, phone","l","Brainstorm"],["15–17","Information processing, attention","v","Video 2 + key idea"],["18","Perception through the five senses","v","Video 2 + sense check (specific study claims kept general)"],["19–20","Perception vs reality, learning","v","Video 2"],["21","Memory stages","v","Video 2 + key idea (shown without the '7±2' figure, which later research revised)"],["22","Network model of memory","l","Brand memory map"],["23","Attitude: beliefs, feelings, intentions","v","Video 3 + key idea"],["24–27","Changing feelings, beliefs and behaviour","v","Video 3 + key idea + review"],["28","Fast-food attitude change","l","Teaching note on the key idea"],["29–31","Stimulating desire for new products","l","Brainstorm (prices removed — they change)"]]},
+"session-4-2":{wk:4,title:"Session 4.2 · How consumers decide",sub:"Week 4 · Block 2",
+ goals:["Map the five-stage decision process and the marketing task at each stage","Explain what drives search effort and the six kinds of perceived risk","Recognise choice overload, decision shortcuts and decoys","Manage situational influences and what happens after the purchase"],
+ vids:[["The buying decision process", 4.9, "2–4, 6–8, 11", "What consumers decide; buying roles; the five stages and the marketer's task at each; need recognition, its triggers, and why people put decisions off.", "videos/w4-v4-buying-decision.mp4"], ["Search, risk and choosing", 5.9, "12–17, 21–26", "Pre-purchase and ongoing search; internal and external sources; what drives search effort; six kinds of perceived risk; attribute-based, attitude-based and shortcut decisions; rational vs emotional motives.", "videos/w4-v5-search-risk-choosing.mp4"], ["Buying, situation and after", 5.9, "31–36, 41, 43–47, 50–51, 53", "The final purchase decision; situational influences and store atmosphere; omnichannel buying; post-purchase dissonance, use, satisfaction, disposal, repurchase and the loyalty loop.", "videos/w4-v6-situation-after.mp4"]],
+ steps:[
+ ["hook","Who really decided?",`<p>Think of your last purchase over ฿1,000. Who played each role?</p>${FIG.roles}<p>Share with a partner: was it one person — or five?</p>`],
+ ["key","Five stages of the buying decision",`${FIG.process}<p>People don't always go in order. For big decisions they loop back; for routine buys they skip straight to purchase.</p>`],
+ ["brain","Make the problem visible",`<p>Many needs stay hidden until something shows the gap between where you are and where you'd like to be. Opticians have used quick online eye tests to show people their vision isn't perfect.</p><p>Pick a product — a posture corrector, a water bottle that tracks drinking, a phone battery, a skincare serum, a savings app. Design a <b>quick self-test or reminder</b> that makes people realise they need it.</p>`,
+   "Slide 10 example: premium 'tasteless' ice sold to bars by pointing out impurities in ordinary ice — a brand creating a problem people hadn't noticed. Ask: helpful or manipulative?"],
+ ["disc","Vote first: who searches more?",`<p>For each pair, show <b>1</b> or <b>2</b>: which shopper searches more before buying?</p><ol class="ig-sort abc"><li>1 has bought one before · 2 never has</li><li>1 sees many brands · 2 sees a few</li><li>1 has plenty of time · 2 is in a hurry</li><li>1 faces a risky purchase · 2 a low-risk one</li><li>1 buys something others will see · 2 something private</li></ol>`,"Answers: A 2 · B 1 · C 1 · D 1 · E 1. Slide 14 has the full list, including income, education and how much can be saved by shopping around. Use split votes to show it depends on the product as well as the person."],
+ ["key","Search effort and risk",`<p>People search more when the product is expensive, visible to others, very different between brands, or risky — and when they have time and little experience. They search less when they're in a hurry or already know the category.</p>${FIG.risks}`],
+ ["brain","Take the risk away",`<figure class="photo"><img loading="lazy" src="img/w4-try-mattress.jpg" alt="A shopper lies on a showroom mattress to try it while a staff member explains" width="960" height="540"><figcaption>Trying before buying takes away the risk of a wrong choice.</figcaption></figure><p>Each group picks one purchase: a first car, a mattress bought online, a new skincare brand, a tutoring school, a used phone.</p><ol><li>Which two risks matter most?</li><li>Design one thing the seller could do to reduce each: a guarantee, a trial, reviews, a demo, a certificate.</li></ol>`],
+ ["disc","Too many choices?",`${FIG.jam}<p>More choice attracted more shoppers, but far fewer bought.</p><ol><li>When have you given up because there were too many options?</li><li>A delivery app shows 200 bubble-tea shops. How could it help people choose — without hiding options?</li></ol>`,
+   "Be honest about the evidence: later studies found choice overload in some settings but not others. It's strongest when options are hard to compare or people don't know what they want."],
+ ["key","How people choose",`${FIG.evalm}${workedExample}<p>Rational buys lean on criteria; emotional buys lean on feelings. Smart brands do both: tell people which criteria matter — then show they win on them.</p>`],
+ ["brain","Design a decoy",`${FIG.decoy}<p>Design a drinks menu for a campus café with <b>three sizes</b>. Add a decoy that makes the size you want to sell look like the obvious choice. Explain the trick — then discuss: clever pricing or manipulation?</p>`],
+ ["disc","Vote first: which situation is it?",`<p>Show fingers: <b>1</b> physical surroundings · <b>2</b> social surroundings · <b>3</b> time · <b>4</b> task · <b>5</b> mood and state.</p><ol class="ig-sort abc"><li>You're tired and just want to get home.</li><li>You're only buying bread and milk.</li><li>There's a convenience store just up the street.</li><li>It's 3 a.m. and few shops are open.</li><li>You're out with the kids and don't want a big shopping trip.</li></ol>`,"Answers: A 5 · B 4 · C 1 · D 3 · E 2. From slide 40, which has more examples; all of them explain why a convenience store wins that moment."],
+ ["key","The situation matters",`<p><b>Vote first:</b> same shop, same bags, same prices. In which one would you stay longest and buy most: A, B or C?</p><div class="photo3 stack"><figure><img loading="lazy" src="img/w4-store-bright.jpg" alt="A bright, calm bag shop with two relaxed shoppers" width="960" height="540"><figcaption><b>A</b> Bright and calm</figcaption></figure><figure><img loading="lazy" src="img/w4-store-dim.jpg" alt="The same shop cluttered with boxes and crowded racks" width="960" height="540"><figcaption><b>B</b> Cluttered</figcaption></figure><figure><img loading="lazy" src="img/w4-store-queue.jpg" alt="The same shop with a long, impatient queue at the cashier" width="960" height="540"><figcaption><b>C</b> Long queue</figcaption></figure></div>${FIG.belk}`,"Take the vote by show of hands, then ask what changed: only the situation (surroundings, time pressure, other people). Use the figure to name the five situational factors."],
+ ["debate","Are mega-sale days good for shoppers?",`<p>Double-date sales, countdown timers, flash deals and coins turn shopping into a game.</p><p><b>Take a side:</b> do mega-sale days help shoppers get value — or push them into buying things they don't need? Use the decision stages: which stages do these tactics speed up or skip?</p>`],
+ ["key","After the purchase",`${FIG.post}`,
+   "Slide 48 example: Coca-Cola's '2nd Lives' caps (Vietnam, 2014) turned empty bottles into spray bottles, pencil sharpeners and toys — extending the brand into the disposal stage."],
+ ["brain","Map a real journey",`<p class="ig-how"><span><b>Groups</b>one real purchase per group</span><span><b>12 min</b>interview and map</span><span><b>8 min</b>brand manager</span><span><b>Shared deck</b>two slides per group</span><span><b>6 min</b>gallery</span></p>${FIG.jflow}<ol><li><b>Pick a purchase</b> from someone in your group: mid-priced, with lots of brands to choose from (headphones, a hair dryer, a tumbler, a monitor, a foundation). Not a snack, and not something they bought without comparing.</li><li><b>Interview the buyer</b> and fill in each stage, using the evidence they brought.</li><li><b>Be the brand manager:</b> one action at each stage to win this customer, especially for the brands they <i>didn't</i> pick.</li></ol><p><b>Gallery:</b> read two other groups' slides and add one comment: “The brand that lost should have …”</p>`,
+   "Slide 52 is the exercise; the decision-making deck has the template (brand and model, then recommendations) and past sections' answers. The 'brands they didn't pick' angle is where the best answers come from. This is good practice for the Consumer in the Wild clip."],
+ ["refl","Exit ticket",`<p><b>Tell your group</b> (1 minute): which stage of your last purchase took the longest — and what would have sped it up?</p><p class="meta">One or two groups then share with the class.</p>`]],
+ recap:["Buying decisions move through need recognition, search, evaluation, purchase and post-purchase — with a marketing task at each.","Search effort rises with price, visibility, differences between brands and perceived risk.","People choose by attributes, overall attitude, or shortcuts; too many options and decoys change choices.","Physical, social, time, task and mood factors shape the moment of purchase.","After buying, reduce doubt, help people use the product, and earn a place in the loyalty loop."],
+ figs:["process","risks","evalm","post"],
+ review:[["Which stage is the brand working on?","SORT_STAGE"],["Which kind of risk?","SORT_RISK"],["Attribute, attitude or shortcut?","SORT_EVAL"],["Which situational factor?","SORT_SIT"]],
+ map:[["1–3","Decision making, what consumers decide, buying roles","v","Video 4 + hook"],["4","Five stages and marketing tasks","v","Video 4 + key idea + review"],["5","A shopper's fitness-tracker journey","x","Dropped — brands date quickly; students map their own"],["6–8","Need recognition, triggers, marketing tasks","v","Video 4 (unsourced ads-per-day figure dropped)"],["9","Eye tests on Instagram and via QR codes","l","Make-the-problem-visible brainstorm"],["10","Luxury ice cubes","l","Teaching note"],["11","Hesitation and inaction","v","Video 4"],["12–14","Search types, sources, what drives search effort","v","Video 5 + key idea (unsourced online-research statistics dropped)"],["15–17","Perceived risk, shopper types, marketing tasks","v","Video 5 + key idea + brainstorm"],["18–20","The paradox of choice","l","Discussion (with a note on mixed later evidence)"],["21–26","Evaluation criteria, choice modes, rational vs emotional","v","Video 5 + key idea + review"],["27–30","Ads that pinpoint a criterion","l","Shown live if useful"],["31","Purchase decision and act","v","Video 6 (unsourced '40% change their minds' figure dropped)"],["32–37","Influences, situational factors, atmospherics, mood","v","Video 6 + key idea (unsourced temperature claim dropped)"],["38–39","Contextual effect: the Economist decoy","l","Decoy activity"],["40","Situational-factors exercise","w","After-class review"],["41–42","Omnichannel buying","v","Video 6"],["43–47","Post-purchase, dissonance, consumption, evaluation, disposal","v","Video 6 + key idea (unsourced survey statistics dropped)"],["48–49","Coca-Cola 2nd Lives caps","l","Teaching note"],["50–51","Repurchase, engagement","v","Video 6 (unsourced statistics dropped)"],["52","Decision-journey interview exercise","l","Brainstorm"],["53","Loyalty loop","v","Video 6 + key idea (unsourced lifetime-value figure dropped)"]]}};
+
+const SORTS={
+SORT_MASLOW:{opts:["Physiological","Safety","Belonging","Esteem","Self-actualisation"],items:[
+ ["\"Thirsty? Ice-cold water for ฿10.\"",0,"A basic bodily need."],
+ ["\"Five-star crash rating for your family.\"",1,"Feeling secure."],
+ ["\"Matching tees for your whole squad.\"",2,"Fitting in with a group."],
+ ["\"For those who've made it.\"",3,"Showing success."],
+ ["\"Learn to paint — finally do what you love.\"",4,"Reaching your potential."],
+ ["\"Bank-grade security for your savings.\"",1,"Protection from loss."]]},
+SORT_MOTIVE:{opts:["Manifest","Latent"],items:[
+ ["\"I bought this phone for its camera.\"",0,"A reason people say openly."],
+ ["Buying a designer bag so classmates notice.",1,"A status reason people rarely admit."],
+ ["\"This car is safe and reliable.\"",0,"Easy to say out loud."],
+ ["Joining an expensive gym to feel part of a cool crowd.",1,"A hidden social reason."],
+ ["\"This laptop is light enough to carry all day.\"",0,"A practical, stated reason."]]},
+SORT_ABC:{opts:["Cognitive (belief)","Affective (feeling)","Behavioural (intention)"],items:[
+ ["\"Electric cars are cheaper to run.\"",0,"Something you think is true."],
+ ["\"I love how this café makes me feel.\"",1,"A feeling."],
+ ["\"I'm going to try that new snack this weekend.\"",2,"An intention to act."],
+ ["\"Online banking is safe.\"",0,"A belief."],
+ ["\"Fast-food ads make me feel guilty.\"",1,"An emotion."]]},
+SORT_CHANGE:{opts:["Feelings","Beliefs","Behaviour"],items:[
+ ["A brand runs a warm, funny ad for washing powder.",0,"A likeable ad builds positive feelings."],
+ ["\"Stress drains your vitamins\" — a new belief for a supplement.",1,"Adds a belief people didn't hold."],
+ ["Free samples at the supermarket.",2,"Get people to try first; attitudes follow."],
+ ["Showing the same jingle again and again.",0,"Repeated exposure builds liking."],
+ ["\"Our phones get fewer viruses than rivals'.\"",1,"Changes beliefs about the brand vs rivals."],
+ ["A loyalty card: the tenth coffee is free.",2,"Keeps people buying."]]},
+SORT_STAGE:{opts:["Need recognition","Information search","Evaluation","Purchase","Post-purchase"],items:[
+ ["A free online hearing test.",0,"Shows people a problem they didn't notice."],
+ ["Appearing first when people search the category.",1,"Be found when they look."],
+ ["A comparison table showing where your brand wins.",2,"Shapes the criteria."],
+ ["One-tap checkout and free delivery.",3,"Makes buying easy."],
+ ["A thank-you message with setup tips.",4,"Reduces doubt, helps use."],
+ ["A reminder that your contact lenses are due to run out.",0,"Triggers the need again."]]},
+SORT_RISK:{opts:["Monetary","Functional","Physical","Social","Psychological","Time"],items:[
+ ["\"What if it's not worth ฿5,000?\"",0,"Money."],
+ ["\"What if the battery doesn't last?\"",1,"Performance."],
+ ["\"What if this cream irritates my skin?\"",2,"Harm to the body."],
+ ["\"What if my friends laugh at this haircut?\"",3,"Embarrassment."],
+ ["\"What if I feel bad about myself after buying it?\"",4,"Self-image and wellbeing."],
+ ["\"What if the repair takes all weekend?\"",5,"Lost time."]]},
+SORT_EVAL:{opts:["Attribute-based","Attitude-based","Heuristic (shortcut)"],items:[
+ ["Comparing laptops on weight, battery and price.",0,"Brands judged on criteria."],
+ ["\"I always choose this brand — it reminds me of home.\"",1,"An overall feeling."],
+ ["\"Just get the cheapest one.\"",2,"One rule of thumb."],
+ ["Picking the app with the most five-star reviews.",2,"A shortcut: highest rated."],
+ ["Scoring three phones on camera, storage and screen.",0,"Weighing several attributes."]]},
+SORT_SIT:{opts:["Mood or state","Task","Physical surroundings","Time","Social surroundings"],items:[
+ ["You're tired and just want to get home.",0,"A temporary state."],
+ ["You're buying a gift, not for yourself.",1,"The reason for buying."],
+ ["Soft music and warm lighting make you stay longer.",2,"The store environment."],
+ ["It's 3 a.m. and only one shop is open.",3,"Time of day."],
+ ["You don't want to bump into someone you know.",4,"Who else is around."],
+ ["You're in a big hurry.",3,"Time pressure."]]}};
+
+const EXTRA={"writing": ["Make people want something new", "Map a real journey"], "prep": {"session-4-2": ["Before class · bring one real purchase (on your own)", "<p>Pick something you bought in the last three months that took some thought — not a snack. Bring evidence on your phone: what you searched, reviews you read, chats with friends, the order page or receipt. Hide personal details such as names, addresses and phone numbers.</p><p class='meta'>You'll map it in class in “Map a real journey”. No slides needed.</p>"]}, "blocks": {"session-4-1": [["Motivation", ["Maslow's hierarchy of needs", "One product, five needs", "Manifest and latent motives", "Gain or avoid?"]], ["Perception", ["From exposure to memory", "Sense check"]], ["Attitudes", ["Attitudes: think, feel, do", "Make people want something new"]]], "session-4-2": [["Recognising the need", ["Five stages of the buying decision", "Make the problem visible"]], ["Search and choice", ["Vote first: who searches more?", "Search effort and risk", "Take the risk away", "How people choose"]], ["Situation and after", ["Vote first: which situation is it?", "The situation matters", "After the purchase", "Map a real journey"]]]}, "vfigs": {"session-4-1": [["maslow", "motives"], ["info", "memory"], ["abc", "change"]], "session-4-2": [["process", "roles"], ["risks", "evalm"], ["post"]]}, "flex": {"session-4-1": "Map a brand's memory", "session-4-2": "Design a decoy"}, "mins": {"session-4-1": {"What are they really buying?": 5, "Maslow's hierarchy of needs": 4, "One product, five needs": 12, "Manifest and latent motives": 3, "Gain or avoid?": 6, "From exposure to memory": 5, "Sense check": 8, "Attitudes: think, feel, do": 5, "Make people want something new": 30, "Exit ticket": 3, "Map a brand's memory": 8, "Case: why does nostalgia sell?": 15}, "session-4-2": {"Who really decided?": 5, "Five stages of the buying decision": 4, "Make the problem visible": 10, "Vote first: who searches more?": 3, "Search effort and risk": 3, "Take the risk away": 10, "How people choose": 5, "Vote first: which situation is it?": 3, "The situation matters": 5, "After the purchase": 4, "Map a real journey": 30, "Exit ticket": 3, "Design a decoy": 12, "Too many choices?": 8, "Are mega-sale days good for shoppers?": 15}}, "xtype": {"session-4-1": {"Map a brand's memory": "life", "Case: why does nostalgia sell?": "case"}, "session-4-2": {"Design a decoy": "life", "Too many choices?": "life", "Are mega-sale days good for shoppers?": "case"}}, "slides": {"session-4-1": {"What are they really buying?": {"q": "What are people really buying? Include the reasons they wouldn't say out loud."}, "Maslow's hierarchy of needs": {"q": "One product can meet several levels of need.", "n": 1}, "One product, five needs": {"q": "One product, five ad lines: can the class guess the level?", "sub": "Car, restaurant or smartphone."}, "Manifest and latent motives": {"q": "The reasons people say, and the reasons they don't.", "n": 1}, "Gain or avoid?": {"q": "Find one ad that promises a gain and one that warns of a loss. Which works better?"}, "From exposure to memory": {"q": "Before anyone remembers a brand, they have to notice it.", "n": 2}, "Sense check": {"q": "Which sense does this brand use best, and which does it ignore?"}, "Attitudes: think, feel, do": {"q": "Attitudes are hard to change. Work on one part at a time.", "n": 2}, "Make people want something new": {"q": "Pain point, target, barriers, then change the attitude.", "sub": "One slide per group in the shared deck.", "n": 1}, "Exit ticket": {"q": "One thing you bought for a reason you wouldn't usually admit.", "sub": "Tell your group, then share."}, "Map a brand's memory": {"q": "Put a brand in the middle. What does it make you think of?"}, "Case: why does nostalgia sell?": {"q": "Why does nostalgia sell?"}}, "session-4-2": {"Who really decided?": {"q": "Your last purchase over ฿1,000: who played each role?", "n": 1}, "Five stages of the buying decision": {"q": "Five stages, but people loop back and skip ahead.", "n": 1}, "Make the problem visible": {"q": "How could a brand show people a problem they haven't noticed?"}, "Vote first: who searches more?": {"q": "Which shopper searches more? Show 1 or 2.", "n": 1}, "Search effort and risk": {"q": "The bigger the risk, the longer the search.", "n": 1}, "Take the risk away": {"q": "Which two risks matter most, and how would you remove them?"}, "How people choose": {"q": "Rational buys lean on criteria. Emotional buys lean on feelings.", "n": 1}, "Vote first: which situation is it?": {"q": "Which kind of situation is it? Show 1 to 5.", "n": 1, "sub": "1 physical · 2 social · 3 time · 4 task · 5 mood and state"}, "The situation matters": {"q": "The same shopper buys differently in a different situation.", "n": 1}, "After the purchase": {"q": "The sale isn't the end of the journey.", "n": 1}, "Map a real journey": {"q": "One real purchase, five stages. What should the brands that lost have done?", "sub": "Two slides per group in the shared deck.", "n": 1}, "Exit ticket": {"q": "Which stage of your last purchase took the longest, and what would have sped it up?", "sub": "Tell your group, then share."}, "Design a decoy": {"q": "Add a decoy that makes the size you want to sell look obvious."}, "Too many choices?": {"q": "When have you given up because there were too many options?", "n": 1}, "Are mega-sale days good for shoppers?": {"q": "Do mega-sale days help shoppers, or push them into buying?"}}}};
+/* ---------- helpers ---------- */
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const SRC={K:"Kerin"},MODE={on:"Onsite",off:"Online",tbc:"Onsite or online TBC"};
+const KIND={hook:["k-hook","Hook"],disc:["k-act","Discussion"],brain:["k-act","Brainstorm"],debate:["k-act","Debate"],refl:["k-con","Reflection"],key:["k-con","Key idea"],act:["k-act","Activity"],ex:["k-con","Example"]};
+const TAG={v:["tg-v","Video"],l:["tg-l","Live"],c:["tg-c","Web card"],w:["tg-w","Review game"],x:["tg-x","Moved"]};
+
+function sorter(id){const s=SORTS[id],N=s.items.length;return `<div class="sorter quiz" data-sort="${id}"><div class="qhead"><span class="qn">Question 1 of ${N}</span><span class="qs">0 correct</span></div><div class="qbar"><i style="width:0%"></i></div>${s.items.map((it,i)=>`<div class="si${i?"":" on"}"><p>${it[0]}</p><div class="opts">${s.opts.map((o,j)=>`<button class="opt" data-i="${i}" data-j="${j}">${o}</button>`).join("")}</div><div class="fb" hidden></div></div>`).join("")}<div class="qend" hidden></div><div class="qnav"><button class="qnext" hidden>Next question →</button><button class="reset">Start again</button></div></div>`}
+
+/* ---------- formats, prep, weekly check-in ---------- */
+function fmtPill(k,h){const f=(EXTRA.writing||[]).includes(h)?["fm-w","Writing · group slide"]:k=="act"&&/presentation|pitch/i.test(h)?["fm-p","Presentation"]:k=="refl"?(h=="Back to the start"?["fm-s","Slido"]:["fm-d","Discuss"]):k=="act"?["fm-d","Hands-on"]:["hook","disc","brain","debate"].includes(k)?["fm-d","Discuss"]:null;return f?`<span class="fmt ${f[0]}">${f[1]}</span>`:""}
+const GLOSS=[["Luk Thep","a Thai “child angel” doll, kept for luck"],["Wisesight","a Thai social-listening tool"],["Pantip","Thailand’s biggest online forum"],["LINE","the main chat app in Thailand"],["Songkran","Thai New Year water festival, April"],["Makro","a wholesale chain"],["Lotus’s","a Thai supermarket chain"],["Lotus's","a Thai supermarket chain"],["BTS","the Skytrain"],["Café Amazon","a Thai coffee chain found at PTT petrol stations"],["Shopee","an online marketplace"],["Lazada","an online marketplace"],["Greyhound Café","a Thai restaurant chain started by a fashion brand"],["TMB","a Thai bank, now ttb"],["Isan","northeastern Thailand"],["wai","the Thai greeting with palms pressed together"]];
+function glossIn(root){const seen=new Set(),rx=new RegExp("(^|[^A-Za-z])("+GLOSS.map(g=>g[0].replace(/[.*+?^${}()|[\]\\]/g,"\\$&")).join("|")+")(?![A-Za-z])");
+  const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest(".teach,h1,h2,h3,h4,script,style,.gloss,button,.vtag,.pmode,[data-nogloss]")?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+  const nodes=[];while(w.nextNode())nodes.push(w.currentNode);
+  for(let j=0;j<nodes.length;j++){const n=nodes[j],m=n.nodeValue.match(rx);if(!m)continue;const name=m[2],g=GLOSS.find(x=>x[0]==name);
+    let at=m.index+m[1].length+name.length;if(/^['’]s/.test(n.nodeValue.slice(at)))at+=2;
+    const after=n.splitText(at);nodes.splice(j+1,0,after);if(seen.has(name)||seen.has(g[1]))continue;seen.add(name);seen.add(g[1]);
+    const sp=document.createElement("span");sp.className="gloss";sp.textContent=" ("+g[1]+")";n.parentNode.insertBefore(sp,after)}}
+function beforeBox(key,base){const s=L[key],p=(EXTRA.prep||{})[key],lat=(EXTRA.later||{})[key]||[];
+  const now=s.vids.map((v,i)=>[v,i]).filter(([v,i])=>!lat.includes(i)),later=s.vids.map((v,i)=>[v,i]).filter(([v,i])=>lat.includes(i));
+  if(!now.length&&!p)return "";const mm=m=>Math.max(1,Math.round(m)),tot=now.reduce((a,[v])=>a+v[1],0);
+  const ck=id=>`<input type="checkbox" data-todo="${id}"${store.get("icmb-todo-"+id)=="1"?" checked":""}>`;
+  const items=now.map(([v,i])=>`<li><label class="todo">${ck(key+"-v"+i)}<span>Watch <a href="#${key}-vid${i}">Video ${base+i+1} · ${v[0]}</a> <small>${mm(v[1])} min</small></span></label></li>`);
+  if(p){const task=p[0].replace(/^Before class\s*·\s*/i,"");items.push(`<li><label class="todo">${ck(key+"-prep")}<span><b>${task.charAt(0).toUpperCase()+task.slice(1)}</b></span></label><div class="todo-body">${p[1]}</div></li>`)}
+  const lt=later.length?`<p class="todo-later"><b>Also this week</b> — not needed for class, but on the exam: ${later.map(([v,i])=>`<a href="#${key}-vid${i}">Video ${base+i+1}</a> (${mm(v[1])} min)`).join(", ")}.</p>`:"";
+  return `<div class="prep before" id="${key}-before"><h4>Before class${tot?` · about ${Math.round(tot)} min of video`:""} <span class="todo-count" data-for="${key}"></span></h4><ul class="todos">${items.join("")}</ul>${lt}</div>`}
+function zoneIn(v,key){if(v.querySelector(":scope>section.zone"))return;
+  const N={watch:"1",class:"2",extra:"3",after:"4",case:"2"},hs=[...v.querySelectorAll(":scope>h2.sec")];
+  hs.forEach((h,i)=>{const kind=h.id.slice(key.length+1),z=document.createElement("section");z.className="zone zone-"+kind;h.dataset.label=h.textContent.trim();h.before(z);let n=h;const stop=hs[i+1];while(n&&n!==stop){const nx=n.nextSibling;z.appendChild(n);n=nx}
+    if(N[kind])h.insertAdjacentHTML("afterbegin",`<span class="znum" aria-hidden="true">${kind=="case"&&hs.length>1&&hs[0].id.endsWith("-watch")?"2":N[kind]}</span>`)});
+  const zs=[...v.querySelectorAll(":scope>section.zone")];
+  zs.forEach((z,i)=>{const nx=zs[i+1];if(!nx)return;const h=nx.querySelector("h2.sec");z.insertAdjacentHTML("beforeend",`<a class="znext" href="#${h.id}">Next: ${h.dataset.label} ↓</a>`)});
+  const wk=+key.split("-")[1],sn=key.endsWith("-1")?1:2,last=zs[zs.length-1];
+  if(last){if(sn==1&&L["session-"+wk+"-2"])last.insertAdjacentHTML("beforeend",`<a class="znext znext-s" href="#session-${wk}-2">Next: Session ${wk}.2 →</a>`);
+    else if(sn==2&&wk<10)last.insertAdjacentHTML("beforeend",`<a class="znext znext-s" href="week-${wk+1}.html">Next: Week ${wk+1} →</a>`)}
+  v.querySelectorAll(".run").forEach(r=>{let k=0;[...r.children].forEach(c=>{if(c.classList.contains("part"))k++;c.dataset.p=k%2})});}
+function todoCount(key){const b=document.getElementById(key+"-before");if(!b)return;const c=[...b.querySelectorAll("input[data-todo]")],d=c.filter(x=>x.checked).length;const el=b.querySelector(".todo-count");el.textContent=d+" of "+c.length+" done";b.classList.toggle("alldone",d==c.length)}
+document.addEventListener("change",e=>{const c=e.target.closest&&e.target.closest("input[data-todo]");if(!c)return;store.set("icmb-todo-"+c.dataset.todo,c.checked?"1":"0");todoCount(c.closest(".before").id.replace(/-before$/,""))});
+document.addEventListener("ended",e=>{const v=e.target;if(!v.dataset||!v.dataset.todo)return;store.set("icmb-todo-"+v.dataset.todo,"1");const c=document.querySelector(`input[data-todo="${v.dataset.todo}"]`);if(c){c.checked=true;todoCount(c.closest(".before").id.replace(/-before$/,""))}},true);
+function prepBox(key){const p=(EXTRA.prep||{})[key];return p?`<div class="prep"><h4>${p[0]}</h4>${p[1]}</div>`:""}
+function checkinBox(key,wk){const u=(window.ICMB_FORMS||{})[wk];if(!u)return EXTRA.next&&key.endsWith("-2")?`<div class="checkin"><div class="next"><b>Coming up</b> ${EXTRA.next}</div></div>`:"";if(!key.endsWith("-2")){const k2=key.replace(/-1$/,"-2"),p2=(EXTRA.prep||{})[k2];return key.endsWith("-1")&&L[k2]?(p2?`<p class="checkin-note">📋 Before Session ${wk}.2: ${p2[0].replace(/^Before class\s*·\s*/i,"")}. <a href="#${k2}-before">See what to prepare →</a></p>`:"")+`<p class="checkin-note">📝 This week’s check-in form is at the end of <a href="#${k2}-checkin">Session ${wk}.2 →</a></p>`:""}
+  return `<div class="checkin" id="${key}-checkin"><h3>Week ${wk} check-in &amp; reflection</h3><p>Three quick questions on this week's ideas and one short reflection. About 5 minutes, on your own, before next week's class. Sign in with Google if asked.</p>${u?`<p><a class="go pri" href="${u.replace(/[?&]embedded=true/,"")}" target="_blank" rel="noopener">Open the week ${wk} check-in →</a></p>`:`<p class="meta">This week's form will appear here.</p>`}${EXTRA.next?`<div class="next"><b>Coming up</b> ${EXTRA.next}</div>`:""}</div>`}
+function orderSteps(key){const s=L[key],B=(EXTRA.blocks||{})[key];if(!B)return{core:s.steps,extra:[]};
+  const used=new Set(B.flatMap(b=>b[1])),find=t=>s.steps.find(x=>x[1]==t);
+  const core=s.steps.filter(x=>x[0]=="hook");B.forEach(([lab,ts],j)=>{core.push({part:j+1,label:lab});ts.forEach(t=>core.push(find(t)))});
+  s.steps.filter(x=>x[0]=="refl").forEach(x=>core.push(x));
+  const fx=(EXTRA.flex||{})[key],ex=s.steps.filter(x=>!used.has(x[1])&&x[0]!="hook"&&x[0]!="refl");const XT=(EXTRA.xtype||{})[key]||{},rk=x=>x[1]==fx?0:XT[x[1]]=="life"?1:XT[x[1]]=="case"?2:3;ex.sort((a,b)=>rk(a)-rk(b));
+  return{core,extra:ex}}
+/* ---------- lesson pages ---------- */
+function summaryBox(key,s){return (s.summary?`<h2 class="sec" id="${key}-watch">Nine weeks on one page</h2><p>Each week's core ideas, and how to use them in the exam. Tap a week to go back to its lessons.</p><div class="sumgrid">${s.summary.map(([n,t,ideas,use])=>`<a class="sumcard" href="week-${n}.html"><small>Week ${n}</small><b>${t}</b><ul>${ideas.map(i=>`<li>${i}</li>`).join("")}</ul><p><span>In the exam</span>${use}</p></a>`).join("")}</div>`:"")+(s.caseHtml?`<h2 class="sec" id="${key}-case">Practice case</h2><p>Same shape as the final exam: one new product, six questions on STP and the 4Ps. Try each question before you open its guide.</p><div class="casebox">${s.caseHtml}</div>`:"")}
+function renderLesson(key){
+  const s=L[key],base=key.endsWith("-1")?0:((L[key.replace(/-2$/,"-1")]||{}).vids||[]).length;
+  let n=0;const {core,extra}=orderSteps(key);
+  const MN=(EXTRA.mins||{})[key]||{},FX=(EXTRA.flex||{})[key],XT=(EXTRA.xtype||{})[key]||{};
+  const one=(x,isX)=>{const [k,h,body,note]=x;const mn=MN[h];
+    const [cls,lab]=KIND[k];
+    const inner=body+(note?`<div class="tnote teach"><b>Teaching note</b>${note}</div>`:"");
+    return `<article class="step${isX?" xstep":""}"><div class="t">${isX?"+":++n}</div><div><span class="kind ${cls}">${lab}</span>${fmtPill(k,h)}${isX&&XT[h]?`<span class="xt ${XT[h]}">${XT[h]=="life"?"From your life":"From a case"}</span>`:""}${isX&&h==FX?`<span class="flexb">Flex${mn?` · ≈${mn} min`:""}</span>`:""}${mn?`<span class="teach mins">≈${mn} min</span>`:""}<h3>${h}</h3>${inner}${(EXTRA.call||{})[h]?`<details class="call"><summary>Your call →</summary><p>${EXTRA.call[h]}</p><p class="call-how">Talk it over with your group for a minute, then one group answers: <b>Decide</b> · <b>Because</b> · <b>Risk</b></p></details>`:""}${["disc","brain","debate","refl"].includes(k)?`<button class="tbtn" data-lbl="${h.replace(/"/g,"&quot;")}">⏱ Timer</button>`:""}</div></article>`};
+  const steps=core.map(c=>c.part?`<div class="part"><span>Part ${c.part}</span><b>${c.label}</b></div>`:one(c)).join("");
+  const xsteps=extra.map(x=>one(x,1)).join("");
+  const tot=core.filter(c=>!c.part).reduce((a,c)=>a+(MN[c[1]]||0),0);
+  const vids=s.vids.map(([t,m,sl,cov,url],i)=>{
+    const gh=/^videos\/.*\.(mp4|webm)$/i.test(url),vurl=gh?VBASE+url:url,dur=url?VDUR[url.split("/").pop()]:"";const media=!url?`<div class="thumb">▶</div>`:gh?`<a class="vlink" href="${vurl}" target="_blank" rel="noopener" aria-label="Watch video ${base+i+1} · ${t} (opens in a new tab)"><img loading="lazy" src="${url.replace(/\.(mp4|webm)$/i,".jpg")}" alt=""><span class="vplay">▶</span></a>`:/\.(mp4|webm)$/i.test(url)?`<video data-todo="${key}-v${i}" controls playsinline aria-label="Video ${base+i+1} · ${t}" preload="none" poster="${url.replace(/\.(mp4|webm)$/i,".jpg")}" src="${url}" onloadedmetadata="const s=this.closest('.vid').querySelector('.soon');if(s&&isFinite(this.duration))s.textContent=Math.floor(this.duration/60)+':'+String(Math.round(this.duration%60)).padStart(2,'0')" style="width:100%;border-radius:12px;background:#000"></video>`:`<a class="thumb" href="${url}" target="_blank" rel="noopener" style="text-decoration:none;color:inherit">▶</a>`;
+    const status=!url?`<span class="soon">About ${m} min · coming soon</span>`:gh?`<a class="go" href="${vurl}" target="_blank" rel="noopener">Watch · ${dur||"about "+m+" min"} ↗</a>`:/\.(mp4|webm)$/i.test(url)?`<span class="soon">${VDUR[url.split("/").pop()]||"About "+m+" min"}</span>`:`<a class="go" href="${url}" target="_blank" rel="noopener">Watch · about ${m} min</a>`;
+    const vf=((EXTRA.vfigs||{})[key]||[])[i]||[],vi=((EXTRA.vimg||{})[key]||[])[i],sum=vi?`<img src="${vi}" alt="Summary of video ${base+i+1}" loading="lazy">`:vf.map(f=>FIG[f]||"").join("");
+    const lt=((EXTRA.later||{})[key]||[]).includes(i);
+    return `<div class="vrow" id="${key}-vid${i}"><div class="vid">${media}<span class="vtag ${lt?"wk":"bc"}">${lt?"This week":"Before class"}</span><h4>Video ${base+i+1} · ${t}</h4><p>${cov}</p>${status}<span class="teach meta">From slides ${sl}</span></div>${sum?`<div class="vsum"><small>At a glance · Video ${base+i+1}</small>${sum}</div>`:""}</div>`}).join("");
+  const map=s.map.map(([sl,what,t,where])=>`<tr><td>${sl}</td><td>${what}</td><td><span class="tag ${TAG[t][0]}">${TAG[t][1]}</span></td><td>${where}</td></tr>`).join("");
+  $("#v-"+key).innerHTML=`
+   <div class="lhead"><div><p class="kick">${s.sub}</p><h2>${s.title}</h2></div>
+   <div class="goals"><h4>By the end you can</h4><ul>${s.goals.map(g=>`<li>${g}</li>`).join("")}</ul></div></div>
+   <div class="phase">${s.vids.length?`<a href="#${key}-watch"><b>Watch</b><small>${s.vids.length} short videos</small></a>`:""}${s.summary?`<a href="#${key}-watch"><b>Review map</b><small>Nine weeks, one page</small></a>`:""}${s.caseHtml?`<a href="#${key}-case"><b>Practice case</b><small>Six exam questions</small></a>`:""}<a href="#${key}-class"><b>In class</b><small>Brainstorm, discuss, reflect</small></a>${extra.length?`<a href="#${key}-extra"><b>Extra</b><small>If there's time</small></a>`:""}<a href="#${key}-after"><b>Review</b><small>Recap and review games</small></a>${key.endsWith("-2")&&(window.ICMB_FORMS||{})[s.wk]?`<a href="#${key}-checkin"><b>Check-in</b><small>Weekly form</small></a>`:""}</div>
+   ${beforeBox(key,base)}${summaryBox(key,s)}${s.vids.length?`<h2 class="sec" id="${key}-watch">Watch</h2><p>Short videos, one idea each — the concepts that don't change. Each comes with an at-a-glance summary to check yourself. Current cases and examples happen in class. ${((EXTRA.later||{})[key]||[]).length?`Watch the <b>Before class</b> videos before you come — class starts from them with a five-minute recap. Finish the <b>This week</b> videos before next week; they are on the exam too.`:`Watch before you come: class starts from the videos with a five-minute recap.`}</p>
+   <div class="vlist">${vids}</div>`:""}
+   <h2 class="sec" id="${key}-class">In class</h2><p>${s.vids.length?"Class starts with a short recap of the videos, then you work in groups.":"You work in groups through review and exam practice."} More activities are in Extra.</p>${tot?`<p class="teach meta">Core ≈ ${tot} min${FX?` · Flex ≈ ${MN[FX]||15} min`:""} · 110 min class</p>`:""}
+   <button class="go pbtn" data-p="${key}">▶ Present</button>
+   <div class="run" style="margin-top:14px">${steps}</div>
+   ${extra.length?`<h2 class="sec" id="${key}-extra">Extra</h2><p>Use in class if there's time, or practise on your own. <b>From your life</b> questions need no preparation: think alone for a minute, then talk in pairs. <b>From a case</b> questions work best in groups.${FX?" The one marked <b>Flex</b> fits this class best.":""}</p><button class="go pbtn" data-p="${key}" data-x="1">▶ Present extras</button><div class="run" style="margin-top:14px">${xsteps}</div>`:""}
+   <h2 class="sec" id="${key}-after">Review after class</h2>${checkinBox(key,s.wk)}
+   <div class="recap"><h4>Key takeaways</h4><ul>${s.recap.map(r=>`<li>${r}</li>`).join("")}</ul></div>
+   ${s.figs&&!(EXTRA.vfigs||{})[key]?`<h3 style="margin:24px 0 10px">Key visuals</h3><div class="figs">${s.figs.map(k=>`<div>${FIG[k]}</div>`).join("")}</div>`:""}
+   ${s.review.map(([t,id])=>`<h3 style="margin:24px 0 4px">${t}</h3>${sorter(id)}`).join("")}
+   <div class="teach" style="margin-top:30px"><h2 class="sec" style="margin-top:0">Where each slide went</h2><p class="meta">Videos hold only concepts that stay true every term; examples that date go live in class or are dropped; quick-check questions move to the after-class review.</p>
+   ${(s.map||[]).length?`<table class="stack"><thead><tr><th>Slides</th><th>Content</th><th>Becomes</th><th>Where</th></tr></thead><tbody>${map}</tbody></table>`:""}</div>`;
+}
+
+/* ---------- phase highlight ---------- */
+const phaseSpy=()=>{document.querySelectorAll(".phase").forEach(ph=>{if(!ph.offsetParent)return;const links=[...ph.querySelectorAll('a[href^="#"]')];let cur=links[0];links.forEach(a=>{const t=document.getElementById(a.getAttribute("href").slice(1));if(t&&t.getBoundingClientRect().top<170)cur=a});links.forEach(a=>a.classList.toggle("on",a===cur))})};
+addEventListener("scroll",phaseSpy,{passive:true});addEventListener("hashchange",()=>setTimeout(phaseSpy,60));setTimeout(phaseSpy,300);
+/* ---------- sorter + timer events ---------- */
+document.addEventListener("click",e=>{
+  const o=e.target.closest(".opt");
+  if(o){const box=o.closest(".sorter"),s=SORTS[box.dataset.sort],it=s.items[+o.dataset.i],row=o.closest(".si"),N=s.items.length;
+    if(row.dataset.done)return;row.dataset.done=1;
+    row.querySelectorAll(".opt").forEach(b=>{if(+b.dataset.j==it[1])b.classList.add("right")});
+    const ok=+o.dataset.j==it[1];if(!ok)o.classList.add("wrong");
+    const fb=row.querySelector(".fb");fb.hidden=false;fb.textContent=(ok?"✓ ":"✗ It's "+s.opts[it[1]]+". ")+it[2];fb.className="fb "+(ok?"good":"miss");
+    if(ok)row.dataset.ok=1;
+    box.querySelector(".qs").textContent=`${box.querySelectorAll(".si[data-ok]").length} correct`;
+    box.querySelector(".qbar i").style.width=((+o.dataset.i+1)/N*100)+"%";
+    const nb=box.querySelector(".qnext");nb.hidden=false;nb.textContent=+o.dataset.i<N-1?"Next question →":"See your score →";return}
+  const qn=e.target.closest(".qnext");
+  if(qn){const box=qn.closest(".sorter"),N=SORTS[box.dataset.sort].items.length,items=[...box.querySelectorAll(".si")],i=items.findIndex(x=>x.classList.contains("on"));
+    items[i].classList.remove("on");qn.hidden=true;
+    if(i<N-1){items[i+1].classList.add("on");box.querySelector(".qn").textContent=`Question ${i+2} of ${N}`}
+    else{const k=box.querySelectorAll(".si[data-ok]").length,end=box.querySelector(".qend");end.hidden=false;box.querySelector(".qn").textContent="Finished";
+      end.innerHTML=`<b>${k} of ${N} correct</b><span>${k==N?"All correct — nice work.":k>=N*0.7?"Good. Start again to try the ones you missed.":"Worth another go — reread the key takeaways first."}</span>`}
+    return}
+  const r=e.target.closest(".reset");
+  if(r){const box=r.closest(".sorter");box.outerHTML=sorter(box.dataset.sort);return}
+  const t=e.target.closest(".tbtn");if(t)openTimer(t.dataset.lbl);
+});
+let end=0,left=0,iv=null;
+const fmt=s=>`${Math.floor(s/60)}:${String(s%60).padStart(2,"0")}`;
+function tick(){left=Math.max(0,Math.round((end-Date.now())/1000));$("#tb").textContent=fmt(left);$("#tb").classList.toggle("done",left==0);if(!left){clearInterval(iv);iv=null;$("#tp").textContent="Done"}}
+function openTimer(l){clearInterval(iv);iv=null;left=0;$("#tl").textContent=l;$("#tb").textContent="--:--";$("#tb").classList.remove("done");$("#tp").textContent="Pause";$("#timer").hidden=false;$("#tpre button").focus()}
+function startTimer(m){end=Date.now()+m*60000;$("#tp").textContent="Pause";clearInterval(iv);iv=setInterval(tick,250);tick()}
+$("#tpre").addEventListener("click",e=>{const b=e.target.closest("[data-m]");if(b)startTimer(+b.dataset.m)});
+$("#tp").addEventListener("click",()=>{if(!left)return;if(iv){clearInterval(iv);iv=null;$("#tp").textContent="Resume"}else{end=Date.now()+left*1000;iv=setInterval(tick,250);$("#tp").textContent="Pause"}});
+$("#ta").addEventListener("click",()=>{if(iv)end+=60000;else{left+=60;$("#tb").textContent=fmt(left)}if(!iv&&left){end=Date.now()+left*1000;iv=setInterval(tick,250);$("#tp").textContent="Pause"}});
+$("#tx").addEventListener("click",()=>{clearInterval(iv);iv=null;$("#timer").hidden=true});
+addEventListener("keydown",e=>{if(e.key=="Escape"&&!$("#timer").hidden)$("#tx").click()});
+
+
+/* ---------- present mode ---------- */
+let pIdx=0,pKinds=[];
+const track=$("#ptrack");
+
+const VBASE="https://apiradeewon-alt.github.io/ICMB259/";
+const VDUR={"w1-v1-what-is-marketing.mp4":"2:28","w1-v2-customer-value.mp4":"2:34","w1-v3-marketing-and-society.mp4":"2:47","w1-v4-planning-process.mp4":"2:56","w1-v5-scanning-environment.mp4":"3:40","w1-v6-swot-to-tows.mp4":"3:29","w2-v1-data-to-insight.mp4":"3:26","w2-v2-data-sources.mp4":"3:18","w2-v3-planning-research.mp4":"3:16","w2-v4-qualitative.mp4":"3:13","w2-v5-observation.mp4":"3:14","w2-v6-surveys-experiments.mp4":"3:06","w3-v1-who-buys-who-uses.mp4":"5:14","w3-v2-culture-cross-cultural.mp4":"6:12","w3-v3-subcultures-social-class.mp4":"6:14","w3-v4-groups-reference-groups.mp4":"5:14","w3-v5-influencers-wom-family.mp4":"6:02","w3-v6-personal-factors-self.mp4":"6:14","w4-v1-motivation.mp4":"4:56","w4-v2-perception-learning-memory.mp4":"5:56","w4-v3-attitudes.mp4":"4:56","w4-v4-buying-decision.mp4":"4:56","w4-v5-search-risk-choosing.mp4":"5:56","w4-v6-situation-after.mp4":"5:56","w5-v1-why-segment.mp4":"4:56","w5-v2-four-bases.mp4":"5:56","w5-v3-building-testing-segments.mp4":"5:56","w5-v4-choosing-target.mp4":"5:56","w5-v5-value-differentiation.mp4":"4:56","w5-v6-positioning.mp4":"5:56","w6-v1-what-a-product-is.mp4":"2:56","w6-v2-kinds-of-products.mp4":"2:56","w6-v3-designing-product.mp4":"5:56","w6-v4-packaging-labels-brand.mp4":"5:56","w6-v5-lines-brand-strategies.mp4":"4:56","w6-v6-new-product-ideas.mp4":"2:56","w6-v7-screening-to-launch.mp4":"3:56","w6-v8-life-cycle-portfolio.mp4":"5:56","w7-v1-what-price-means.mp4":"4:56","w7-v2-objectives-to-costs.mp4":"5:56","w7-v3-three-ways-to-price.mp4":"5:56","w7-v4-new-products-elasticity.mp4":"5:56","w7-v5-product-mix-pricing.mp4":"4:56","w7-v6-discounts-segmented.mp4":"3:56","w7-v7-psychological-dynamic.mp4":"3:56","w8-v1-what-channels-do.mp4":"5:56","w8-v2-direct-indirect-length.mp4":"3:56","w8-v3-retail-formats.mp4":"2:56","w8-v4-designing-a-channel.mp4":"4:56","w8-v5-what-shapes-channels.mp4":"5:56","w8-v6-managing-partners.mp4":"5:56","w8-v7-channel-trends.mp4":"5:56","w9-v1-message-gets-through.mp4":"2:56","w9-v10-pr-sponsorship-direct.mp4":"3:56","w9-v11-push-or-pull.mp4":"2:56","w9-v12-5a-path.mp4":"4:56","w9-v2-audience-objectives.mp4":"2:56","w9-v3-big-idea.mp4":"2:56","w9-v4-appeals-styles-sources.mp4":"3:56","w9-v5-channels-integration-measurement.mp4":"5:56","w9-v6-traditional-media.mp4":"2:56","w9-v7-digital-native-branded.mp4":"4:56","w9-v8-instore-ooh-guerrilla.mp4":"3:56","w9-v9-promotion-personal-selling.mp4":"2:56"};
+function slideView(key,k,h,body,num,cls,lab){
+  const sp=((EXTRA.slides||{})[key]||{})[h]||{},d=document.createElement("div");d.innerHTML=body;
+  const vis=[...d.children].filter(e=>e.matches('.fig,.grid2,.grid3,.shot,.slx,[class^="ig-"],[class*=" ig-"],figure,img,.slides,.photo3,.chainfig,.ptiles,details.call:has(.ptiles,.slides,figure,img)')&&!e.matches('.ig-how,.ig-start,.ig-note,.cv-example')).filter((e,i)=>!sp.pick||sp.pick.includes(i)).slice(0,sp.n||9);
+  const how=d.querySelector(".ig-how");
+  let q=sp.q;if(!q){const p=[...d.querySelectorAll(":scope>p")].find(x=>!x.matches(".ig-how,.ig-note,.casechip,.meta"));if(p){q=p.textContent.trim();const m=q.match(/^.{20,160}?[.?!](\s|$)/);if(m)q=m[0].trim();else if(q.length>170)q=q.slice(0,160)+"…"}}
+  const img=sp.img?`<img class="sv-img" src="${sp.img}" alt="">`:"";
+  const right=img||vis.map(e=>e.outerHTML).join("");
+  return `<div class="sv-g${right?"":" solo"}"><div class="sv-t"><p class="sv-k"><span class="pn">${num}</span> <span class="kind ${cls}">${lab}</span></p><h2>${h}</h2>${q?`<p class="sv-q">${q}</p>`:""}${sp.sub?`<p class="sv-s">${sp.sub}</p>`:""}${how?how.outerHTML:""}${(EXTRA.call||{})[h]?`<details class="call sv-call"><summary>Your call →</summary><p>${EXTRA.call[h]}</p><p class="call-how">Talk it over with your group for a minute, then one group answers: <b>Decide</b> · <b>Because</b> · <b>Risk</b></p></details>`:""}</div>${right?`<div class="sv-v">${right}</div>`:""}</div>`;
+}
+function openPres(key,xo){
+  const s=L[key];let n=0;pKinds=["title"];
+  const slides=[`<section class="ps title"><div><p class="kick">ICMB259 · ${s.sub}</p><h2>${s.title}</h2><ul>${s.goals.map(g=>`<li>${g}</li>`).join("")}</ul></div></section>`]
+   .concat((()=>{const {core,extra}=orderSteps(key),sl=(x,isX)=>{const [k,h,body]=x;pKinds.push(k);const [cls,lab]=KIND[k];return `<section class="ps sv">${slideView(key,k,h,body,isX?"+":++n,cls,lab)}</section>`};
+    if(xo){pKinds=["title"];return extra.map(x=>sl(x,1))}
+    return core.map(c=>{if(c.part){pKinds.push("part");return `<section class="ps title"><div><p class="kick">Part ${c.part}</p><h2>${c.label}</h2></div></section>`}return sl(c)})})());
+  track.innerHTML=slides.join("");track.querySelectorAll("img[loading]").forEach(i=>i.loading="eager");$("#pt").textContent=s.title;
+  $("#pres").hidden=false;document.body.style.overflow="hidden";
+  try{document.documentElement.requestFullscreen?.().catch(()=>{})}catch(e){}
+  pIdx=0;track.scrollLeft=0;pUpdate();$("#pnext").focus();requestAnimationFrame(()=>setTimeout(pFit,60));
+}
+function pFit(){track.querySelectorAll("section.sv").forEach(s=>{const v=s.querySelector(".sv-v");if(!v)return;v.style.zoom="";if(s.scrollHeight<=s.clientHeight+4||v.getBoundingClientRect().height<s.clientHeight-24)return;const z=parseFloat(getComputedStyle(v).zoom)||1;let f=z;for(let i=0;i<6&&v.getBoundingClientRect().height>s.clientHeight-24&&f>z*0.6;i++){f*=Math.max(0.6,(s.clientHeight-24)/v.getBoundingClientRect().height)**0.5*0.98;v.style.zoom=f}})}
+function pGo(i){pIdx=Math.max(0,Math.min(track.children.length-1,i));track.scrollTo({left:pIdx*track.clientWidth,behavior:"smooth"});pUpdate()}
+function pUpdate(){$("#pc").textContent=`${pIdx+1} / ${track.children.length}`;$("#ptim").hidden=!["disc","brain","debate","refl","act"].includes(pKinds[pIdx]);$("#pprev").disabled=pIdx==0;$("#pnext").disabled=pIdx==track.children.length-1}
+function closePres(){$("#pres").hidden=true;document.body.style.overflow="";try{if(document.fullscreenElement)document.exitFullscreen().catch(()=>{})}catch(e){}}
+let pst;track.addEventListener("scroll",()=>{clearTimeout(pst);pst=setTimeout(()=>{const i=Math.round(track.scrollLeft/track.clientWidth);if(i!=pIdx){pIdx=i;pUpdate()}},80)});
+$("#pnext").addEventListener("click",()=>pGo(pIdx+1));$("#pprev").addEventListener("click",()=>pGo(pIdx-1));$("#pclose").addEventListener("click",closePres);
+$("#ptim").addEventListener("click",()=>openTimer(track.children[pIdx].querySelector("h2").textContent));
+document.addEventListener("click",e=>{const b=e.target.closest(".pbtn");if(b)openPres(b.dataset.p,b.dataset.x)});
+addEventListener("keydown",e=>{if($("#pres").hidden||!$("#timer").hidden)return;
+  if(["ArrowRight","PageDown"," "].includes(e.key)){e.preventDefault();pGo(pIdx+1)}else if(["ArrowLeft","PageUp"].includes(e.key)){e.preventDefault();pGo(pIdx-1)}else if(e.key=="Escape")closePres()});
+addEventListener("resize",()=>{if(!$("#pres").hidden){track.scrollLeft=pIdx*track.clientWidth;pFit()}});
+$("#hpres").addEventListener("click",()=>{const v=VIEWS.find(x=>!$("#v-"+x).hidden)||VIEWS[0];openPres(v)});
+store.set("icmb-last","4");
+/* ---------- routing ---------- */
+const VIEWS=["session-4-1","session-4-2"];
+function show(){
+  const h=location.hash.slice(1);
+  const v=VIEWS.find(x=>h==x||h.startsWith(x+"-"))||VIEWS[0];
+  VIEWS.forEach(x=>{$("#v-"+x).hidden=x!=v});
+  $$(".tab").forEach(t=>t.setAttribute("aria-selected",t.dataset.v==v));
+  const el=h&&h!=v?document.getElementById(h):null;
+  if(el)requestAnimationFrame(()=>el.scrollIntoView({behavior:"smooth"}));else scrollTo(0,0);
+}
+(()=>{const q=new URLSearchParams(location.search).get("teacher");if(q!==null)store.set("icmb-teacher",q=="0"?"0":"1");if(store.get("icmb-teacher")!="1"){$("#inst").closest(".sw").style.display="none";store.set("icmb-inst","0")}})();
+const inst=$("#inst");inst.checked=store.get("icmb-inst")=="1";document.body.classList.toggle("inst",inst.checked);
+inst.addEventListener("change",()=>{document.body.classList.toggle("inst",inst.checked);store.set("icmb-inst",inst.checked?"1":"0")});
+{let tc=0,tt;const hb=document.querySelector(".wtop b");if(hb)hb.addEventListener("click",()=>{clearTimeout(tt);tt=setTimeout(()=>tc=0,2000);if(++tc<5)return;tc=0;const on=store.get("icmb-teacher")!="1";store.set("icmb-teacher",on?"1":"0");inst.closest(".sw").style.display=on?"":"none";inst.checked=on;document.body.classList.toggle("inst",on);store.set("icmb-inst",on?"1":"0");const m=document.createElement("div");m.className="tmsg";m.textContent=on?"Teacher mode on: notes and timings are showing":"Teacher mode off";document.body.appendChild(m);setTimeout(()=>m.remove(),2500)})}
+renderLesson("session-4-1");renderLesson("session-4-2");VIEWS.forEach(k=>{todoCount(k);const el=document.getElementById("v-"+k);if(el){zoneIn(el,k);glossIn(el);el.querySelectorAll(".casechip").forEach(c=>{if(!c.querySelector(".howcase"))c.insertAdjacentHTML("beforeend",` <a class="howcase" href="index.html#assess-case">How to read a case →</a>`)})}});show();addEventListener("hashchange",show);
+}
+</script>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll(".stack td:not([data-l])")){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest("table").rows[0].cells[i]?.textContent||""}}).observe(document,{childList:true,subtree:true})</script>
+</body>
+</html>

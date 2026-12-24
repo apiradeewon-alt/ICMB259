@@ -1,0 +1,366 @@
+1
+00:00:00,508 --> 00:00:04,393
+A free yoga video,
+a gym membership or a class at Flow.
+
+2
+00:00:05,571 --> 00:00:07,224
+Which is expensive?
+
+3
+00:00:07,652 --> 00:00:12,204
+Before you answer, imagine how much
+time each choice takes from your day.
+
+4
+00:00:13,091 --> 00:00:16,124
+Flow is a fictional
+neighbourhood yoga studio.
+
+5
+00:00:16,553 --> 00:00:19,563
+All our prices are invented
+for this lesson.
+
+6
+00:00:19,991 --> 00:00:24,935
+In the narrow sense, price is the money
+you give up for a product or service.
+
+7
+00:00:25,363 --> 00:00:28,442
+The online video
+has a money price of zero.
+
+8
+00:00:29,329 --> 00:00:33,536
+Take a wider view. What does
+a customer give up to get the benefit?
+
+9
+00:00:33,964 --> 00:00:36,975
+Time, travel, effort and risk all matter.
+
+10
+00:00:37,403 --> 00:00:40,068
+To understand a price decision we need
+
+11
+00:00:40,497 --> 00:00:43,783
+to compare the whole experience
+of each alternative.
+
+12
+00:00:44,670 --> 00:00:47,680
+At home,
+Nan has to find a suitable lesson,
+
+13
+00:00:48,109 --> 00:00:52,132
+move a table and decide whether
+she's doing the movements correctly.
+
+14
+00:00:52,560 --> 00:00:54,489
+She likes the flexibility.
+
+15
+00:00:54,917 --> 00:00:57,674
+On a busy evening, the effort of choosing
+
+16
+00:00:58,103 --> 00:01:00,469
+a video might keep her from starting.
+
+17
+00:01:01,355 --> 00:01:03,399
+Nan already pays for a gym.
+
+18
+00:01:03,828 --> 00:01:07,160
+Joining its yoga class
+costs her no extra money.
+
+19
+00:01:07,589 --> 00:01:09,909
+But it takes forty minutes to get there.
+
+20
+00:01:10,337 --> 00:01:13,577
+The class ends
+after the last convenient bus.
+
+21
+00:01:14,006 --> 00:01:16,441
+How would you count the cost
+of that journey?
+
+22
+00:01:17,619 --> 00:01:19,594
+Flow is a short walk away.
+
+23
+00:01:20,022 --> 00:01:23,953
+The teacher knows Nan is new
+and explains what to expect.
+
+24
+00:01:24,381 --> 00:01:27,622
+To Nan, having a clear
+starting point saves effort.
+
+25
+00:01:28,050 --> 00:01:31,613
+To an experienced student
+who prefers to practise alone,
+
+26
+00:01:32,041 --> 00:01:34,131
+that help might matter much less.
+
+27
+00:01:35,018 --> 00:01:39,892
+Before trying a service, customers
+sometimes use price as a quality cue.
+
+28
+00:01:40,320 --> 00:01:42,318
+If two classes look similar,
+
+29
+00:01:42,747 --> 00:01:47,368
+a higher fee may suggest a smaller class
+or more experienced teacher.
+
+30
+00:01:47,796 --> 00:01:51,681
+What evidence would you need
+before accepting that conclusion?
+
+31
+00:01:52,859 --> 00:01:54,719
+Use a simple equation.
+
+32
+00:01:55,147 --> 00:01:59,676
+Customer value equals perceived
+benefits minus perceived costs.
+
+33
+00:02:00,105 --> 00:02:04,104
+Benefits might include enjoyable
+practice and encouragement.
+
+34
+00:02:04,533 --> 00:02:07,244
+Costs include money, time and effort.
+
+35
+00:02:07,672 --> 00:02:10,314
+Each person weighs
+those things differently.
+
+36
+00:02:11,201 --> 00:02:15,017
+Suppose Flow keeps the same fee
+but offers a clear map,
+
+37
+00:02:15,445 --> 00:02:18,111
+easy booking and an equipment checklist.
+
+38
+00:02:18,539 --> 00:02:21,434
+How does value change
+for a nervous beginner?
+
+39
+00:02:21,863 --> 00:02:25,241
+Removing uncertainty
+can make the experience more
+
+40
+00:02:25,669 --> 00:02:29,485
+attractive without changing
+what appears on the price tag.
+
+41
+00:02:30,372 --> 00:02:34,901
+A reference price is the standard
+someone uses to judge an offer.
+
+42
+00:02:35,329 --> 00:02:38,248
+An internal reference
+price comes from memory.
+
+43
+00:02:38,676 --> 00:02:42,124
+If Nan remembers paying
+three hundred baht for a class,
+
+44
+00:02:42,552 --> 00:02:45,102
+a four hundred baht offer may feel high.
+
+45
+00:02:45,989 --> 00:02:50,817
+An external reference price
+is a comparison visible in the situation.
+
+46
+00:02:51,246 --> 00:02:54,325
+Imagine a nearby studio
+lists a comparable
+
+47
+00:02:54,753 --> 00:02:57,211
+class at five hundred and fifty baht.
+
+48
+00:02:57,640 --> 00:03:01,202
+The same four hundred baht
+might now look reasonable.
+
+49
+00:03:01,631 --> 00:03:04,572
+Check whether the classes
+include the same things.
+
+50
+00:03:05,459 --> 00:03:08,883
+Flow could sell ten sessions
+for three thousand baht.
+
+51
+00:03:09,312 --> 00:03:12,598
+Dividing by ten gives
+three hundred per class.
+
+52
+00:03:13,027 --> 00:03:16,313
+The same offer can feel
+inexpensive per visit
+
+53
+00:03:16,741 --> 00:03:19,821
+but demanding when the full
+amount is due today.
+
+54
+00:03:20,708 --> 00:03:24,638
+What if Nan only uses six sessions
+before the pass ends?
+
+55
+00:03:25,067 --> 00:03:27,318
+Divide three thousand by six.
+
+56
+00:03:27,746 --> 00:03:31,125
+She actually paid five hundred baht
+for each visit.
+
+57
+00:03:31,553 --> 00:03:34,448
+Compare that with paying
+four hundred each time.
+
+58
+00:03:34,877 --> 00:03:36,990
+Which option suits her routine?
+
+59
+00:03:38,168 --> 00:03:40,948
+Place and presentation also matter.
+
+60
+00:03:41,376 --> 00:03:44,870
+A quiet, well-equipped room
+can raise expectations.
+
+61
+00:03:45,298 --> 00:03:48,700
+A confusing booking page
+can reduce confidence.
+
+62
+00:03:49,128 --> 00:03:52,184
+A simple comparison
+showing the total payment,
+
+63
+00:03:52,613 --> 00:03:57,257
+conditions and realistic use helps
+people judge the offer fairly.
+
+64
+00:03:58,144 --> 00:04:00,533
+Let's make the comparison personal.
+
+65
+00:04:00,961 --> 00:04:04,455
+Imagine you can attend four
+classes in the next month.
+
+66
+00:04:04,883 --> 00:04:08,331
+At four hundred baht each
+you would pay sixteen hundred.
+
+67
+00:04:08,759 --> 00:04:12,230
+If a ten-visit pass expired
+at the end of that month,
+
+68
+00:04:12,658 --> 00:04:16,681
+would you spend three thousand
+to get a lower advertised rate?
+
+69
+00:04:17,109 --> 00:04:19,130
+Now change one condition.
+
+70
+00:04:19,558 --> 00:04:22,753
+The pass lasts long enough
+to use all ten visits.
+
+71
+00:04:23,181 --> 00:04:25,915
+Suddenly the package
+could save you money.
+
+72
+00:04:26,344 --> 00:04:29,768
+The price printed on the pass
+stayed exactly the same.
+
+73
+00:04:30,197 --> 00:04:32,379
+Your ability to use it changed.
+
+74
+00:04:33,265 --> 00:04:37,334
+Remember three ideas.
+Count everything the customer gives up.
+
+75
+00:04:37,763 --> 00:04:40,359
+Check the evidence behind a price signal.
+
+76
+00:04:40,787 --> 00:04:45,869
+And ask which reference price makes
+the same offer feel cheap or expensive.
+
+77
+00:04:46,755 --> 00:04:48,799
+Bring this question to class.
+
+78
+00:04:49,228 --> 00:04:53,057
+Something you happily pay "too much" for.
+What makes it worth it?
+

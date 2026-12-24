@@ -1,0 +1,427 @@
+1
+00:00:00,508 --> 00:00:04,669
+A parent reaches into the fridge
+and picks up a carton of Nim Cha.
+
+2
+00:00:05,600 --> 00:00:08,611
+At school,
+a child opens it and takes a sip.
+
+3
+00:00:08,792 --> 00:00:10,583
+Who is the customer here?
+
+4
+00:00:11,514 --> 00:00:14,547
+Nim Cha is our fictional
+Thai milk tea brand.
+
+5
+00:00:14,729 --> 00:00:17,831
+Its team wants families
+to buy a second carton.
+
+6
+00:00:18,013 --> 00:00:20,148
+Whose opinion should they ask for?
+
+7
+00:00:21,080 --> 00:00:23,722
+Start by watching what
+happens in the shop.
+
+8
+00:00:23,903 --> 00:00:27,029
+The parent picks up two cartons,
+turns them around,
+
+9
+00:00:27,210 --> 00:00:29,622
+and reads the ingredients on the back.
+
+10
+00:00:30,262 --> 00:00:32,720
+At this point, the parent is a shopper.
+
+11
+00:00:32,902 --> 00:00:36,211
+A shopper looks for a product
+or compares options.
+
+12
+00:00:36,392 --> 00:00:39,955
+You can shop for half an hour
+and walk away empty-handed.
+
+13
+00:00:40,595 --> 00:00:43,053
+Now the parent pays for one carton.
+
+14
+00:00:43,235 --> 00:00:46,406
+The person who buys
+the product is the customer.
+
+15
+00:00:46,587 --> 00:00:50,725
+In our example, the parent is both
+the shopper and the customer.
+
+16
+00:00:51,365 --> 00:00:54,330
+The child who drinks
+the tea is the consumer.
+
+17
+00:00:54,511 --> 00:00:58,465
+A consumer is the person
+who actually uses the product.
+
+18
+00:00:58,646 --> 00:01:01,311
+The child may never even see the price.
+
+19
+00:01:01,951 --> 00:01:03,765
+What about the word client?
+
+20
+00:01:03,947 --> 00:01:07,808
+We often use it for someone
+who gets a professional service.
+
+21
+00:01:07,990 --> 00:01:12,174
+Imagine Nim Cha hires a designer
+to create the carton.
+
+22
+00:01:12,355 --> 00:01:14,767
+The designer calls Nim Cha a client.
+
+23
+00:01:15,407 --> 00:01:17,474
+These words describe roles.
+
+24
+00:01:17,655 --> 00:01:21,080
+If you choose a drink,
+pay for it and drink it yourself,
+
+25
+00:01:21,262 --> 00:01:23,789
+you play three roles in a single trip.
+
+26
+00:01:23,970 --> 00:01:26,336
+Shopper, customer and consumer.
+
+27
+00:01:26,976 --> 00:01:29,204
+Now let's split those roles again.
+
+28
+00:01:29,385 --> 00:01:32,534
+The parent wants a carton
+that fits in a lunch bag.
+
+29
+00:01:32,715 --> 00:01:36,416
+They also want to know
+how much sugar is in one serving.
+
+30
+00:01:37,056 --> 00:01:39,215
+The child cares about the taste.
+
+31
+00:01:39,396 --> 00:01:43,028
+And there's a small problem
+that nobody in the shop can see.
+
+32
+00:01:43,209 --> 00:01:46,703
+The straw bends before the child
+can push it through the seal.
+
+33
+00:01:47,343 --> 00:01:49,962
+Imagine asking the parent
+at the checkout,
+
+34
+00:01:50,143 --> 00:01:52,141
+“Was the carton easy to carry?”
+
+35
+00:01:52,323 --> 00:01:54,114
+The answer might be yes.
+
+36
+00:01:54,295 --> 00:01:57,006
+Would that tell you whether
+the child could open it?
+
+37
+00:01:57,937 --> 00:01:59,820
+Think about a birthday gift.
+
+38
+00:02:00,002 --> 00:02:03,081
+You want something special
+that fits your budget.
+
+39
+00:02:03,262 --> 00:02:06,526
+Your friend may care more about
+whether it suits their style.
+
+40
+00:02:06,707 --> 00:02:10,224
+The buyer and the user judge
+the same gift differently.
+
+41
+00:02:10,864 --> 00:02:12,747
+Or think about pet food.
+
+42
+00:02:12,928 --> 00:02:15,708
+An owner compares ingredients and price.
+
+43
+00:02:15,890 --> 00:02:18,394
+The cat takes one sniff and walks away.
+
+44
+00:02:18,575 --> 00:02:21,287
+Which one just influenced
+the next purchase?
+
+45
+00:02:22,218 --> 00:02:25,458
+How can we connect what people see
+with what they decide?
+
+46
+00:02:25,640 --> 00:02:28,811
+Here's a simple model
+of consumer behaviour.
+
+47
+00:02:28,992 --> 00:02:30,622
+It has three parts.
+
+48
+00:02:31,262 --> 00:02:32,869
+First, stimuli.
+
+49
+00:02:33,050 --> 00:02:36,383
+These are signals or events
+that can affect a choice.
+
+50
+00:02:36,564 --> 00:02:39,690
+Think of the things
+a marketing team can change.
+
+51
+00:02:40,329 --> 00:02:42,903
+Nim Cha could design a smaller carton.
+
+52
+00:02:43,084 --> 00:02:44,576
+That's the product.
+
+53
+00:02:44,757 --> 00:02:48,320
+It could change the price,
+or put the drink near the checkout.
+
+54
+00:02:48,501 --> 00:02:50,614
+That's a decision about place.
+
+55
+00:02:51,254 --> 00:02:55,484
+A sign showing how the carton fits
+in a lunch bag is promotion.
+
+56
+00:02:55,665 --> 00:03:00,286
+Together, product, price,
+place and promotion are the four Ps.
+
+57
+00:03:00,926 --> 00:03:03,799
+Other signals come
+from outside the business.
+
+58
+00:03:03,980 --> 00:03:08,118
+A change in the family budget
+can affect what feels affordable.
+
+59
+00:03:08,299 --> 00:03:11,977
+A new school routine can change
+what goes into the bag.
+
+60
+00:03:12,617 --> 00:03:15,098
+Next comes the buyer's black box.
+
+61
+00:03:15,280 --> 00:03:19,487
+We use this name because we can't
+see the thinking behind a choice
+
+62
+00:03:19,668 --> 00:03:22,034
+just by watching someone at the fridge.
+
+63
+00:03:22,674 --> 00:03:25,730
+Inside the box are the buyer's
+characteristics
+
+64
+00:03:25,912 --> 00:03:28,416
+and the steps they take
+to make a decision.
+
+65
+00:03:28,597 --> 00:03:32,091
+The parent might compare prices,
+remember a complaint,
+
+66
+00:03:32,272 --> 00:03:34,730
+then decide to try something different.
+
+67
+00:03:35,370 --> 00:03:37,966
+What comes out of the box is a response.
+
+68
+00:03:38,148 --> 00:03:41,342
+Which brand did they choose?
+How much did they buy?
+
+69
+00:03:41,524 --> 00:03:44,994
+Did they buy it now, wait,
+or leave without buying?
+
+70
+00:03:45,926 --> 00:03:49,005
+Suppose the shop records
+one sale of Nim Cha.
+
+71
+00:03:49,186 --> 00:03:51,046
+One parent liked the size.
+
+72
+00:03:51,228 --> 00:03:55,297
+Another might have chosen it because
+the usual drink was sold out.
+
+73
+00:03:55,478 --> 00:03:58,281
+The same response
+can have different causes.
+
+74
+00:03:58,921 --> 00:04:02,783
+Let's open that box and look
+at four groups of influences.
+
+75
+00:04:02,964 --> 00:04:06,688
+Each gives us a different question
+to ask about this family.
+
+76
+00:04:07,328 --> 00:04:11,282
+Cultural factors are learned ways
+of thinking and behaving.
+
+77
+00:04:11,463 --> 00:04:14,865
+What does this family consider
+a normal drink with lunch?
+
+78
+00:04:15,796 --> 00:04:18,507
+Social factors involve other people.
+
+79
+00:04:18,689 --> 00:04:22,757
+What happens when the child asks
+for a drink that friends bring to school?
+
+80
+00:04:23,689 --> 00:04:28,862
+Personal factors include age,
+lifestyle and economic circumstances.
+
+81
+00:04:29,043 --> 00:04:31,732
+How does the parent's
+budget affect the choice?
+
+82
+00:04:32,663 --> 00:04:37,330
+Psychological factors include motivation,
+perception and learning.
+
+83
+00:04:37,511 --> 00:04:41,143
+How might the memory of a bent
+straw change the next decision?
+
+84
+00:04:42,074 --> 00:04:45,269
+These four groups are our map
+for weeks three and four.
+
+85
+00:04:45,450 --> 00:04:49,174
+Back at Nim Cha, the team now
+watches someone use the straw
+
+86
+00:04:49,355 --> 00:04:52,182
+as well as asking the parent
+about the carton.
+
+87
+00:04:52,821 --> 00:04:54,428
+Remember three things.
+
+88
+00:04:54,609 --> 00:04:57,275
+Buying and using can be separate roles.
+
+89
+00:04:57,456 --> 00:05:01,893
+Signals pass through the buyer's
+black box before we see a response.
+
+90
+00:05:02,075 --> 00:05:05,131
+Four groups
+of influences help us ask why.
+
+91
+00:05:05,771 --> 00:05:07,309
+Bring this to class.
+
+92
+00:05:07,490 --> 00:05:11,596
+Name something you buy but don't use,
+or use but don't buy.
+

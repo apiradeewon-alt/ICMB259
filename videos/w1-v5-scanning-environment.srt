@@ -1,0 +1,334 @@
+1
+00:00:00,358 --> 00:00:02,209
+Three years is a long time.
+
+2
+00:00:02,707 --> 00:00:05,859
+What could change around this gym
+that she can't control?
+
+3
+00:00:06,107 --> 00:00:08,299
+Mina found a shophouse near campus.
+
+4
+00:00:08,299 --> 00:00:10,556
+The landlord wants a three-year lease.
+
+5
+00:00:10,556 --> 00:00:14,135
+Remember those beginners
+who felt lost in the crowded gym?
+
+6
+00:00:14,135 --> 00:00:17,757
+Before Mina signs, she needs to know.
+Will that gap last?
+
+7
+00:00:18,255 --> 00:00:19,457
+Start with PESTLE.
+
+8
+00:00:19,457 --> 00:00:22,815
+Its six letters help Mina
+scan the wider environment.
+
+9
+00:00:23,063 --> 00:00:26,173
+P is political.
+What does the government want to do?
+
+10
+00:00:26,173 --> 00:00:28,855
+It might encourage
+more people to exercise.
+
+11
+00:00:29,103 --> 00:00:32,427
+E is economic.
+Electricity costs are rising.
+
+12
+00:00:32,427 --> 00:00:36,197
+Can Mina cover higher bills
+when students are on tight budgets?
+
+13
+00:00:36,445 --> 00:00:39,449
+S is social.
+More young people care about health.
+
+14
+00:00:39,449 --> 00:00:42,174
+Yet beginners may feel judged
+in big gyms.
+
+15
+00:00:42,422 --> 00:00:44,044
+T is technological.
+
+16
+00:00:44,044 --> 00:00:47,025
+Fitness watches and apps
+track workouts at home.
+
+17
+00:00:47,025 --> 00:00:49,111
+What can Mina offer that a watch can't?
+
+18
+00:00:49,359 --> 00:00:52,213
+L is legal.
+Which rules are in force today?
+
+19
+00:00:52,213 --> 00:00:54,811
+Mina must protect members' personal data.
+
+20
+00:00:54,811 --> 00:00:57,195
+Breaking those rules can bring penalties.
+
+21
+00:00:57,443 --> 00:00:59,550
+The last E is environmental.
+
+22
+00:00:59,550 --> 00:01:03,726
+Heat and poor air quality
+can push people to exercise indoors.
+
+23
+00:01:03,974 --> 00:01:06,231
+Here's how to tell political from legal.
+
+24
+00:01:06,231 --> 00:01:09,283
+A government campaign encourages
+people to get active.
+
+25
+00:01:09,283 --> 00:01:10,578
+That's political.
+
+26
+00:01:10,578 --> 00:01:13,517
+A rule the government
+can enforce today is legal.
+
+27
+00:01:14,015 --> 00:01:16,378
+What about a proposal to change that rule?
+
+28
+00:01:16,378 --> 00:01:19,999
+That's a political signal.
+Check when the new rule takes effect.
+
+29
+00:01:20,247 --> 00:01:23,165
+Now look closer.
+Could Mina earn a profit here?
+
+30
+00:01:23,165 --> 00:01:26,403
+Porter's five forces show
+where the pressure comes from.
+
+31
+00:01:26,651 --> 00:01:28,093
+First, rivalry.
+
+32
+00:01:28,093 --> 00:01:31,723
+The chain gym and nearby studios
+compete for the same members.
+
+33
+00:01:31,723 --> 00:01:34,641
+If they cut prices,
+Mina may have to respond.
+
+34
+00:01:34,889 --> 00:01:37,039
+Second, the threat of new entrants.
+
+35
+00:01:37,039 --> 00:01:41,279
+If a small studio is easy to open,
+others could copy her idea.
+
+36
+00:01:41,527 --> 00:01:45,746
+Third, substitutes.
+People can exercise without joining a gym.
+
+37
+00:01:45,746 --> 00:01:47,688
+They can follow free workout videos,
+
+38
+00:01:47,688 --> 00:01:50,903
+run in the park,
+or join a campus sports club.
+
+39
+00:01:51,151 --> 00:01:52,673
+Fourth, buyer power.
+
+40
+00:01:52,673 --> 00:01:55,477
+Members can switch gyms
+at the end of each month.
+
+41
+00:01:55,477 --> 00:01:58,267
+That makes it harder for Mina
+to raise prices.
+
+42
+00:01:58,515 --> 00:02:00,177
+Fifth, supplier power.
+
+43
+00:02:00,177 --> 00:02:02,969
+The landlord could ask for
+higher rent at renewal.
+
+44
+00:02:02,969 --> 00:02:06,654
+Good trainers are hard to keep,
+so they can ask for higher pay.
+
+45
+00:02:06,902 --> 00:02:09,030
+Which forces look strongest here?
+
+46
+00:02:10,108 --> 00:02:12,066
+Substitutes and buyer power.
+
+47
+00:02:12,066 --> 00:02:15,922
+Beginners have free options,
+and paying members can easily leave.
+
+48
+00:02:16,420 --> 00:02:19,957
+Compare the commitments.
+A member can leave after one month.
+
+49
+00:02:19,957 --> 00:02:22,341
+Mina could be paying rent for three years.
+
+50
+00:02:22,839 --> 00:02:24,881
+So, where does a workout app fit?
+
+51
+00:02:25,379 --> 00:02:28,959
+PESTLE asks what's changing.
+The app is new technology.
+
+52
+00:02:28,959 --> 00:02:31,706
+Porter asks how people could
+replace the gym.
+
+53
+00:02:31,706 --> 00:02:34,645
+If they use the app instead,
+it's a substitute.
+
+54
+00:02:34,893 --> 00:02:38,642
+One question remains.
+Will demand last as long as the lease?
+
+55
+00:02:39,140 --> 00:02:43,465
+Use these rough time horizons
+to sort trends, from weeks to decades.
+
+56
+00:02:43,713 --> 00:02:45,479
+A fad might last just weeks.
+
+57
+00:02:45,479 --> 00:02:49,442
+Think of a viral workout challenge
+everyone copies for a month.
+
+58
+00:02:49,690 --> 00:02:53,035
+A micro trend affects a niche
+for months to three years.
+
+59
+00:02:53,035 --> 00:02:56,613
+Local run clubs and
+small beginner classes could fit here.
+
+60
+00:02:56,861 --> 00:03:01,145
+A macro trend can reshape
+whole industries over five to ten years.
+
+61
+00:03:01,145 --> 00:03:04,595
+The wellness economy connects
+fitness, food and travel.
+
+62
+00:03:04,843 --> 00:03:08,721
+A megatrend is global.
+It can last ten to fifty years or more.
+
+63
+00:03:08,721 --> 00:03:12,620
+Think of an ageing population
+that cares about staying healthy.
+
+64
+00:03:13,118 --> 00:03:16,868
+Build the business on longer trends.
+Use fads for promotion.
+
+65
+00:03:16,868 --> 00:03:18,890
+A challenge might bring people in.
+
+66
+00:03:18,890 --> 00:03:21,172
+Will they still want coaching
+when it ends?
+
+67
+00:03:21,670 --> 00:03:25,164
+Before signing, Mina could rent
+a room for a few classes.
+
+68
+00:03:25,164 --> 00:03:28,231
+Then see who comes back
+after the challenge is over.
+
+69
+00:03:28,479 --> 00:03:30,565
+She knows what is happening outside.
+
+70
+00:03:30,565 --> 00:03:32,565
+But can her gym win against it?
+
+71
+00:03:33,063 --> 00:03:34,892
+Pick a business near campus.
+
+72
+00:03:35,390 --> 00:03:38,101
+Which force would hurt it most
+next year, and why?
+

@@ -1,0 +1,283 @@
+1
+00:00:00,358 --> 00:00:01,953
+Forty-seven seconds.
+
+2
+00:00:02,451 --> 00:00:04,584
+Customers say they choose in seconds.
+
+3
+00:00:04,584 --> 00:00:08,467
+But the camera shows an average
+of 47 seconds at the counter.
+
+4
+00:00:08,467 --> 00:00:10,937
+And one in five walks away
+without buying.
+
+5
+00:00:11,165 --> 00:00:14,245
+Mali heard that queues can make
+an afternoon snack feel
+
+6
+00:00:14,245 --> 00:00:15,666
+like too much trouble.
+
+7
+00:00:15,666 --> 00:00:19,032
+Now she wants to see what
+actually happens at Soi & Slice.
+
+8
+00:00:19,260 --> 00:00:22,417
+Quantitative observation
+means counting behaviour.
+
+9
+00:00:22,417 --> 00:00:24,146
+Start with a clear question.
+
+10
+00:00:24,146 --> 00:00:27,020
+How often do people leave
+the queue without buying?
+
+11
+00:00:27,518 --> 00:00:29,695
+Decide what counts before you start.
+
+12
+00:00:29,695 --> 00:00:33,002
+For time at the counter,
+start when a customer reaches it.
+
+13
+00:00:33,002 --> 00:00:34,879
+Stop when they order or leave.
+
+14
+00:00:34,879 --> 00:00:38,287
+That time may include waiting
+for help as well as choosing.
+
+15
+00:00:38,515 --> 00:00:42,078
+For queue length, count the people
+waiting at regular intervals.
+
+16
+00:00:42,078 --> 00:00:46,089
+For walk-aways, count everyone
+who joins and leaves without buying.
+
+17
+00:00:46,089 --> 00:00:48,793
+Divide that count by everyone who joined.
+
+18
+00:00:49,021 --> 00:00:52,606
+Suppose twenty people join
+and four leave without buying.
+
+19
+00:00:52,606 --> 00:00:55,443
+Four divided by twenty is one in five.
+
+20
+00:00:55,443 --> 00:00:59,177
+Repeat the count on comparable
+afternoons across branches.
+
+21
+00:00:59,177 --> 00:01:01,198
+Use the same rules each time.
+
+22
+00:01:01,426 --> 00:01:03,667
+Social listening takes us online.
+
+23
+00:01:03,667 --> 00:01:07,912
+Mali looks for public mentions
+of the bakery and its afternoon snacks.
+
+24
+00:01:07,912 --> 00:01:10,979
+She starts with volume.
+How many mentions were there?
+
+25
+00:01:11,477 --> 00:01:13,333
+Imagine a hundred mentions.
+
+26
+00:01:13,333 --> 00:01:17,195
+Thirty are positive, fifty are negative,
+and twenty are neutral.
+
+27
+00:01:17,195 --> 00:01:20,816
+One complaint keeps coming up.
+“Too sweet for the afternoon.”
+
+28
+00:01:21,044 --> 00:01:24,031
+Mali wants one number
+to summarise the balance.
+
+29
+00:01:24,031 --> 00:01:27,616
+For this exercise,
+net sentiment is positive mentions
+
+30
+00:01:27,616 --> 00:01:31,365
+minus negative mentions,
+divided by all mentions.
+
+31
+00:01:31,593 --> 00:01:34,046
+Thirty minus fifty gives minus twenty.
+
+32
+00:01:34,046 --> 00:01:37,567
+Divide by one hundred.
+That's negative twenty percent.
+
+33
+00:01:37,567 --> 00:01:40,468
+Negative mentions
+outnumber positive ones.
+
+34
+00:01:40,468 --> 00:01:44,602
+It doesn't mean twenty percent
+of all customers dislike the bakery.
+
+35
+00:01:44,830 --> 00:01:47,198
+Mali reads the posts behind the number.
+
+36
+00:01:47,198 --> 00:01:50,974
+“Too sweet” might refer to a drink,
+the icing, or even a joke.
+
+37
+00:01:50,974 --> 00:01:54,105
+She checks the context
+before changing a recipe.
+
+38
+00:01:54,333 --> 00:01:56,019
+What about the menu board?
+
+39
+00:01:56,019 --> 00:01:59,603
+Neuromarketing studies
+how people respond to marketing.
+
+40
+00:01:59,603 --> 00:02:04,398
+Tools such as eye tracking and other
+biometric measures can offer clues.
+
+41
+00:02:04,626 --> 00:02:07,314
+With permission, Mali tests a menu board.
+
+42
+00:02:07,314 --> 00:02:09,768
+The heat map shows
+where people's eyes paused.
+
+43
+00:02:09,768 --> 00:02:12,968
+Look at the warm areas around
+the pastries and prices.
+
+44
+00:02:12,968 --> 00:02:16,589
+Nobody in this test looked directly
+at the afternoon set.
+
+45
+00:02:16,817 --> 00:02:20,423
+That missing attention is a reason
+to try a different layout.
+
+46
+00:02:20,423 --> 00:02:23,084
+It doesn't prove customers
+dislike the offer.
+
+47
+00:02:23,312 --> 00:02:26,342
+Facial coding records
+movements such as a frown.
+
+48
+00:02:26,342 --> 00:02:31,100
+Skin response measures changes
+in how well the skin conducts electricity.
+
+49
+00:02:31,100 --> 00:02:35,425
+It can signal arousal, but can't tell
+excitement from stress on its own.
+
+50
+00:02:35,653 --> 00:02:39,237
+Protect privacy.
+Explain what will be recorded and why.
+
+51
+00:02:39,237 --> 00:02:42,502
+Get informed consent
+before recording participants.
+
+52
+00:02:42,502 --> 00:02:45,782
+Collect only what you need
+and keep the data secure.
+
+53
+00:02:46,010 --> 00:02:48,378
+One more method is mystery shopping.
+
+54
+00:02:48,378 --> 00:02:52,602
+A trained shopper visits as a customer
+and checks the afternoon service.
+
+55
+00:02:52,602 --> 00:02:55,776
+Was the set offered?
+Was the price explained clearly?
+
+56
+00:02:56,274 --> 00:03:00,562
+Count behaviour. Listen online.
+Track the eyes. Shop undercover.
+
+57
+00:03:00,562 --> 00:03:04,765
+Observation shows what happens.
+To understand why, ask people.
+
+58
+00:03:04,765 --> 00:03:07,576
+Mali can use the interviews
+from the last video.
+
+59
+00:03:07,804 --> 00:03:09,532
+Stand in any queue this week.
+
+60
+00:03:09,532 --> 00:03:12,467
+What would you count,
+and what couldn't counting tell you?
+

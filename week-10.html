@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ICMB259 Week 10</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="pro.css">
+</head>
+<body>
+
+<header class="wtop">
+  <a class="iconbtn" href="index.html" aria-label="Back to course"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></a>
+  <b>Week 10</b>
+  <button class="hp" id="hpres"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg>Present</button>
+</header>
+<div class="wintro">
+  <p class="eyebrow">Week 10 of 10 · 2 sessions</p>
+  <h1>Review &amp; exam preparation</h1>
+  <div class="prog"><i style="width:100%"></i></div>
+  <nav class="tabs seg" aria-label="Sessions" role="tablist"><a class="tab" role="tab" href="#session-10-1" data-v="session-10-1">10.1 Course review</a><a class="tab" role="tab" href="#session-10-2" data-v="session-10-2">10.2 Exam practice</a></nav>
+</div>
+<main class="band" style="padding-top:18px"><div class="wrap">
+<section id="v-session-10-1" hidden></section>
+<section id="v-session-10-2" hidden></section>
+<div class="wfoot"><nav class="wnav" aria-label="Course"><a href="index.html#weeks">All weeks</a><a href="index.html#cases">Cases</a><a href="index.html#course">Course info</a></nav><label class="sw"><input type="checkbox" id="inst"> Teaching notes</label></div>
+</div></main>
+<footer>ICMB259 Principles of Marketing · Mahidol University International College</footer>
+<div class="timer" id="timer" hidden role="dialog" aria-label="Activity timer"><div><div class="lbl" id="tl"></div><div class="big" id="tb">--:--</div><div class="row" id="tpre"><button data-m="3">3 min</button><button data-m="5">5 min</button><button data-m="10">10 min</button><button data-m="15">15 min</button><button data-m="20">20 min</button></div><div class="row"><button id="tp">Pause</button><button id="ta">+1 min</button><button id="tx">Close</button></div></div></div>
+
+<div class="pres" id="pres" hidden role="dialog" aria-label="Present mode">
+ <div class="pbar"><b id="pt"></b><span class="sp"></span><span id="pc"></span><button id="ptim" hidden>⏱ Timer</button><button id="pclose">✕ Close</button></div>
+ <div class="ptrack" id="ptrack"></div>
+ <div class="pfoot"><button id="pprev">← Back</button><button id="pnext">Next →</button></div>
+</div>
+<script src="forms.js"></script>
+<script>
+{
+/* ---------- lessons ---------- */
+const KB="https://kerinmarketing.com/";
+const caseChip=(k,t,u)=>"";
+const workedExample = `<details class="cv-example" open><summary>Worked example · Back to the café from week 1</summary><div class="cv-inner"><div class="ig-rail ig-num"><div class="ig-stop"><b>1</b><div><strong>Evidence</strong>At the café near campus, students leave long queues between classes.</div></div><div class="ig-stop"><b>2</b><div><strong>Insight to test</strong>They may fear missing class. Ask leavers what made them walk away.</div></div><div class="ig-stop"><b>3</b><div><strong>Strategy</strong>Target students in a hurry. Offer preordered drinks at a nearby counter.</div></div><div class="ig-stop on"><b>4</b><div><strong>Check</strong>Compare queue abandonment and contribution per order before expanding.</div></div></div><div class="ig-loop">↺ Numbers don’t move? Go back to step 2: the insight was wrong, not the customers.</div><div class="cv-caption">Practice case. Identify the assumption in the recommendation and the evidence that would change your mind.</div></div></details>`;
+const FIG={
+mixups:`<div class="ig-vs"><div><small>Differentiation</small><b>What is actually different</b>Real differences in the offer: product, service, people, channel or image. Example: a gym with a women-only floor, female trainers and app booking around the clock.</div><div><small>Positioning</small><b>The place you own in the mind</b>The one difference you choose to stand for, for one target, against named rivals. Example: “the gym where women feel safe training alone.”</div></div><div class="ig-vs"><div><small>Distribution channel</small><b>How the product reaches the buyer</b>Where people buy and get it: own store, retailers, wholesalers, marketplaces, delivery. Week 8.</div><div><small>Communication channel</small><b>How the message reaches the audience</b>Where people see or hear about it: TV, TikTok, creators, PR, salespeople. Week 9.</div></div><p class="ig-start"><b>Same platform, two roles:</b> buying on Shopee or TikTok Shop is distribution; a TikTok ad or a creator's review is communication. Say which role you mean.</p>`,
+answerfit:`<div class="ig-vs"><div><small>If the question asks for a campaign</small><b>Answer in seven steps</b><ol><li>Verdict on the current communication, with evidence from the case</li><li>Objective (which 5A or AIDA stage) and target</li><li>Insight → big idea → one line</li><li>Execution: appeal, style, who says it</li><li>Tools and communication channels, each with a job</li><li>Tagline and call to action</li><li>How you'll measure it</li></ol></div><div><small>If the question asks for a pricing strategy</small><b>Name a strategy, not a method</b><ol><li>Verdict on the current price: value, rivals, what the target will pay</li><li>A strategy: skimming or penetration · product-line, optional, captive or two-part · bundle · segmented by customer, version, time or place</li><li>How it works for this product, with prices or tiers</li><li>Why it fits the target, positioning and life-cycle stage</li></ol></div></div><p class="ig-start"><b>Don't:</b> answer with cost-, competition- or value-based pricing (those are methods for setting a number, at most supporting evidence), and don't propose discounts or promotions: they're short-term tactics, not a pricing strategy, and they cheapen a new product.</p>`,
+
+chain:`<div class="fig flow"><div><small>1 · Weeks 1–2</small><b>Situation</b>Market, rivals, trends; what the data says</div><div><small>2 · Weeks 3–4</small><b>Customer</b>Who buys, who influences, why, and what stops them</div><div class="mid"><small>3 · Week 5</small><b>STP</b>Segments, target, positioning</div><div class="mid"><small>4 · Weeks 6–8</small><b>Product, price, place</b>Does each P fit the target and the position?</div><div class="mid"><small>5 · Week 9</small><b>Promotion</b>Message, objectives, tools along the 5A path</div><div class="dark"><small>6</small><b>Verdict</b>What works, what doesn't, what to change</div></div>`,
+exam:`<div class="fig grid2"><div><b>What it is</b>One new-product case, 6 questions, 30% of the course</div><div><b>What it covers</b>Segmentation, targeting, positioning and the 4Ps</div><div><b>What earns marks</b>Judge the strategy already in the case, then propose — with numbers from the case</div><div><b>How to prepare</b>Read for market position, target, product, rivals, consumer behaviour, current 4Ps, challenges</div></div>`,
+proposeEval:`<div class="fig grid2"><div><b>Only proposes</b>"Saeng Home should use TikTok influencers."<br><i>No verdict on what it does now, no reason, no data</i></div><div><b>Evaluates, then proposes</b>"The chef ad shows cooking from scratch, but 46% of people who don't bring lunch say they have no time to cook — so the ad speaks to the wrong problem. Show the microwave queue instead."<br><i>Verdict → evidence → fix</i></div></div>`};
+
+const SUMMARY=[
+[1,"Marketing concepts & planning",["Value = benefits minus costs, better than rivals'","PESTLE plus a scan of customers, competitors and company turn trends into opportunities","SWOT → TOWS turns facts into strategic responses"],"Name the case's main problem or opportunity before answering anything."],
+[2,"Marketing research",["Data → information → insight → action","Qualitative explains why; quantitative measures how many","Ask the right question; design surveys without bias"],"Quote the case's numbers, then say what they mean."],
+[3,"Culture, groups and the self",["Buyers and users can differ","Culture, subculture, class; Hofstede and the Thai 6S","Reference groups, word of mouth, self-concept"],"Who influences the purchase, and whose voice would customers trust?"],
+[4,"Inside the consumer's mind",["Manifest and latent motives; perception; attitudes","Five buying stages; search rises with risk","After purchase: reduce doubt, help them use it"],"Reasons to buy or not buy, and the risks the buyer feels."],
+[5,"Segmentation, targeting and positioning",["Segment by geography, demographics, psychographics, behaviour","Mass, differentiated, concentrated or micro targeting","Positioning maps and statements"],"Name the current targeting strategy with evidence; judge it; propose segments with offers."],
+[6,"Product",["Core, actual and augmented product","Line and brand extensions, co-brands, new products","Adoption: advantage, compatibility, complexity, trial, visibility"],"Judge how fast people will adopt it, and what would speed it up."],
+[7,"Price",["Value and reference prices","Cost-, competition- and value-based methods","Skimming or penetration; mix pricing; adjustments"],"Compare with the prices customers will use as reference; judge whether the price fits the value and position; spot the tactics on a listing."],
+[8,"Place",["What channels do; direct or indirect; channel length","Intensive, selective, exclusive; store and non-store","Choice depends on market, product, company, rivals, environment"],"Judge channel fit on product, customer and environment; add channels with the services they perform."],
+[9,"Promotion",["Noise, objectives and the big idea","Five tools and what each does best","Push or pull; the 5A path and IMC"],"One key message, objectives by stage, and 3–4 tools that work together."]];
+
+const LISTING=`<div class="listing" role="img" aria-label="Mock marketplace listing for Pinto Heat"><div class="lpic"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="28" y="62" width="104" height="38" rx="10" fill="#9DB8A5"/><rect x="34" y="40" width="92" height="26" rx="8" fill="#C9D9CD"/><rect x="40" y="24" width="80" height="20" rx="8" fill="#E4EDE6"/><rect x="66" y="16" width="28" height="10" rx="5" fill="#7E9C88"/><circle cx="118" cy="81" r="5" fill="#C6F24E"/><text x="80" y="114" text-anchor="middle" font-size="9" fill="#5D6862">Pinto Heat · Sage green</text></svg></div>
+<div class="linfo"><p class="lt">[Official Store] Pinto Heat Smart Electric Lunchbox 1.2L · Stainless Steel · 2 Trays · App Control</p>
+<p><span class="lp">฿1,890</span> <s>฿3,290</s> <span class="loff">-43%</span></p>
+<p class="lflash">⚡ Flash Sale ends in 02:14:33 · Only 12 left</p>
+<p><b>Shop vouchers</b> <span class="lv">฿100 off · min. ฿1,500</span> <span class="lv">฿250 off · min. ฿3,500</span></p>
+<p><b>Coins</b> Get 5% back as coins</p>
+<p><b>Bundle deal</b> Buy 2, get an extra tray set free</p>
+<p><b>Instalments</b> 0% for 3 months · ฿630/month</p>
+<p><b>Shipping</b> Free shipping · 15-day free return · 1-year warranty</p>
+<p class="meta">Options: White · Sage green &nbsp;·&nbsp; ★ 4.1 (620 ratings) · 3.4k sold</p></div></div>`;
+
+const ANS=(h)=>`<details class="ans"><summary>What a strong answer covers</summary>${h}</details>`;
+const CASE=`<p class="meta">Practice case. Saeng Home, Pinto Heat and every figure here are invented for exam practice.</p>
+<h3>Pinto Heat: a smart lunchbox looking for its buyers</h3>
+<p>Office workers in Bangkok eat lunch in three ways: they buy it nearby, order delivery, or bring food from home. Saeng Home, a small Thai start-up that sells rice cookers and air fryers online, saw an opening in the third group and launched Pinto Heat eight months ago.</p>
+<h4>What the company's survey found</h4>
+<table class="dtab"><tbody>
+<tr><td>Survey</td><td>400 office workers in Bangkok, aged 22–45</td></tr>
+<tr><td>Buy or order lunch on most workdays</td><td>64% · about ฿95 a meal bought nearby, ฿140 by delivery with fees</td></tr>
+<tr><td>Bring food from home at least twice a week</td><td>38% · reasons: save money 71%, eat healthier 54%, control portions or diet 29%</td></tr>
+<tr><td>Among those who bring food</td><td>57% say waiting for the office microwave is their biggest annoyance · 33% worry about heating food in plastic · 21% have no microwave at work</td></tr>
+<tr><td>Among those who don't bring food</td><td>46% say they have no time to cook in the morning</td></tr>
+</tbody></table>
+<h4>The product</h4>
+<ul><li>Electric lunchbox that plugs into a wall socket; a car adapter is sold separately.</li><li>Heats chilled food with steam in about 20 minutes — the user adds a little water to the base — then keeps it warm for up to 2 hours.</li><li>Two stainless-steel trays, 1.2 litres in total; no plastic touches the food; trays are dishwasher-safe.</li><li>Pinto app over Bluetooth: set "warm at 12:00" and get a reminder to add water.</li><li>Weighs 1.3 kg, about twice the size of an ordinary lunchbox. 1-year warranty. White or sage green.</li><li>Basic electric lunchboxes with plastic inner trays and no app sell on marketplaces for ฿350–690.</li></ul>
+<h4>The current marketing</h4>
+<ul><li><b>Target:</b> management says "every working Thai who eats lunch"; ads are aimed at all adults aged 22–55 nationwide.</li><li><b>Positioning line</b> on the box and in ads: "The smartest lunchbox in Thailand."</li><li><b>Price:</b> list price ฿3,290; launch price ฿1,890 "for a limited time" — it has stayed at ฿1,890 for all eight months. Unit cost is about ฿900.</li><li><b>Place:</b> official stores on Shopee and Lazada, the company website, and Facebook Live sales twice a week. No physical stores.</li><li><b>Promotion:</b> TikTok and Facebook video ads in which a well-known TV chef cooks a seafood dish in a studio kitchen and places it in Pinto Heat. Slogan: "Smart heat, smart life." Deep discounts on double-date sale days such as 11.11 and 12.12.</li></ul>
+<h4>Results so far</h4>
+<ul><li>3,400 units sold against a first-year target of 12,000. Rating 4.1 from 620 reviews. 8% of buyers return it.</li><li>What reviewers like: "No more microwave queue." "Tastes home-made." "Saves me about ฿1,500 a month."</li><li>What they don't: "The app keeps disconnecting, so I just press the button." "Too big and heavy for my tote bag." "If I forget to switch it on, 20 minutes is a long wait." "I didn't know you had to add water."</li><li>Management is now considering a cheaper "Pinto Heat Lite" with no app, and a partnership with another brand.</li></ul>
+<h4>The listing (picture for Question 4)</h4>${LISTING}
+<h3 style="margin-top:26px">Six questions</h3><p class="meta">Exam style: judge what Saeng Home does now, then propose — and use numbers from the case. Try each question before you open the guide.</p>
+<div class="q"><h4>Q1 · Segmentation, targeting and positioning</h4><ol type="a"><li>Which targeting strategy is Saeng Home using now? Give evidence from the case, and judge whether it suits this company and product.</li><li>Identify two alternative segments from the survey and describe an offer for each.</li><li>Write a positioning statement for the segment you prefer, and explain what is weak about "The smartest lunchbox in Thailand".</li></ol>${ANS(`<ul><li>Names it: <b>mass (undifferentiated)</b> — one product, one message, all adults 22–55. Judges it: a small budget spread thin, and 3,400 units against 12,000 suggests it isn't working.</li><li>Segments come from the data, each with a clear offer: microwave-queue sufferers (57%), people worried about heating in plastic (33%), workers with no microwave at all (21% — field staff, drivers, shift workers), diet and portion controllers (29%).</li><li>The statement names the target, the frame of reference, the point of difference and a reason to believe.</li><li>"Smartest" leans on the app — the feature reviewers like least — and isn't a benefit customers asked for.</li></ul>`)}</div>
+<div class="q"><h4>Q2 · New product adoption</h4><ol type="a"><li>Using the five characteristics of a new product, list reasons customers would and wouldn't buy Pinto Heat.</li><li>How quickly will people adopt it? Suggest two actions to speed it up.</li></ol>${ANS(`<ul><li><b>Relative advantage:</b> no queue, cheaper than buying lunch, no plastic. <b>Compatibility:</b> fits people who already bring food; not those with no time to cook. <b>Complexity:</b> adding water, planning 20 minutes ahead, an app that disconnects. <b>Trialability:</b> low — online only, ฿1,890. <b>Observability:</b> high — colleagues see it at lunch.</li><li>Verdict with reasons: faster among people who already bring lunch, slow among everyone else.</li><li>Actions that fix a named barrier: office demo or trial days, a refer-a-colleague reward, a quick-start card that says "add water", a "works without the app" message.</li></ul>`)}</div>
+<div class="q"><h4>Q3 · Product and brand decisions</h4><ol type="a"><li>Evaluate "Pinto Heat Lite" (no app, lower price) as a line extension: what could it gain, and what could go wrong?</li><li>Suggest one co-brand partner. Explain how the partner benefits (awareness, image or loyalty) and why it would say yes.</li></ol>${ANS(`<ul><li>Gains: reviewers already ignore the app; a lower price moves closer to the ฿350–690 basic boxes; a wider range of buyers.</li><li>Risks: Lite cannibalises the main model; a confusing range; it weakens a "smart" position if that position stays.</li><li>A partner with a real fit, such as a healthy meal-prep or chilled ready-meal brand, a fitness chain, or a company wellness programme. Say what the partner gets — new customers, a modern image, repeat purchases — and why the deal makes sense for them, not only for Saeng Home.</li></ul>`)}</div>
+<div class="q"><h4>Q4 · Price</h4><ol type="a"><li>What reference prices will customers compare ฿1,890 with? Is the price right?</li><li>Which new-product pricing strategy is Saeng Home using? Evaluate it.</li><li>From the listing, name the pricing tactics and sales promotions used.</li><li>Suggest one product-mix or price-adjustment strategy (not a discount) and explain why it fits.</li></ol>${ANS(`<ul><li>Reference prices: the ฿350–690 basic boxes, lunch at ฿95–140 a day, and the ฿3,290 list price. A strong answer works out the payback: if home food costs about ฿40 a meal (state the assumption), each day saves about ฿55 against buying, so the box pays for itself in roughly seven working weeks.</li><li>Names <b>skimming</b> or <b>penetration</b> — not "competition-based", which is a method. Notes that a "limited-time" price running for eight months makes ฿3,290 a fake reference, which can cost trust.</li><li>Tactics: psychological discounting (crossed-out ฿3,290, −43%), ฿1,890 just under ฿1,900, flash sale and "only 12 left", vouchers with a minimum spend, coins back, a buy-two bundle, 0% instalments, free shipping and free returns.</li><li>A real strategy with a reason: product-line pricing (Lite, Smart, Pro), optional-product pricing (car adapter, extra trays, carry bag), or bulk prices for companies.</li></ul>`)}</div>
+<div class="q"><h4>Q5 · Place</h4><ol type="a"><li>Evaluate the current channels: advantages, disadvantages, and whether they suit the product, the customer and the environment.</li><li>Suggest two channels to add, and the functions or services each would perform.</li></ol>${ANS(`<ul><li>Online works for nationwide reach, reviews and price comparison. But the product is new and unfamiliar, buyers can't see the size or try the water step, and the 8% return rate suggests they didn't know what they were buying. Marketplaces also pull the brand into constant discounting.</li><li>Added channels that fit: company welfare and HR programmes or office pantry demos; kitchenware sections of department stores and appliance chains, where people can see the size.</li><li>Functions named: demonstration, trial, bulk buying, after-sales help, information. Channels that don't fit the product (a flea market, door-to-door) lose marks unless well argued.</li></ul>`)}</div>
+<div class="q"><h4>Q6 · Communication</h4><ol type="a"><li>Evaluate the current campaign: the chef, the studio seafood dish and "Smart heat, smart life".</li><li>Propose a key message and communication objectives for your target.</li><li>Recommend 3–4 tools that work together along the 5A path, with reasons.</li></ol>${ANS(`<ul><li>The chef shows cooking from scratch, but the real problems in the case are the microwave queue and having no time; "smart" spotlights the weakest feature. No insight, so it's easy to forget.</li><li>A one-line message built on an insight, for example "Skip the queue. Lunch is warm at 12:00." Objectives by stage: awareness, explaining how it works (add water, 20 minutes), trust, then trial or purchase.</li><li>Tools placed on the path, each with a reason tied to the product and target: real office-lunch videos (aware, appeal), reviews and a clear FAQ or live demo (ask), office trials or a bundle (act), refer-a-colleague (advocate).</li></ul>`)}</div>`;
+
+const L={
+"session-10-1":{wk:10,title:"Session 10.1 · Course review",sub:"Week 10 · Review",
+ goals:["Connect the nine weeks into one way of analysing a case","Tell apart the concepts that are easy to mix up","Know what the final exam asks and how it's marked"],
+ vids:[],summary:SUMMARY,
+ steps:[
+  ["hook","What stuck?","<p>On your own, 2 minutes: write the one idea from this course you think you'll still use in five years. Then share and cluster them on the board.</p><p>Which weeks come up most? Which never come up? The quiet ones are where to revise.</p>"],
+  ["key","One case, nine weeks",`${FIG.chain}${workedExample}<p>Every exam question sits somewhere on this chain. When you're stuck, go one step back: a price question is often answered by the target and the positioning.</p>`],
+  ["brain","One product through nine weeks","<p>In groups, pick a product everyone knows. In 15 minutes, write one line for each week:</p><ol><li>Biggest trend affecting it</li><li>One research question worth asking</li><li>Who influences the purchase</li><li>The motive behind it</li><li>Its target and positioning</li><li>Its augmented product</li><li>Its pricing strategy</li><li>Its channel and its intensity</li><li>Its key message and best tool</li></ol><p>Swap with another group: which line is weakest, and why?</p>"],
+  ["disc","Spot the difference",`<p>In pairs, try first: explain each difference in one sentence, with an example.</p><ul><li><b>Differentiation vs positioning</b></li><li><b>Distribution channel vs communication channel</b></li><li>Segmentation vs targeting vs positioning</li><li>Core vs actual vs augmented product</li><li>Line extension vs brand extension vs co-brand</li><li>Pricing methods (cost, competition, value) vs pricing strategies</li><li>Channel length vs channel intensity</li><li>Push vs pull</li><li>Advertising vs PR vs sales promotion</li></ul>`,"The first two pairs are the ones students mix up most in exam answers; the next slide settles them. Pick pairs at random to answer one item each."],
+ ["key","Two pairs everyone mixes up",`${FIG.mixups}`,"Differentiation is the set of real differences; positioning is the one you choose to own in the target's mind. Distribution moves the product; communication moves the message."],
+  ["key","What does the exam really test?",`${FIG.exam}${FIG.proposeEval}`],
+ ["key","How to answer: campaign and pricing questions",`${FIG.answerfit}`,"Students often don't know how to lay out a campaign answer, and answer pricing-strategy questions with the three methods or with a discount. Walk through both structures, then point to the mock case questions they'll drill in 10.2."],
+  ["disc","Propose or evaluate?","<p>Take one weak answer — \"The brand should use TikTok influencers\" — and rewrite it so it judges the current strategy first: verdict, evidence, fix, reason.</p>"],
+  ["refl","Exit ticket","<p><b>Tell your group</b> (1 minute): which week will you revise first, and why?</p><p class='meta'>One or two groups then share with the class.</p>"],
+  ["brain","Marketing quiz relay","<p>Teams take turns: one member answers a quick concept question from the review games below; a wrong answer passes to the next team. First to ten points wins.</p>"],
+  ["debate","Which week matters most for a new product?","<p>Each group defends one week as the one a new-product launch can least afford to get wrong. Use an example.</p>"]],
+ recap:["Situation → customer → STP → the 4Ps → promotion → verdict: the chain behind every case.","Know the exact terms for each part of the plan — targeting strategies, adoption factors, pricing strategies, channel intensity, communication tools.","The exam rewards judging the current strategy first, with numbers from the case."],
+ review:[["Which part of the plan?","SORT_MIX"],["Which targeting strategy?","SORT_TARGET"],["Which adoption factor?","SORT_ADOPT"],["Intensive, selective or exclusive?","SORT_INT"]],map:[]},
+"session-10-2":{wk:10,title:"Session 10.2 · Exam practice",sub:"Week 10 · Exam practice",
+ goals:["Read a case for the information the questions need","Judge a brand's current strategy before proposing a new one","Answer STP and 4P questions under time, with numbers from the case"],
+ vids:[],caseHtml:CASE,
+ steps:[
+  ["hook","What would you question first?",`${LISTING}<p>One minute, on your own: you're Pinto Heat's new marketing manager. What's the first thing on this listing you'd question — and why?</p>`],
+  ["act","Highlight the facts in the case","<p>On your own, 10 minutes, with the Pinto Heat case. Mark six things in different colours:</p><ol><li>Market position and target</li><li>Product attributes</li><li>Competitors and alternatives</li><li>Consumer behaviour and preferences</li><li>The current 4Ps</li><li>Challenges and opportunities</li></ol><p>Then write down the five numbers you would quote in your answers.</p>"],
+  ["disc","Is the current strategy working?","<p>For each part — target, positioning, product, price, place, promotion — give a verdict: works, half works, or doesn't. Back each verdict with one fact from the case.</p>"],
+  ["act","Exam drill: one question, 20 minutes","<p>Each group takes one of the six questions (group 1 takes Q1, and so on). Answer it in full on one slide, as you would in the exam: verdict, evidence, proposal, reason.</p><p class=\"meta\">No notes from other groups. Write as if the examiner has only your slide.</p>"],
+  ["disc","Swap and mark","<p>Swap slides with another group. Mark the answer against the guide under that question:</p><ul><li>Did it judge the current strategy before proposing?</li><li>Did it use numbers from the case?</li><li>Did it use the course's exact terms — concentrated targeting, observability, selective distribution and so on?</li></ul><p>Give one thing that earns marks and one fix.</p>"],
+  ["key","Traps that cost marks","<p>From last term's practice answers, one per part of the plan:</p><ul><li><b>Targeting · size isn't fit.</b> \"Millions of people have the problem\" doesn't make mass marketing right for a product that needs explaining and trust.</li><li><b>Product · no verdict.</b> Listing reasons for and against isn't enough — say how fast people will adopt it, and why.</li><li><b>Price · a method instead of a strategy.</b> \"Competition-based\" is how you set a number, not a launch strategy; and ฿11,999 → ฿11,990 isn't a price change worth proposing. Discounts and promotions aren't a pricing strategy either.</li><li><b>Place · channels that don't fit.</b> A flea market or door-to-door sales for a high-tech, high-trust product needs a very good reason.</li><li><b>Promotion · tools without a job.</b> Each tool needs a stage on the 5A path and a reason tied to the product and target. And a communication channel is not a distribution channel.</li><li><b>Everywhere · proposing without judging, and no numbers.</b> Say first whether the current strategy works, using the case's data.</li></ul>"],
+  ["refl","Exit ticket","<p><b>Tell your group</b> (1 minute): which of the six question types do you feel least ready for — and what will you do about it before the exam?</p><p class='meta'>One or two groups then share with the class.</p>"],
+  ["debate","Should Pinto Heat drop the app?","<p>Half the room argues to drop it and cut the price; the other half argues to keep it and fix it. Use the reviews, the price data and the positioning.</p>"],
+  ["disc","A second case: the laser hair-growth cap","<p>Last term's practice case. Work through Q1 and Q4 with the same steps: mark up, judge, propose. Your lecturer shares the case.</p>"]],
+ recap:["Read the case for market position, target, product, rivals, consumer behaviour, the current 4Ps, and challenges.","Judge first, then propose: verdict → evidence from the case → fix → reason.","Use the exact terms: mass, differentiated, concentrated or micro; skimming or penetration; named pricing tactics and channel functions.","Every P should fit the target and the positioning — that's the thread that ties the answer together."],
+ review:[["Which pricing tactic?","SORT_TACTIC"],["Evaluates or only proposes?","SORT_EVAL"]],map:[]}};
+
+const SORTS={
+SORT_TARGET:{opts:["Mass","Differentiated","Concentrated","Micro"],items:[
+ ["One drink, one ad, sold everywhere to everyone.",0,"One offer for the whole market."],
+ ["A car maker sells a city car, a family SUV and a sports car, each with its own ads.",1,"Several segments, a different offer for each."],
+ ["A small brand makes running shoes only for wide feet.",2,"One niche, served deeply."],
+ ["An app builds each user's workout from their own data.",3,"Tailored to the individual."],
+ ["A shampoo brand runs separate lines for oily, dry and coloured hair.",1,"Different offers for different segments."],
+ ["A start-up sells its lunchbox only to people with no microwave at work.",2,"A single, focused segment."]]},
+SORT_MIX:{opts:["Target & position","Product","Price","Place","Promotion"],items:[
+ ["Focus on office workers with no microwave at work.",0,"Choosing the target segment."],
+ ["Be seen as the lunchbox that keeps plastic away from your food.",0,"Positioning: the place in the customer's mind."],
+ ["Add a car adapter and a carry bag to the range.",1,"Augmenting the product."],
+ ["Offer 0% instalments over three months.",2,"Payment terms change what the price feels like."],
+ ["Put demo units in department-store kitchenware sections.",3,"A new channel that lets people see and try."],
+ ["Sell through company HR welfare programmes.",3,"A business-to-business channel."],
+ ["Office workers post their lunch with #NoMoreQueue.",4,"User content for appeal and advocacy."],
+ ["A free tray set for anyone who refers a colleague.",4,"A referral promotion at the advocate stage."]]},
+SORT_ADOPT:{opts:["Relative advantage","Compatibility","Complexity","Trialability","Observability"],items:[
+ ["It's cheaper than buying lunch every day.",0,"Better than the alternative."],
+ ["It suits people who already bring food from home.",1,"Fits existing habits."],
+ ["You must add water and plan 20 minutes ahead.",2,"Harder to use slows adoption."],
+ ["Online, there's no way to try it before you buy.",3,"Low trialability."],
+ ["Colleagues see it on your desk at lunch.",4,"Others can see it in use."],
+ ["A free one-week trial at the office.",3,"Raises trialability."]]},
+SORT_INT:{opts:["Intensive","Selective","Exclusive"],items:[
+ ["Bottled water in every shop, kiosk and vending machine.",0,"As many outlets as possible."],
+ ["Mid-range laptops through a few chosen electronics chains.",1,"Some outlets, chosen for fit."],
+ ["A luxury watch sold through one dealer per city.",2,"One outlet per area."],
+ ["Chewing gum at every checkout.",0,"Bought on impulse, so be everywhere."],
+ ["A premium appliance in selected department stores.",1,"Chosen stores that support the image."],
+ ["A supercar with one official importer.",2,"Tight control of image and service."]]},
+SORT_TACTIC:{opts:["Psychological","Promotional","Segmented","Product-mix"],items:[
+ ["฿3,290 crossed out next to ฿1,890.",0,"Psychological discounting: a higher reference price beside yours."],
+ ["A flash sale that ends in two hours.",1,"A temporary price to drive action now."],
+ ["Cheaper tickets for students.",2,"Different prices for different customers."],
+ ["Extra trays and a car adapter sold separately.",3,"Optional-product pricing."],
+ ["฿1,890 instead of ฿1,900.",0,"A price just under a round number."],
+ ["Lite, Smart and Pro versions at three prices.",3,"Product-line pricing."],
+ ["Pay less if you book before 9 a.m.",2,"Time-based segmented pricing."],
+ ["Coins back on every order during 12.12.",1,"A short-term promotional reward."]]},
+SORT_EVAL:{opts:["Evaluates","Only proposes"],items:[
+ ["The chef ad shows cooking from scratch, but 46% of non-users say they have no time to cook, so it speaks to the wrong problem.",0,"Verdict plus evidence from the case."],
+ ["Saeng Home should use TikTok influencers.",1,"No judgement of what it does now, and no reason."],
+ ["Selling only online gives national reach, but an 8% return rate suggests buyers didn't know what they were getting.",0,"Weighs both sides with a number."],
+ ["Price it at ฿1,990.",1,"A proposal with no reason or reference price."],
+ ["Mass targeting spreads a small budget thin: 3,400 units against a 12,000 target.",0,"Names the strategy and judges it with data."],
+ ["Add a Pinto Heat Pro.",1,"An idea, but not an evaluation."]]}};
+
+const EXTRA={"writing": ["Exam drill: one question, 20 minutes"], "prep": {"session-10-1": ["Before class · bring your questions", "<ol><li>Skim <b>Nine weeks on one page</b> below and mark the three ideas you feel least sure about.</li><li>Bring one question about each to class.</li></ol><p class='meta'>Exam format, the final presentation and other assessments are on the course home page, under the Assessment tab.</p>"], "session-10-2": ["Before class · read the practice case", "<ol><li>Read the <b>Pinto Heat</b> case below and mark it up: market position and target, product attributes, competitors, consumer behaviour, the current 4Ps, challenges and opportunities.</li><li>Try Q1 on your own in 15 minutes before you open its guide.</li></ol>"]}, "blocks": {"session-10-1": [["Connect the dots", ["One case, nine weeks", "One product through nine weeks"]], ["Concepts that get mixed up", ["Spot the difference", "Two pairs everyone mixes up"]], ["The exam", ["What does the exam really test?", "How to answer: campaign and pricing questions", "Propose or evaluate?"]]], "session-10-2": [["Read the case like a marketer", ["Highlight the facts in the case", "Is the current strategy working?"]], ["Practise under time", ["Exam drill: one question, 20 minutes"]], ["Mark it like an examiner", ["Swap and mark", "Traps that cost marks"]]]}, "vfigs": {}, "flex": {"session-10-1": "Marketing quiz relay", "session-10-2": "A second case: the laser hair-growth cap"}, "mins": {"session-10-1": {"What stuck?": 5, "One case, nine weeks": 6, "One product through nine weeks": 22, "Spot the difference": 10, "Two pairs everyone mixes up": 5, "What does the exam really test?": 4, "How to answer: campaign and pricing questions": 8, "Propose or evaluate?": 10, "Exit ticket": 3, "Marketing quiz relay": 15, "Which week matters most for a new product?": 12}, "session-10-2": {"What would you question first?": 5, "Highlight the facts in the case": 15, "Is the current strategy working?": 12, "Exam drill: one question, 20 minutes": 20, "Swap and mark": 15, "Traps that cost marks": 5, "Exit ticket": 3, "Should Pinto Heat drop the app?": 12, "A second case: the laser hair-growth cap": 25}}, "xtype": {"session-10-1": {"Marketing quiz relay": "life", "Which week matters most for a new product?": "case"}, "session-10-2": {"Should Pinto Heat drop the app?": "case", "A second case: the laser hair-growth cap": "case"}}, "slides": {"session-10-1": {"What stuck?": {"q": "What's one idea from this course you'll still remember next year?"}, "One case, nine weeks": {"q": "Every exam question sits somewhere on this chain.", "n": 1}, "One product through nine weeks": {"q": "One product, nine weeks: what does each week add?"}, "Spot the difference": {"q": "One sentence each, with an example. Try first."}, "Two pairs everyone mixes up": {"q": "Differentiation vs positioning. Distribution vs communication.", "n": 2}, "What does the exam really test?": {"q": "Judge the current strategy first, then propose, with numbers from the case.", "n": 1}, "How to answer: campaign and pricing questions": {"q": "Campaign: seven steps. Pricing: a strategy, not a method or a discount.", "n": 1}, "Propose or evaluate?": {"q": "Rewrite it: verdict, evidence, fix, reason."}, "Exit ticket": {"q": "Which idea are you still least sure about?", "sub": "Tell your group, then share."}, "Marketing quiz relay": {"q": "Quiz relay: one question per team member."}}, "session-10-2": {"What would you question first?": {"q": "You're the new marketing manager. What would you question first?"}, "Highlight the facts in the case": {"q": "Mark the facts each question will need."}, "Is the current strategy working?": {"q": "Is the current strategy working? Verdict and evidence."}, "Exam drill: one question, 20 minutes": {"q": "One question, 20 minutes, one slide.", "sub": "Verdict, evidence, proposal, reason."}, "Swap and mark": {"q": "Mark another group's answer like an examiner."}, "Traps that cost marks": {"q": "Traps that cost marks.", "n": 1}, "Exit ticket": {"q": "Which question type do you feel least ready for?", "sub": "Tell your group, then share."}, "A second case: the laser hair-growth cap": {"q": "A second case: try it on your own."}}}};
+/* ---------- helpers ---------- */
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const SRC={K:"Kerin"},MODE={on:"Onsite",off:"Online",tbc:"Onsite or online TBC"};
+const KIND={hook:["k-hook","Hook"],disc:["k-act","Discussion"],brain:["k-act","Brainstorm"],debate:["k-act","Debate"],refl:["k-con","Reflection"],key:["k-con","Key idea"],act:["k-act","Activity"],ex:["k-con","Example"]};
+const TAG={v:["tg-v","Video"],l:["tg-l","Live"],c:["tg-c","Web card"],w:["tg-w","Review game"],x:["tg-x","Moved"]};
+
+function sorter(id){const s=SORTS[id],N=s.items.length;return `<div class="sorter quiz" data-sort="${id}"><div class="qhead"><span class="qn">Question 1 of ${N}</span><span class="qs">0 correct</span></div><div class="qbar"><i style="width:0%"></i></div>${s.items.map((it,i)=>`<div class="si${i?"":" on"}"><p>${it[0]}</p><div class="opts">${s.opts.map((o,j)=>`<button class="opt" data-i="${i}" data-j="${j}">${o}</button>`).join("")}</div><div class="fb" hidden></div></div>`).join("")}<div class="qend" hidden></div><div class="qnav"><button class="qnext" hidden>Next question →</button><button class="reset">Start again</button></div></div>`}
+
+/* ---------- formats, prep, weekly check-in ---------- */
+function fmtPill(k,h){const f=(EXTRA.writing||[]).includes(h)?["fm-w","Writing · group slide"]:k=="act"&&/presentation|pitch/i.test(h)?["fm-p","Presentation"]:k=="refl"?(h=="Back to the start"?["fm-s","Slido"]:["fm-d","Discuss"]):k=="act"?["fm-d","Hands-on"]:["hook","disc","brain","debate"].includes(k)?["fm-d","Discuss"]:null;return f?`<span class="fmt ${f[0]}">${f[1]}</span>`:""}
+const GLOSS=[["Luk Thep","a Thai “child angel” doll, kept for luck"],["Wisesight","a Thai social-listening tool"],["Pantip","Thailand’s biggest online forum"],["LINE","the main chat app in Thailand"],["Songkran","Thai New Year water festival, April"],["Makro","a wholesale chain"],["Lotus’s","a Thai supermarket chain"],["Lotus's","a Thai supermarket chain"],["BTS","the Skytrain"],["Café Amazon","a Thai coffee chain found at PTT petrol stations"],["Shopee","an online marketplace"],["Lazada","an online marketplace"],["Greyhound Café","a Thai restaurant chain started by a fashion brand"],["TMB","a Thai bank, now ttb"],["Isan","northeastern Thailand"],["wai","the Thai greeting with palms pressed together"]];
+function glossIn(root){const seen=new Set(),rx=new RegExp("(^|[^A-Za-z])("+GLOSS.map(g=>g[0].replace(/[.*+?^${}()|[\]\\]/g,"\\$&")).join("|")+")(?![A-Za-z])");
+  const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest(".teach,h1,h2,h3,h4,script,style,.gloss,button,.vtag,.pmode,[data-nogloss]")?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+  const nodes=[];while(w.nextNode())nodes.push(w.currentNode);
+  for(let j=0;j<nodes.length;j++){const n=nodes[j],m=n.nodeValue.match(rx);if(!m)continue;const name=m[2],g=GLOSS.find(x=>x[0]==name);
+    let at=m.index+m[1].length+name.length;if(/^['’]s/.test(n.nodeValue.slice(at)))at+=2;
+    const after=n.splitText(at);nodes.splice(j+1,0,after);if(seen.has(name)||seen.has(g[1]))continue;seen.add(name);seen.add(g[1]);
+    const sp=document.createElement("span");sp.className="gloss";sp.textContent=" ("+g[1]+")";n.parentNode.insertBefore(sp,after)}}
+function beforeBox(key,base){const s=L[key],p=(EXTRA.prep||{})[key],lat=(EXTRA.later||{})[key]||[];
+  const now=s.vids.map((v,i)=>[v,i]).filter(([v,i])=>!lat.includes(i)),later=s.vids.map((v,i)=>[v,i]).filter(([v,i])=>lat.includes(i));
+  if(!now.length&&!p)return "";const mm=m=>Math.max(1,Math.round(m)),tot=now.reduce((a,[v])=>a+v[1],0);
+  const ck=id=>`<input type="checkbox" data-todo="${id}"${store.get("icmb-todo-"+id)=="1"?" checked":""}>`;
+  const items=now.map(([v,i])=>`<li><label class="todo">${ck(key+"-v"+i)}<span>Watch <a href="#${key}-vid${i}">Video ${base+i+1} · ${v[0]}</a> <small>${mm(v[1])} min</small></span></label></li>`);
+  if(p){const task=p[0].replace(/^Before class\s*·\s*/i,"");items.push(`<li><label class="todo">${ck(key+"-prep")}<span><b>${task.charAt(0).toUpperCase()+task.slice(1)}</b></span></label><div class="todo-body">${p[1]}</div></li>`)}
+  const lt=later.length?`<p class="todo-later"><b>Also this week</b> — not needed for class, but on the exam: ${later.map(([v,i])=>`<a href="#${key}-vid${i}">Video ${base+i+1}</a> (${mm(v[1])} min)`).join(", ")}.</p>`:"";
+  return `<div class="prep before" id="${key}-before"><h4>Before class${tot?` · about ${Math.round(tot)} min of video`:""} <span class="todo-count" data-for="${key}"></span></h4><ul class="todos">${items.join("")}</ul>${lt}</div>`}
+function zoneIn(v,key){if(v.querySelector(":scope>section.zone"))return;
+  const N={watch:"1",class:"2",extra:"3",after:"4",case:"2"},hs=[...v.querySelectorAll(":scope>h2.sec")];
+  hs.forEach((h,i)=>{const kind=h.id.slice(key.length+1),z=document.createElement("section");z.className="zone zone-"+kind;h.dataset.label=h.textContent.trim();h.before(z);let n=h;const stop=hs[i+1];while(n&&n!==stop){const nx=n.nextSibling;z.appendChild(n);n=nx}
+    if(N[kind])h.insertAdjacentHTML("afterbegin",`<span class="znum" aria-hidden="true">${kind=="case"&&hs.length>1&&hs[0].id.endsWith("-watch")?"2":N[kind]}</span>`)});
+  const zs=[...v.querySelectorAll(":scope>section.zone")];
+  zs.forEach((z,i)=>{const nx=zs[i+1];if(!nx)return;const h=nx.querySelector("h2.sec");z.insertAdjacentHTML("beforeend",`<a class="znext" href="#${h.id}">Next: ${h.dataset.label} ↓</a>`)});
+  const wk=+key.split("-")[1],sn=key.endsWith("-1")?1:2,last=zs[zs.length-1];
+  if(last){if(sn==1&&L["session-"+wk+"-2"])last.insertAdjacentHTML("beforeend",`<a class="znext znext-s" href="#session-${wk}-2">Next: Session ${wk}.2 →</a>`);
+    else if(sn==2&&wk<10)last.insertAdjacentHTML("beforeend",`<a class="znext znext-s" href="week-${wk+1}.html">Next: Week ${wk+1} →</a>`)}
+  v.querySelectorAll(".run").forEach(r=>{let k=0;[...r.children].forEach(c=>{if(c.classList.contains("part"))k++;c.dataset.p=k%2})});}
+function todoCount(key){const b=document.getElementById(key+"-before");if(!b)return;const c=[...b.querySelectorAll("input[data-todo]")],d=c.filter(x=>x.checked).length;const el=b.querySelector(".todo-count");el.textContent=d+" of "+c.length+" done";b.classList.toggle("alldone",d==c.length)}
+document.addEventListener("change",e=>{const c=e.target.closest&&e.target.closest("input[data-todo]");if(!c)return;store.set("icmb-todo-"+c.dataset.todo,c.checked?"1":"0");todoCount(c.closest(".before").id.replace(/-before$/,""))});
+document.addEventListener("ended",e=>{const v=e.target;if(!v.dataset||!v.dataset.todo)return;store.set("icmb-todo-"+v.dataset.todo,"1");const c=document.querySelector(`input[data-todo="${v.dataset.todo}"]`);if(c){c.checked=true;todoCount(c.closest(".before").id.replace(/-before$/,""))}},true);
+function prepBox(key){const p=(EXTRA.prep||{})[key];return p?`<div class="prep"><h4>${p[0]}</h4>${p[1]}</div>`:""}
+function checkinBox(key,wk){const u=(window.ICMB_FORMS||{})[wk];if(!u)return EXTRA.next&&key.endsWith("-2")?`<div class="checkin"><div class="next"><b>Coming up</b> ${EXTRA.next}</div></div>`:"";if(!key.endsWith("-2")){const k2=key.replace(/-1$/,"-2"),p2=(EXTRA.prep||{})[k2];return key.endsWith("-1")&&L[k2]?(p2?`<p class="checkin-note">📋 Before Session ${wk}.2: ${p2[0].replace(/^Before class\s*·\s*/i,"")}. <a href="#${k2}-before">See what to prepare →</a></p>`:"")+`<p class="checkin-note">📝 This week’s check-in form is at the end of <a href="#${k2}-checkin">Session ${wk}.2 →</a></p>`:""}
+  return `<div class="checkin" id="${key}-checkin"><h3>Week ${wk} check-in &amp; reflection</h3><p>Three quick questions on this week's ideas and one short reflection. About 5 minutes, on your own, before next week's class. Sign in with Google if asked.</p>${u?`<p><a class="go pri" href="${u.replace(/[?&]embedded=true/,"")}" target="_blank" rel="noopener">Open the week ${wk} check-in →</a></p>`:`<p class="meta">This week's form will appear here.</p>`}${EXTRA.next?`<div class="next"><b>Coming up</b> ${EXTRA.next}</div>`:""}</div>`}
+function orderSteps(key){const s=L[key],B=(EXTRA.blocks||{})[key];if(!B)return{core:s.steps,extra:[]};
+  const used=new Set(B.flatMap(b=>b[1])),find=t=>s.steps.find(x=>x[1]==t);
+  const core=s.steps.filter(x=>x[0]=="hook");B.forEach(([lab,ts],j)=>{core.push({part:j+1,label:lab});ts.forEach(t=>core.push(find(t)))});
+  s.steps.filter(x=>x[0]=="refl").forEach(x=>core.push(x));
+  const fx=(EXTRA.flex||{})[key],ex=s.steps.filter(x=>!used.has(x[1])&&x[0]!="hook"&&x[0]!="refl");const XT=(EXTRA.xtype||{})[key]||{},rk=x=>x[1]==fx?0:XT[x[1]]=="life"?1:XT[x[1]]=="case"?2:3;ex.sort((a,b)=>rk(a)-rk(b));
+  return{core,extra:ex}}
+/* ---------- lesson pages ---------- */
+function summaryBox(key,s){return (s.summary?`<h2 class="sec" id="${key}-watch">Nine weeks on one page</h2><p>Each week's core ideas, and how to use them in the exam. Tap a week to go back to its lessons.</p><div class="sumgrid">${s.summary.map(([n,t,ideas,use])=>`<a class="sumcard" href="week-${n}.html"><small>Week ${n}</small><b>${t}</b><ul>${ideas.map(i=>`<li>${i}</li>`).join("")}</ul><p><span>In the exam</span>${use}</p></a>`).join("")}</div>`:"")+(s.caseHtml?`<h2 class="sec" id="${key}-case">Practice case</h2><p>Same shape as the final exam: one new product, six questions on STP and the 4Ps. Try each question before you open its guide.</p><div class="casebox">${s.caseHtml}</div>`:"")}
+function renderLesson(key){
+  const s=L[key],base=key.endsWith("-1")?0:((L[key.replace(/-2$/,"-1")]||{}).vids||[]).length;
+  let n=0;const {core,extra}=orderSteps(key);
+  const MN=(EXTRA.mins||{})[key]||{},FX=(EXTRA.flex||{})[key],XT=(EXTRA.xtype||{})[key]||{};
+  const one=(x,isX)=>{const [k,h,body,note]=x;const mn=MN[h];
+    const [cls,lab]=KIND[k];
+    const inner=body+(note?`<div class="tnote teach"><b>Teaching note</b>${note}</div>`:"");
+    return `<article class="step${isX?" xstep":""}"><div class="t">${isX?"+":++n}</div><div><span class="kind ${cls}">${lab}</span>${fmtPill(k,h)}${isX&&XT[h]?`<span class="xt ${XT[h]}">${XT[h]=="life"?"From your life":"From a case"}</span>`:""}${isX&&h==FX?`<span class="flexb">Flex${mn?` · ≈${mn} min`:""}</span>`:""}${mn?`<span class="teach mins">≈${mn} min</span>`:""}<h3>${h}</h3>${inner}${(EXTRA.call||{})[h]?`<details class="call"><summary>Your call →</summary><p>${EXTRA.call[h]}</p><p class="call-how">Talk it over with your group for a minute, then one group answers: <b>Decide</b> · <b>Because</b> · <b>Risk</b></p></details>`:""}${["disc","brain","debate","refl"].includes(k)?`<button class="tbtn" data-lbl="${h.replace(/"/g,"&quot;")}">⏱ Timer</button>`:""}</div></article>`};
+  const steps=core.map(c=>c.part?`<div class="part"><span>Part ${c.part}</span><b>${c.label}</b></div>`:one(c)).join("");
+  const xsteps=extra.map(x=>one(x,1)).join("");
+  const tot=core.filter(c=>!c.part).reduce((a,c)=>a+(MN[c[1]]||0),0);
+  const vids=s.vids.map(([t,m,sl,cov,url],i)=>{
+    const gh=/^videos\/.*\.(mp4|webm)$/i.test(url),vurl=gh?VBASE+url:url,dur=url?VDUR[url.split("/").pop()]:"";const media=!url?`<div class="thumb">▶</div>`:gh?`<a class="vlink" href="${vurl}" target="_blank" rel="noopener" aria-label="Watch video ${base+i+1} · ${t} (opens in a new tab)"><img loading="lazy" src="${url.replace(/\.(mp4|webm)$/i,".jpg")}" alt=""><span class="vplay">▶</span></a>`:/\.(mp4|webm)$/i.test(url)?`<video data-todo="${key}-v${i}" controls playsinline aria-label="Video ${base+i+1} · ${t}" preload="none" poster="${url.replace(/\.(mp4|webm)$/i,".jpg")}" src="${url}" onloadedmetadata="const s=this.closest('.vid').querySelector('.soon');if(s&&isFinite(this.duration))s.textContent=Math.floor(this.duration/60)+':'+String(Math.round(this.duration%60)).padStart(2,'0')" style="width:100%;border-radius:12px;background:#000"></video>`:`<a class="thumb" href="${url}" target="_blank" rel="noopener" style="text-decoration:none;color:inherit">▶</a>`;
+    const status=!url?`<span class="soon">About ${m} min · coming soon</span>`:gh?`<a class="go" href="${vurl}" target="_blank" rel="noopener">Watch · ${dur||"about "+m+" min"} ↗</a>`:/\.(mp4|webm)$/i.test(url)?`<span class="soon">${VDUR[url.split("/").pop()]||"About "+m+" min"}</span>`:`<a class="go" href="${url}" target="_blank" rel="noopener">Watch · about ${m} min</a>`;
+    const vf=((EXTRA.vfigs||{})[key]||[])[i]||[],vi=((EXTRA.vimg||{})[key]||[])[i],sum=vi?`<img src="${vi}" alt="Summary of video ${base+i+1}" loading="lazy">`:vf.map(f=>FIG[f]||"").join("");
+    const lt=((EXTRA.later||{})[key]||[]).includes(i);
+    return `<div class="vrow" id="${key}-vid${i}"><div class="vid">${media}<span class="vtag ${lt?"wk":"bc"}">${lt?"This week":"Before class"}</span><h4>Video ${base+i+1} · ${t}</h4><p>${cov}</p>${status}<span class="teach meta">From slides ${sl}</span></div>${sum?`<div class="vsum"><small>At a glance · Video ${base+i+1}</small>${sum}</div>`:""}</div>`}).join("");
+  const map=s.map.map(([sl,what,t,where])=>`<tr><td>${sl}</td><td>${what}</td><td><span class="tag ${TAG[t][0]}">${TAG[t][1]}</span></td><td>${where}</td></tr>`).join("");
+  $("#v-"+key).innerHTML=`
+   <div class="lhead"><div><p class="kick">${s.sub}</p><h2>${s.title}</h2></div>
+   <div class="goals"><h4>By the end you can</h4><ul>${s.goals.map(g=>`<li>${g}</li>`).join("")}</ul></div></div>
+   <div class="phase">${s.vids.length?`<a href="#${key}-watch"><b>Watch</b><small>${s.vids.length} short videos</small></a>`:""}${s.summary?`<a href="#${key}-watch"><b>Review map</b><small>Nine weeks, one page</small></a>`:""}${s.caseHtml?`<a href="#${key}-case"><b>Practice case</b><small>Six exam questions</small></a>`:""}<a href="#${key}-class"><b>In class</b><small>Brainstorm, discuss, reflect</small></a>${extra.length?`<a href="#${key}-extra"><b>Extra</b><small>If there's time</small></a>`:""}<a href="#${key}-after"><b>Review</b><small>Recap and review games</small></a>${key.endsWith("-2")&&(window.ICMB_FORMS||{})[s.wk]?`<a href="#${key}-checkin"><b>Check-in</b><small>Weekly form</small></a>`:""}</div>
+   ${beforeBox(key,base)}${summaryBox(key,s)}${s.vids.length?`<h2 class="sec" id="${key}-watch">Watch</h2><p>Short videos, one idea each — the concepts that don't change. Each comes with an at-a-glance summary to check yourself. Current cases and examples happen in class. ${((EXTRA.later||{})[key]||[]).length?`Watch the <b>Before class</b> videos before you come — class starts from them with a five-minute recap. Finish the <b>This week</b> videos before next week; they are on the exam too.`:`Watch before you come: class starts from the videos with a five-minute recap.`}</p>
+   <div class="vlist">${vids}</div>`:""}
+   <h2 class="sec" id="${key}-class">In class</h2><p>${s.vids.length?"Class starts with a short recap of the videos, then you work in groups.":"You work in groups through review and exam practice."} More activities are in Extra.</p>${tot?`<p class="teach meta">Core ≈ ${tot} min${FX?` · Flex ≈ ${MN[FX]||15} min`:""} · 110 min class</p>`:""}
+   <button class="go pbtn" data-p="${key}">▶ Present</button>
+   <div class="run" style="margin-top:14px">${steps}</div>
+   ${extra.length?`<h2 class="sec" id="${key}-extra">Extra</h2><p>Use in class if there's time, or practise on your own. <b>From your life</b> questions need no preparation: think alone for a minute, then talk in pairs. <b>From a case</b> questions work best in groups.${FX?" The one marked <b>Flex</b> fits this class best.":""}</p><button class="go pbtn" data-p="${key}" data-x="1">▶ Present extras</button><div class="run" style="margin-top:14px">${xsteps}</div>`:""}
+   <h2 class="sec" id="${key}-after">Review after class</h2>${checkinBox(key,s.wk)}
+   <div class="recap"><h4>Key takeaways</h4><ul>${s.recap.map(r=>`<li>${r}</li>`).join("")}</ul></div>
+   ${s.figs&&!(EXTRA.vfigs||{})[key]?`<h3 style="margin:24px 0 10px">Key visuals</h3><div class="figs">${s.figs.map(k=>`<div>${FIG[k]}</div>`).join("")}</div>`:""}
+   ${s.review.map(([t,id])=>`<h3 style="margin:24px 0 4px">${t}</h3>${sorter(id)}`).join("")}
+   <div class="teach" style="margin-top:30px"><h2 class="sec" style="margin-top:0">Where each slide went</h2><p class="meta">Videos hold only concepts that stay true every term; examples that date go live in class or are dropped; quick-check questions move to the after-class review.</p>
+   ${(s.map||[]).length?`<table class="stack"><thead><tr><th>Slides</th><th>Content</th><th>Becomes</th><th>Where</th></tr></thead><tbody>${map}</tbody></table>`:""}</div>`;
+}
+
+/* ---------- phase highlight ---------- */
+const phaseSpy=()=>{document.querySelectorAll(".phase").forEach(ph=>{if(!ph.offsetParent)return;const links=[...ph.querySelectorAll('a[href^="#"]')];let cur=links[0];links.forEach(a=>{const t=document.getElementById(a.getAttribute("href").slice(1));if(t&&t.getBoundingClientRect().top<170)cur=a});links.forEach(a=>a.classList.toggle("on",a===cur))})};
+addEventListener("scroll",phaseSpy,{passive:true});addEventListener("hashchange",()=>setTimeout(phaseSpy,60));setTimeout(phaseSpy,300);
+/* ---------- sorter + timer events ---------- */
+document.addEventListener("click",e=>{
+  const o=e.target.closest(".opt");
+  if(o){const box=o.closest(".sorter"),s=SORTS[box.dataset.sort],it=s.items[+o.dataset.i],row=o.closest(".si"),N=s.items.length;
+    if(row.dataset.done)return;row.dataset.done=1;
+    row.querySelectorAll(".opt").forEach(b=>{if(+b.dataset.j==it[1])b.classList.add("right")});
+    const ok=+o.dataset.j==it[1];if(!ok)o.classList.add("wrong");
+    const fb=row.querySelector(".fb");fb.hidden=false;fb.textContent=(ok?"✓ ":"✗ It's "+s.opts[it[1]]+". ")+it[2];fb.className="fb "+(ok?"good":"miss");
+    if(ok)row.dataset.ok=1;
+    box.querySelector(".qs").textContent=`${box.querySelectorAll(".si[data-ok]").length} correct`;
+    box.querySelector(".qbar i").style.width=((+o.dataset.i+1)/N*100)+"%";
+    const nb=box.querySelector(".qnext");nb.hidden=false;nb.textContent=+o.dataset.i<N-1?"Next question →":"See your score →";return}
+  const qn=e.target.closest(".qnext");
+  if(qn){const box=qn.closest(".sorter"),N=SORTS[box.dataset.sort].items.length,items=[...box.querySelectorAll(".si")],i=items.findIndex(x=>x.classList.contains("on"));
+    items[i].classList.remove("on");qn.hidden=true;
+    if(i<N-1){items[i+1].classList.add("on");box.querySelector(".qn").textContent=`Question ${i+2} of ${N}`}
+    else{const k=box.querySelectorAll(".si[data-ok]").length,end=box.querySelector(".qend");end.hidden=false;box.querySelector(".qn").textContent="Finished";
+      end.innerHTML=`<b>${k} of ${N} correct</b><span>${k==N?"All correct — nice work.":k>=N*0.7?"Good. Start again to try the ones you missed.":"Worth another go — reread the key takeaways first."}</span>`}
+    return}
+  const r=e.target.closest(".reset");
+  if(r){const box=r.closest(".sorter");box.outerHTML=sorter(box.dataset.sort);return}
+  const t=e.target.closest(".tbtn");if(t)openTimer(t.dataset.lbl);
+});
+let end=0,left=0,iv=null;
+const fmt=s=>`${Math.floor(s/60)}:${String(s%60).padStart(2,"0")}`;
+function tick(){left=Math.max(0,Math.round((end-Date.now())/1000));$("#tb").textContent=fmt(left);$("#tb").classList.toggle("done",left==0);if(!left){clearInterval(iv);iv=null;$("#tp").textContent="Done"}}
+function openTimer(l){clearInterval(iv);iv=null;left=0;$("#tl").textContent=l;$("#tb").textContent="--:--";$("#tb").classList.remove("done");$("#tp").textContent="Pause";$("#timer").hidden=false;$("#tpre button").focus()}
+function startTimer(m){end=Date.now()+m*60000;$("#tp").textContent="Pause";clearInterval(iv);iv=setInterval(tick,250);tick()}
+$("#tpre").addEventListener("click",e=>{const b=e.target.closest("[data-m]");if(b)startTimer(+b.dataset.m)});
+$("#tp").addEventListener("click",()=>{if(!left)return;if(iv){clearInterval(iv);iv=null;$("#tp").textContent="Resume"}else{end=Date.now()+left*1000;iv=setInterval(tick,250);$("#tp").textContent="Pause"}});
+$("#ta").addEventListener("click",()=>{if(iv)end+=60000;else{left+=60;$("#tb").textContent=fmt(left)}if(!iv&&left){end=Date.now()+left*1000;iv=setInterval(tick,250);$("#tp").textContent="Pause"}});
+$("#tx").addEventListener("click",()=>{clearInterval(iv);iv=null;$("#timer").hidden=true});
+addEventListener("keydown",e=>{if(e.key=="Escape"&&!$("#timer").hidden)$("#tx").click()});
+
+
+/* ---------- present mode ---------- */
+let pIdx=0,pKinds=[];
+const track=$("#ptrack");
+
+const VBASE="https://apiradeewon-alt.github.io/ICMB259/";
+const VDUR={"w1-v1-what-is-marketing.mp4":"2:28","w1-v2-customer-value.mp4":"2:34","w1-v3-marketing-and-society.mp4":"2:47","w1-v4-planning-process.mp4":"2:56","w1-v5-scanning-environment.mp4":"3:40","w1-v6-swot-to-tows.mp4":"3:29","w2-v1-data-to-insight.mp4":"3:26","w2-v2-data-sources.mp4":"3:18","w2-v3-planning-research.mp4":"3:16","w2-v4-qualitative.mp4":"3:13","w2-v5-observation.mp4":"3:14","w2-v6-surveys-experiments.mp4":"3:06","w3-v1-who-buys-who-uses.mp4":"5:14","w3-v2-culture-cross-cultural.mp4":"6:12","w3-v3-subcultures-social-class.mp4":"6:14","w3-v4-groups-reference-groups.mp4":"5:14","w3-v5-influencers-wom-family.mp4":"6:02","w3-v6-personal-factors-self.mp4":"6:14","w4-v1-motivation.mp4":"4:56","w4-v2-perception-learning-memory.mp4":"5:56","w4-v3-attitudes.mp4":"4:56","w4-v4-buying-decision.mp4":"4:56","w4-v5-search-risk-choosing.mp4":"5:56","w4-v6-situation-after.mp4":"5:56","w5-v1-why-segment.mp4":"4:56","w5-v2-four-bases.mp4":"5:56","w5-v3-building-testing-segments.mp4":"5:56","w5-v4-choosing-target.mp4":"5:56","w5-v5-value-differentiation.mp4":"4:56","w5-v6-positioning.mp4":"5:56","w6-v1-what-a-product-is.mp4":"2:56","w6-v2-kinds-of-products.mp4":"2:56","w6-v3-designing-product.mp4":"5:56","w6-v4-packaging-labels-brand.mp4":"5:56","w6-v5-lines-brand-strategies.mp4":"4:56","w6-v6-new-product-ideas.mp4":"2:56","w6-v7-screening-to-launch.mp4":"3:56","w6-v8-life-cycle-portfolio.mp4":"5:56","w7-v1-what-price-means.mp4":"4:56","w7-v2-objectives-to-costs.mp4":"5:56","w7-v3-three-ways-to-price.mp4":"5:56","w7-v4-new-products-elasticity.mp4":"5:56","w7-v5-product-mix-pricing.mp4":"4:56","w7-v6-discounts-segmented.mp4":"3:56","w7-v7-psychological-dynamic.mp4":"3:56","w8-v1-what-channels-do.mp4":"5:56","w8-v2-direct-indirect-length.mp4":"3:56","w8-v3-retail-formats.mp4":"2:56","w8-v4-designing-a-channel.mp4":"4:56","w8-v5-what-shapes-channels.mp4":"5:56","w8-v6-managing-partners.mp4":"5:56","w8-v7-channel-trends.mp4":"5:56","w9-v1-message-gets-through.mp4":"2:56","w9-v10-pr-sponsorship-direct.mp4":"3:56","w9-v11-push-or-pull.mp4":"2:56","w9-v12-5a-path.mp4":"4:56","w9-v2-audience-objectives.mp4":"2:56","w9-v3-big-idea.mp4":"2:56","w9-v4-appeals-styles-sources.mp4":"3:56","w9-v5-channels-integration-measurement.mp4":"5:56","w9-v6-traditional-media.mp4":"2:56","w9-v7-digital-native-branded.mp4":"4:56","w9-v8-instore-ooh-guerrilla.mp4":"3:56","w9-v9-promotion-personal-selling.mp4":"2:56"};
+function slideView(key,k,h,body,num,cls,lab){
+  const sp=((EXTRA.slides||{})[key]||{})[h]||{},d=document.createElement("div");d.innerHTML=body;
+  const vis=[...d.children].filter(e=>e.matches('.fig,.grid2,.grid3,.shot,.slx,[class^="ig-"],[class*=" ig-"],figure,img,.slides,.photo3,.chainfig,.ptiles,details.call:has(.ptiles,.slides,figure,img)')&&!e.matches('.ig-how,.ig-start,.ig-note,.cv-example')).filter((e,i)=>!sp.pick||sp.pick.includes(i)).slice(0,sp.n||9);
+  const how=d.querySelector(".ig-how");
+  let q=sp.q;if(!q){const p=[...d.querySelectorAll(":scope>p")].find(x=>!x.matches(".ig-how,.ig-note,.casechip,.meta"));if(p){q=p.textContent.trim();const m=q.match(/^.{20,160}?[.?!](\s|$)/);if(m)q=m[0].trim();else if(q.length>170)q=q.slice(0,160)+"…"}}
+  const img=sp.img?`<img class="sv-img" src="${sp.img}" alt="">`:"";
+  const right=img||vis.map(e=>e.outerHTML).join("");
+  return `<div class="sv-g${right?"":" solo"}"><div class="sv-t"><p class="sv-k"><span class="pn">${num}</span> <span class="kind ${cls}">${lab}</span></p><h2>${h}</h2>${q?`<p class="sv-q">${q}</p>`:""}${sp.sub?`<p class="sv-s">${sp.sub}</p>`:""}${how?how.outerHTML:""}${(EXTRA.call||{})[h]?`<details class="call sv-call"><summary>Your call →</summary><p>${EXTRA.call[h]}</p><p class="call-how">Talk it over with your group for a minute, then one group answers: <b>Decide</b> · <b>Because</b> · <b>Risk</b></p></details>`:""}</div>${right?`<div class="sv-v">${right}</div>`:""}</div>`;
+}
+function openPres(key,xo){
+  const s=L[key];let n=0;pKinds=["title"];
+  const slides=[`<section class="ps title"><div><p class="kick">ICMB259 · ${s.sub}</p><h2>${s.title}</h2><ul>${s.goals.map(g=>`<li>${g}</li>`).join("")}</ul></div></section>`]
+   .concat((()=>{const {core,extra}=orderSteps(key),sl=(x,isX)=>{const [k,h,body]=x;pKinds.push(k);const [cls,lab]=KIND[k];return `<section class="ps sv">${slideView(key,k,h,body,isX?"+":++n,cls,lab)}</section>`};
+    if(xo){pKinds=["title"];return extra.map(x=>sl(x,1))}
+    return core.map(c=>{if(c.part){pKinds.push("part");return `<section class="ps title"><div><p class="kick">Part ${c.part}</p><h2>${c.label}</h2></div></section>`}return sl(c)})})());
+  track.innerHTML=slides.join("");track.querySelectorAll("img[loading]").forEach(i=>i.loading="eager");$("#pt").textContent=s.title;
+  $("#pres").hidden=false;document.body.style.overflow="hidden";
+  try{document.documentElement.requestFullscreen?.().catch(()=>{})}catch(e){}
+  pIdx=0;track.scrollLeft=0;pUpdate();$("#pnext").focus();requestAnimationFrame(()=>setTimeout(pFit,60));
+}
+function pFit(){track.querySelectorAll("section.sv").forEach(s=>{const v=s.querySelector(".sv-v");if(!v)return;v.style.zoom="";if(s.scrollHeight<=s.clientHeight+4||v.getBoundingClientRect().height<s.clientHeight-24)return;const z=parseFloat(getComputedStyle(v).zoom)||1;let f=z;for(let i=0;i<6&&v.getBoundingClientRect().height>s.clientHeight-24&&f>z*0.6;i++){f*=Math.max(0.6,(s.clientHeight-24)/v.getBoundingClientRect().height)**0.5*0.98;v.style.zoom=f}})}
+function pGo(i){pIdx=Math.max(0,Math.min(track.children.length-1,i));track.scrollTo({left:pIdx*track.clientWidth,behavior:"smooth"});pUpdate()}
+function pUpdate(){$("#pc").textContent=`${pIdx+1} / ${track.children.length}`;$("#ptim").hidden=!["disc","brain","debate","refl","act"].includes(pKinds[pIdx]);$("#pprev").disabled=pIdx==0;$("#pnext").disabled=pIdx==track.children.length-1}
+function closePres(){$("#pres").hidden=true;document.body.style.overflow="";try{if(document.fullscreenElement)document.exitFullscreen().catch(()=>{})}catch(e){}}
+let pst;track.addEventListener("scroll",()=>{clearTimeout(pst);pst=setTimeout(()=>{const i=Math.round(track.scrollLeft/track.clientWidth);if(i!=pIdx){pIdx=i;pUpdate()}},80)});
+$("#pnext").addEventListener("click",()=>pGo(pIdx+1));$("#pprev").addEventListener("click",()=>pGo(pIdx-1));$("#pclose").addEventListener("click",closePres);
+$("#ptim").addEventListener("click",()=>openTimer(track.children[pIdx].querySelector("h2").textContent));
+document.addEventListener("click",e=>{const b=e.target.closest(".pbtn");if(b)openPres(b.dataset.p,b.dataset.x)});
+addEventListener("keydown",e=>{if($("#pres").hidden||!$("#timer").hidden)return;
+  if(["ArrowRight","PageDown"," "].includes(e.key)){e.preventDefault();pGo(pIdx+1)}else if(["ArrowLeft","PageUp"].includes(e.key)){e.preventDefault();pGo(pIdx-1)}else if(e.key=="Escape")closePres()});
+addEventListener("resize",()=>{if(!$("#pres").hidden){track.scrollLeft=pIdx*track.clientWidth;pFit()}});
+$("#hpres").addEventListener("click",()=>{const v=VIEWS.find(x=>!$("#v-"+x).hidden)||VIEWS[0];openPres(v)});
+store.set("icmb-last","10");
+/* ---------- routing ---------- */
+const VIEWS=["session-10-1","session-10-2"];
+function show(){
+  const h=location.hash.slice(1);
+  const v=VIEWS.find(x=>h==x||h.startsWith(x+"-"))||VIEWS[0];
+  VIEWS.forEach(x=>{$("#v-"+x).hidden=x!=v});
+  $$(".tab").forEach(t=>t.setAttribute("aria-selected",t.dataset.v==v));
+  const el=h&&h!=v?document.getElementById(h):null;
+  if(el)requestAnimationFrame(()=>el.scrollIntoView({behavior:"smooth"}));else scrollTo(0,0);
+}
+(()=>{const q=new URLSearchParams(location.search).get("teacher");if(q!==null)store.set("icmb-teacher",q=="0"?"0":"1");if(store.get("icmb-teacher")!="1"){$("#inst").closest(".sw").style.display="none";store.set("icmb-inst","0")}})();
+const inst=$("#inst");inst.checked=store.get("icmb-inst")=="1";document.body.classList.toggle("inst",inst.checked);
+inst.addEventListener("change",()=>{document.body.classList.toggle("inst",inst.checked);store.set("icmb-inst",inst.checked?"1":"0")});
+{let tc=0,tt;const hb=document.querySelector(".wtop b");if(hb)hb.addEventListener("click",()=>{clearTimeout(tt);tt=setTimeout(()=>tc=0,2000);if(++tc<5)return;tc=0;const on=store.get("icmb-teacher")!="1";store.set("icmb-teacher",on?"1":"0");inst.closest(".sw").style.display=on?"":"none";inst.checked=on;document.body.classList.toggle("inst",on);store.set("icmb-inst",on?"1":"0");const m=document.createElement("div");m.className="tmsg";m.textContent=on?"Teacher mode on: notes and timings are showing":"Teacher mode off";document.body.appendChild(m);setTimeout(()=>m.remove(),2500)})}
+renderLesson("session-10-1");renderLesson("session-10-2");VIEWS.forEach(k=>{todoCount(k);const el=document.getElementById("v-"+k);if(el){zoneIn(el,k);glossIn(el);el.querySelectorAll(".casechip").forEach(c=>{if(!c.querySelector(".howcase"))c.insertAdjacentHTML("beforeend",` <a class="howcase" href="index.html#assess-case">How to read a case →</a>`)})}});show();addEventListener("hashchange",show);
+}
+</script>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll(".stack td:not([data-l])")){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest("table").rows[0].cells[i]?.textContent||""}}).observe(document,{childList:true,subtree:true})</script>
+</body>
+</html>

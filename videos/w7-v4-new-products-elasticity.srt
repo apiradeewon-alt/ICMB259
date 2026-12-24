@@ -1,0 +1,458 @@
+1
+00:00:00,508 --> 00:00:02,943
+Beat is a new music streaming app.
+
+2
+00:00:03,932 --> 00:00:06,137
+Start high and lower the fee later?
+
+3
+00:00:06,376 --> 00:00:09,732
+Or start low and build
+a large audience quickly?
+
+4
+00:00:09,971 --> 00:00:12,061
+Both choices could make sense.
+
+5
+00:00:12,300 --> 00:00:13,907
+What would you need to know?
+
+6
+00:00:14,896 --> 00:00:17,975
+Price skimming means
+setting a high initial price
+
+7
+00:00:18,214 --> 00:00:22,628
+to serve buyers willing to pay more,
+then lowering it in stages.
+
+8
+00:00:22,868 --> 00:00:27,489
+Suppose Beat has exclusive recordings
+that serious fans value.
+
+9
+00:00:27,728 --> 00:00:30,669
+Some fans may prefer
+to hear them immediately.
+
+10
+00:00:31,367 --> 00:00:35,436
+Skimming is more promising
+when enough early customers value
+
+11
+00:00:35,675 --> 00:00:38,778
+the difference,
+competitors cannot quickly copy it
+
+12
+00:00:39,017 --> 00:00:42,534
+and serving a smaller group
+is financially feasible.
+
+13
+00:00:42,773 --> 00:00:47,003
+What happens when the same recordings
+become available on other apps?
+
+14
+00:00:47,992 --> 00:00:52,107
+Imagine paying a high fee
+and seeing it cut the following week.
+
+15
+00:00:52,346 --> 00:00:56,645
+How would you feel? Beat could explain
+what early access includes
+
+16
+00:00:56,884 --> 00:01:00,700
+and make sure early customers
+receive the promised benefit.
+
+17
+00:01:00,939 --> 00:01:04,525
+Repeated predictable cuts
+may teach buyers to wait.
+
+18
+00:01:05,222 --> 00:01:08,739
+Penetration pricing uses
+a low starting price
+
+19
+00:01:08,978 --> 00:01:11,367
+to attract many customers quickly.
+
+20
+00:01:11,607 --> 00:01:15,100
+It works better when buyers
+respond strongly to price,
+
+21
+00:01:15,339 --> 00:01:18,143
+operations can support rapid growth
+
+22
+00:01:18,382 --> 00:01:21,047
+and the business can afford
+the initial level.
+
+23
+00:01:21,745 --> 00:01:24,801
+Suppose Beat has large development costs.
+
+24
+00:01:25,040 --> 00:01:28,649
+More subscribers spread
+those costs across more people.
+
+25
+00:01:28,888 --> 00:01:32,152
+Yet licensing fees may
+increase with listening.
+
+26
+00:01:32,391 --> 00:01:34,550
+A large audience only helps
+
+27
+00:01:34,789 --> 00:01:38,260
+when the extra business pays
+for the resources it uses.
+
+28
+00:01:38,957 --> 00:01:43,256
+Compare a low everyday launch price
+with a temporary trial deal.
+
+29
+00:01:43,496 --> 00:01:47,058
+An introductory offer ends
+after a stated period.
+
+30
+00:01:47,298 --> 00:01:51,044
+Customers need to know the regular fee
+before signing up.
+
+31
+00:01:51,283 --> 00:01:53,534
+How many stay once the trial ends?
+
+32
+00:01:53,774 --> 00:01:56,232
+That matters more than downloads alone.
+
+33
+00:01:56,929 --> 00:01:59,641
+Why might an established
+service cut its fee?
+
+34
+00:01:59,880 --> 00:02:03,558
+Sales are slow,
+a rival has launched a cheaper plan
+
+35
+00:02:03,797 --> 00:02:07,106
+or the company wants
+more people using a new feature.
+
+36
+00:02:07,346 --> 00:02:11,207
+A cut can attract customers
+but also reduce revenue
+
+37
+00:02:11,447 --> 00:02:13,629
+from those already willing to pay.
+
+38
+00:02:14,326 --> 00:02:18,303
+Fees might rise when licensing
+becomes more expensive
+
+39
+00:02:18,542 --> 00:02:21,300
+or the offer gains valuable new features.
+
+40
+00:02:21,539 --> 00:02:25,240
+Before raising prices,
+estimate which groups would leave,
+
+41
+00:02:25,479 --> 00:02:28,420
+switch plans or continue
+at the higher fee.
+
+42
+00:02:28,659 --> 00:02:31,417
+The responses need not be identical.
+
+43
+00:02:32,114 --> 00:02:34,549
+Price elasticity of demand measures
+
+44
+00:02:34,788 --> 00:02:39,594
+how strongly quantity demanded responds
+to price, other things equal.
+
+45
+00:02:39,833 --> 00:02:44,845
+Divide the percentage change in quantity
+by the percentage change in price.
+
+46
+00:02:45,085 --> 00:02:48,854
+Demand usually moves
+in the opposite direction to price.
+
+47
+00:02:49,552 --> 00:02:52,677
+Use the starting values
+for this simple example.
+
+48
+00:02:52,917 --> 00:02:55,582
+Beat raises its fee by ten percent.
+
+49
+00:02:55,821 --> 00:02:58,647
+Paid subscriptions fall
+by twenty percent.
+
+50
+00:02:58,887 --> 00:03:02,840
+Negative twenty divided
+by ten gives negative two.
+
+51
+00:03:03,080 --> 00:03:07,839
+We often compare the size
+of the response using its absolute value.
+
+52
+00:03:08,537 --> 00:03:11,731
+A magnitude above
+one means elastic demand.
+
+53
+00:03:11,970 --> 00:03:15,671
+Quantity changes
+by a larger percentage than price.
+
+54
+00:03:15,910 --> 00:03:19,473
+Imagine a hundred subscribers
+at one hundred baht.
+
+55
+00:03:19,712 --> 00:03:22,032
+They generate ten thousand baht.
+
+56
+00:03:22,271 --> 00:03:24,522
+Eighty subscribers at one hundred
+
+57
+00:03:24,762 --> 00:03:27,795
+and ten generate eight
+thousand eight hundred.
+
+58
+00:03:28,493 --> 00:03:32,009
+Now suppose quantity falls
+by only four percent
+
+59
+00:03:32,248 --> 00:03:34,937
+after the same ten percent price rise.
+
+60
+00:03:35,176 --> 00:03:39,498
+The magnitude is zero point four.
+Demand is inelastic.
+
+61
+00:03:39,737 --> 00:03:42,218
+Revenue rises in this example.
+
+62
+00:03:42,457 --> 00:03:46,411
+At a magnitude of one,
+demand is called unit elastic.
+
+63
+00:03:47,109 --> 00:03:49,452
+Which users are more sensitive?
+
+64
+00:03:49,691 --> 00:03:53,484
+Someone with many close
+alternatives can switch easily.
+
+65
+00:03:53,723 --> 00:03:57,700
+A fee that takes a large share
+of the budget deserves attention.
+
+66
+00:03:57,939 --> 00:04:01,341
+Something seen as essential
+may be harder to give up.
+
+67
+00:04:01,580 --> 00:04:03,670
+Time to adjust matters too.
+
+68
+00:04:04,368 --> 00:04:07,355
+Customers interpret the reason
+for a change.
+
+69
+00:04:07,594 --> 00:04:10,167
+A sudden cut can suggest a bargain
+
+70
+00:04:10,407 --> 00:04:13,532
+or make someone wonder
+whether the service is in trouble.
+
+71
+00:04:13,771 --> 00:04:17,748
+A rise may feel more acceptable
+when the improvement is clear
+
+72
+00:04:17,987 --> 00:04:20,584
+and customers have a meaningful choice.
+
+73
+00:04:21,281 --> 00:04:25,833
+Rivals might match the cut,
+keep their price or add features instead.
+
+74
+00:04:26,073 --> 00:04:28,370
+What happens if everyone matches?
+
+75
+00:04:28,609 --> 00:04:31,803
+Beat could lose margin
+without gaining much share.
+
+76
+00:04:32,043 --> 00:04:35,651
+Think through the second move
+before deciding on the first.
+
+77
+00:04:36,349 --> 00:04:38,347
+At launch Beat needs trial.
+
+78
+00:04:38,586 --> 00:04:42,425
+During growth it may refine plans
+for different listeners.
+
+79
+00:04:42,664 --> 00:04:45,329
+In a mature market, keeping existing
+
+80
+00:04:45,568 --> 00:04:48,441
+subscribers becomes especially important.
+
+81
+00:04:48,680 --> 00:04:53,531
+A price decision should change
+when its objective or the evidence changes.
+
+82
+00:04:54,229 --> 00:04:55,836
+Try one more case.
+
+83
+00:04:56,075 --> 00:05:01,018
+Suppose a ten percent rise leads
+to five percent fewer subscriptions.
+
+84
+00:05:01,257 --> 00:05:05,027
+Divide five by ten.
+The magnitude is one half.
+
+85
+00:05:05,266 --> 00:05:07,978
+Would you expect revenue to rise or fall?
+
+86
+00:05:08,217 --> 00:05:11,572
+Start with a hundred listeners
+paying a hundred baht.
+
+87
+00:05:11,812 --> 00:05:14,477
+Now ninety-five pay a hundred and ten.
+
+88
+00:05:14,716 --> 00:05:18,164
+The new total is ten thousand
+four hundred and fifty.
+
+89
+00:05:18,403 --> 00:05:21,459
+Revenue rises,
+but check whether the people who
+
+90
+00:05:21,698 --> 00:05:24,640
+left were especially likely
+to recommend Beat.
+
+91
+00:05:24,879 --> 00:05:28,626
+A short experiment may miss
+longer-term effects on growth.
+
+92
+00:05:28,865 --> 00:05:32,174
+Compare several groups
+over time before expanding.
+
+93
+00:05:32,872 --> 00:05:36,780
+Three points.
+Match the launch price to demand and costs.
+
+94
+00:05:37,019 --> 00:05:40,260
+Calculate how strongly
+subscriptions respond.
+
+95
+00:05:40,499 --> 00:05:44,706
+Anticipate what customers
+and rivals will do after your move.
+
+96
+00:05:45,404 --> 00:05:47,447
+Bring this question to class.
+
+97
+00:05:47,687 --> 00:05:51,617
+Name a product that launched cheap
+and later raised its price.
+
+98
+00:05:51,857 --> 00:05:53,247
+Did you stay?
+

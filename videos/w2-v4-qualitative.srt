@@ -1,0 +1,297 @@
+1
+00:00:00,358 --> 00:00:03,595
+Six office workers are talking
+about Soi & Slice.
+
+2
+00:00:04,093 --> 00:00:07,678
+One says, “The afternoon snack
+just isn't worth it anymore.”
+
+3
+00:00:07,678 --> 00:00:09,129
+What does “worth it” mean?
+
+4
+00:00:09,129 --> 00:00:11,811
+Is it the money? The walk?
+Or something else?
+
+5
+00:00:12,309 --> 00:00:16,000
+Mali has a research plan.
+Now she's collecting evidence.
+
+6
+00:00:16,000 --> 00:00:18,006
+First, separate two questions.
+
+7
+00:00:18,006 --> 00:00:21,457
+Where did the data come from?
+And what kind of answer do we need?
+
+8
+00:00:21,955 --> 00:00:24,707
+Primary data is collected for this study.
+
+9
+00:00:24,707 --> 00:00:28,270
+Mali interviews office workers
+about afternoon breaks.
+
+10
+00:00:28,270 --> 00:00:31,492
+Secondary data already exists
+for another purpose.
+
+11
+00:00:31,492 --> 00:00:34,708
+The bakery's earlier sales
+records are one example.
+
+12
+00:00:34,936 --> 00:00:37,539
+Qualitative research
+explores why and how.
+
+13
+00:00:37,539 --> 00:00:40,078
+What makes a snack worth
+leaving the office for?
+
+14
+00:00:40,078 --> 00:00:43,129
+Quantitative research asks
+how much or how many.
+
+15
+00:00:43,129 --> 00:00:45,897
+How many workers leave
+the office to buy a snack?
+
+16
+00:00:46,395 --> 00:00:49,104
+These are two different ways
+to classify data.
+
+17
+00:00:49,104 --> 00:00:53,265
+An interview for this study gives
+Mali primary, qualitative data.
+
+18
+00:00:53,265 --> 00:00:57,611
+A new survey that counts visits
+gives her primary, quantitative data.
+
+19
+00:00:57,839 --> 00:01:00,144
+Which qualitative method
+should she choose?
+
+20
+00:01:00,144 --> 00:01:02,186
+It depends on what she needs to learn.
+
+21
+00:01:02,414 --> 00:01:05,487
+A focus group lets people
+respond to each other.
+
+22
+00:01:05,487 --> 00:01:07,898
+One worker says, “It's too expensive.”
+
+23
+00:01:07,898 --> 00:01:11,119
+Another says, “I'd pay that much
+if I didn't have to queue.”
+
+24
+00:01:11,119 --> 00:01:13,823
+Now Mali can hear different
+meanings of value.
+
+25
+00:01:14,051 --> 00:01:17,785
+A depth interview is a private
+conversation with one person.
+
+26
+00:01:17,785 --> 00:01:20,943
+Mali asks about the last
+time someone skipped a snack.
+
+27
+00:01:20,943 --> 00:01:24,948
+The worker admits feeling awkward
+taking a break when the boss is there.
+
+28
+00:01:25,176 --> 00:01:29,208
+Ethnography means spending time
+with people in their usual setting.
+
+29
+00:01:29,208 --> 00:01:31,577
+Mali spends a day with an office team.
+
+30
+00:01:31,577 --> 00:01:34,899
+She sees how meetings change
+when people can take a break.
+
+31
+00:01:35,127 --> 00:01:38,840
+For a shop-along, Mali walks
+through the bakery with a customer.
+
+32
+00:01:38,840 --> 00:01:41,635
+At the display, she asks,
+“What are you looking for?”
+
+33
+00:01:41,635 --> 00:01:43,805
+The customer points to the packaging.
+
+34
+00:01:44,033 --> 00:01:46,764
+Netnography explores online communities.
+
+35
+00:01:46,764 --> 00:01:50,861
+Mali reads office workers' food posts
+and the replies around them.
+
+36
+00:01:50,861 --> 00:01:53,848
+She looks at how people talk
+about eating at their desks.
+
+37
+00:01:53,848 --> 00:01:58,194
+She respects the group's privacy
+and removes identifying details.
+
+38
+00:01:58,422 --> 00:02:00,833
+How does Mali get beyond a short answer?
+
+39
+00:02:00,833 --> 00:02:04,055
+She asks a follow-up question.
+That's called probing.
+
+40
+00:02:04,055 --> 00:02:07,826
+When she keeps asking why each
+benefit matters, she's laddering.
+
+41
+00:02:08,054 --> 00:02:09,739
+Listen to one customer.
+
+42
+00:02:09,739 --> 00:02:12,556
+“I like a flaky croissant.”
+That's the feature.
+
+43
+00:02:12,556 --> 00:02:14,945
+Mali asks, “How do you eat it at work?”
+
+44
+00:02:14,945 --> 00:02:18,097
+“I keep it in the paper sleeve.
+It catches the crumbs.”
+
+45
+00:02:18,325 --> 00:02:20,182
+What's the functional benefit?
+
+46
+00:02:20,182 --> 00:02:21,803
+“No mess on my desk.”
+
+47
+00:02:21,803 --> 00:02:23,212
+Why does that matter?
+
+48
+00:02:23,212 --> 00:02:27,302
+“I look put-together at work.”
+That makes the customer feel confident.
+
+49
+00:02:27,530 --> 00:02:29,259
+And why is that important?
+
+50
+00:02:29,259 --> 00:02:31,136
+“I feel in control of my day.”
+
+51
+00:02:31,136 --> 00:02:32,801
+That's a personal value.
+
+52
+00:02:32,801 --> 00:02:36,955
+For this customer, the bakery offers
+a little control on a busy day.
+
+53
+00:02:37,183 --> 00:02:40,917
+Now Mali has pages of comments.
+How can she analyse them?
+
+54
+00:02:40,917 --> 00:02:43,200
+She groups similar quotes into themes.
+
+55
+00:02:43,200 --> 00:02:44,440
+“The queue takes forever”
+
+56
+00:02:44,440 --> 00:02:47,589
+and “My break is too short”
+both point to time pressure.
+
+57
+00:02:47,817 --> 00:02:51,999
+She counts how often each theme appears
+and keeps a clear quote for each.
+
+58
+00:02:51,999 --> 00:02:55,306
+A count helps her spot patterns
+in these conversations.
+
+59
+00:02:55,306 --> 00:02:58,565
+It can't tell her what percentage
+of all office workers agree.
+
+60
+00:02:58,793 --> 00:03:01,688
+Trace the ladder from feature
+to functional benefit,
+
+61
+00:03:01,688 --> 00:03:04,313
+emotional benefit, and personal value.
+
+62
+00:03:04,541 --> 00:03:06,952
+Ask a friend why they love one snack.
+
+63
+00:03:06,952 --> 00:03:09,000
+Keep asking, “Why does that matter?”
+
+64
+00:03:09,000 --> 00:03:10,612
+Where does the ladder end?
+

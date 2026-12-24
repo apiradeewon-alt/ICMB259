@@ -1,0 +1,289 @@
+1
+00:00:00,508 --> 00:00:04,117
+A subscription costs one hundred
+and forty-nine baht.
+
+2
+00:00:05,031 --> 00:00:07,604
+The next one costs one hundred and fifty.
+
+3
+00:00:07,770 --> 00:00:10,043
+Would a single baht change your choice?
+
+4
+00:00:10,208 --> 00:00:11,976
+What did you notice first?
+
+5
+00:00:12,891 --> 00:00:17,282
+Psychological pricing considers
+how people interpret numbers.
+
+6
+00:00:17,447 --> 00:00:20,917
+A price just below a round
+threshold can feel lower
+
+7
+00:00:21,082 --> 00:00:25,427
+because people give extra attention
+to the first digits that change.
+
+8
+00:00:25,592 --> 00:00:28,902
+The effect depends
+on the buyer and the situation.
+
+9
+00:00:29,067 --> 00:00:31,824
+Some people prefer a round, simple fee.
+
+10
+00:00:32,448 --> 00:00:35,458
+A reference price gives
+someone a comparison.
+
+11
+00:00:35,623 --> 00:00:39,991
+Imagine a screen that shows
+a previous fee beside today's offer.
+
+12
+00:00:40,156 --> 00:00:43,626
+The saving looks larger
+when the comparison is high.
+
+13
+00:00:43,791 --> 00:00:48,735
+Ask whether customers genuinely paid
+the earlier price for the same plan.
+
+14
+00:00:49,358 --> 00:00:53,404
+Promotional pricing changes the price
+for a limited purpose.
+
+15
+00:00:53,569 --> 00:00:56,349
+A launch discount might encourage trial.
+
+16
+00:00:56,514 --> 00:01:00,146
+An event offer might connect
+a subscription to a concert.
+
+17
+00:01:00,311 --> 00:01:03,873
+Cashback returns part
+of a payment after the purchase.
+
+18
+00:01:04,038 --> 00:01:07,210
+Each changes the cost
+in a slightly different way.
+
+19
+00:01:07,833 --> 00:01:10,820
+A loss leader is an item sold below cost
+
+20
+00:01:10,986 --> 00:01:15,008
+to attract buyers who may also
+purchase profitable items.
+
+21
+00:01:15,173 --> 00:01:20,071
+Imagine a store loses money
+on a concert sampler to attract visitors.
+
+22
+00:01:20,236 --> 00:01:25,133
+If everyone takes only the sampler,
+the promotion can become expensive.
+
+23
+00:01:25,756 --> 00:01:29,319
+A short-term incentive
+needs a longer-term purpose.
+
+24
+00:01:29,484 --> 00:01:32,517
+What proportion of trial
+listeners keep paying?
+
+25
+00:01:32,682 --> 00:01:35,669
+Repeated discounts
+can teach buyers to wait.
+
+26
+00:01:35,835 --> 00:01:40,571
+Compare the extra profit during
+the promotion with what happens afterwards.
+
+27
+00:01:41,194 --> 00:01:43,698
+Beat also sells concert tickets.
+
+28
+00:01:43,863 --> 00:01:47,702
+Dynamic pricing changes the price
+as conditions such
+
+29
+00:01:47,867 --> 00:01:50,831
+as demand or remaining capacity change.
+
+30
+00:01:50,996 --> 00:01:53,431
+Picture two equally good seats.
+
+31
+00:01:53,596 --> 00:01:55,686
+One sells when plenty remain.
+
+32
+00:01:55,851 --> 00:01:59,897
+The other sells when many people
+are looking for very few seats.
+
+33
+00:02:00,520 --> 00:02:04,704
+A rising crowd indicator can help
+explain why a price moves.
+
+34
+00:02:04,869 --> 00:02:07,650
+But a buyer may still
+feel unfairly treated
+
+35
+00:02:07,815 --> 00:02:10,227
+if the amount changes during payment.
+
+36
+00:02:10,392 --> 00:02:13,034
+Show the total and how long it is held.
+
+37
+00:02:13,199 --> 00:02:15,680
+What would make
+the experience predictable?
+
+38
+00:02:16,594 --> 00:02:20,916
+Geographic pricing considers
+differences across locations.
+
+39
+00:02:21,081 --> 00:02:25,564
+Delivering physical merchandise
+to another region may cost more.
+
+40
+00:02:25,729 --> 00:02:30,305
+International pricing also considers
+purchasing power, currency,
+
+41
+00:02:30,470 --> 00:02:34,492
+local competitors and how much
+listeners value the service.
+
+42
+00:02:35,116 --> 00:02:38,955
+Instalments divide a purchase
+into scheduled payments.
+
+43
+00:02:39,120 --> 00:02:43,188
+A subscription charges repeatedly
+for continued access.
+
+44
+00:02:43,353 --> 00:02:48,941
+Freemium gives a useful basic service free
+and charges for extra benefits.
+
+45
+00:02:49,106 --> 00:02:52,738
+Which model lets you stop paying
+and still keep what you bought?
+
+46
+00:02:53,652 --> 00:02:56,686
+Watch for a cheap headline
+with costly extras,
+
+47
+00:02:56,851 --> 00:03:00,298
+a promotion without an end plan
+and a price copied
+
+48
+00:03:00,463 --> 00:03:02,645
+from a rival with different costs.
+
+49
+00:03:02,810 --> 00:03:07,293
+Check the total, the conditions
+and the reason for choosing this structure.
+
+50
+00:03:07,917 --> 00:03:09,960
+Here's a final comparison.
+
+51
+00:03:10,125 --> 00:03:13,412
+A ticket advertised
+at a hundred and forty-nine
+
+52
+00:03:13,577 --> 00:03:16,840
+baht carries a mandatory
+twenty baht booking fee.
+
+53
+00:03:17,005 --> 00:03:21,649
+A second offer costs a hundred
+and sixty with no extra charge.
+
+54
+00:03:21,814 --> 00:03:25,929
+Which is cheaper? The first total
+is a hundred and sixty-nine.
+
+55
+00:03:26,094 --> 00:03:28,184
+The second saves nine baht.
+
+56
+00:03:28,349 --> 00:03:33,338
+This is why a careful comparison begins
+with the amount leaving your account.
+
+57
+00:03:33,962 --> 00:03:38,146
+Remember three things.
+Price presentation can shift perception.
+
+58
+00:03:38,311 --> 00:03:41,344
+Promotions should serve
+a specific objective.
+
+59
+00:03:41,509 --> 00:03:46,636
+Changing prices need a clear explanation
+if the business wants to keep trust.
+
+60
+00:03:47,260 --> 00:03:49,304
+Bring this question to class.
+
+61
+00:03:49,469 --> 00:03:53,321
+When did a price trick work on you,
+and did you notice at the time?
+

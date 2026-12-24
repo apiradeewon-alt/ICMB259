@@ -1,0 +1,424 @@
+1
+00:00:00,508 --> 00:00:04,002
+Three people suggest three prices
+for the same class.
+
+2
+00:00:05,171 --> 00:00:07,353
+The accountant starts with costs.
+
+3
+00:00:07,773 --> 00:00:10,024
+A neighbour points to another studio.
+
+4
+00:00:10,443 --> 00:00:14,075
+A customer asks what the class is worth.
+Who is right?
+
+5
+00:00:15,244 --> 00:00:19,428
+Cost-based pricing starts
+with what it takes to deliver the offer.
+
+6
+00:00:19,848 --> 00:00:24,147
+Suppose a visit costs two hundred baht
+at the expected attendance.
+
+7
+00:00:24,567 --> 00:00:28,337
+Flow adds fifty baht
+and charges two hundred and fifty.
+
+8
+00:00:28,756 --> 00:00:30,685
+What percentage did it add?
+
+9
+00:00:31,854 --> 00:00:37,166
+Markup on cost divides the difference
+between price and cost by the cost.
+
+10
+00:00:37,586 --> 00:00:41,632
+Fifty divided by two hundred
+is twenty-five percent.
+
+11
+00:00:42,051 --> 00:00:45,085
+A twenty-five percent
+markup on two hundred
+
+12
+00:00:45,504 --> 00:00:48,008
+gives a price of two hundred and fifty.
+
+13
+00:00:48,887 --> 00:00:53,071
+Margin as a share of sales
+uses the selling price instead.
+
+14
+00:00:53,490 --> 00:00:56,777
+Divide the same fifty
+by two hundred and fifty.
+
+15
+00:00:57,196 --> 00:01:01,173
+That's twenty percent.
+The difference in baht is identical.
+
+16
+00:01:01,593 --> 00:01:04,926
+Changing the denominator
+changes the percentage.
+
+17
+00:01:05,804 --> 00:01:09,090
+Imagine Flow also sells exercise straps.
+
+18
+00:01:09,510 --> 00:01:12,014
+A maker's cost is one hundred baht.
+
+19
+00:01:12,434 --> 00:01:17,147
+A twenty percent markup gives a selling
+price of one hundred and twenty.
+
+20
+00:01:17,567 --> 00:01:20,876
+Flow adds another twenty
+percent on its own cost.
+
+21
+00:01:21,296 --> 00:01:24,490
+The final price is one hundred
+and forty-four.
+
+22
+00:01:25,368 --> 00:01:27,757
+Why didn't we get one hundred and forty?
+
+23
+00:01:28,177 --> 00:01:31,395
+The second markup applies
+to a larger base.
+
+24
+00:01:31,814 --> 00:01:36,320
+When several sellers add a percentage,
+follow the money through each step.
+
+25
+00:01:36,740 --> 00:01:40,418
+Adding the percentages together
+misses that change of base.
+
+26
+00:01:41,296 --> 00:01:43,938
+How many visits cover the studio's costs?
+
+27
+00:01:44,358 --> 00:01:46,172
+For this separate example,
+
+28
+00:01:46,591 --> 00:01:49,924
+assume monthly fixed costs
+of thirty thousand baht.
+
+29
+00:01:50,343 --> 00:01:52,618
+The fee is two hundred and fifty.
+
+30
+00:01:53,037 --> 00:01:56,071
+Each visit adds fifty baht
+of variable cost.
+
+31
+00:01:56,949 --> 00:02:00,718
+Each visit contributes two hundred
+baht towards fixed costs.
+
+32
+00:02:01,138 --> 00:02:03,757
+Divide thirty thousand by two hundred.
+
+33
+00:02:04,177 --> 00:02:08,338
+Flow needs one hundred
+and fifty paid visits to break even.
+
+34
+00:02:08,758 --> 00:02:11,078
+Count visits, not unique people.
+
+35
+00:02:11,497 --> 00:02:13,932
+One student could attend five times.
+
+36
+00:02:14,811 --> 00:02:18,902
+If the timetable offers only
+a hundred and twenty spaces,
+
+37
+00:02:19,322 --> 00:02:23,552
+that price cannot cover these costs even
+when every mat is full.
+
+38
+00:02:23,972 --> 00:02:25,348
+What could change?
+
+39
+00:02:25,768 --> 00:02:29,561
+Consider the fee, the cost structure
+or the number of sessions.
+
+40
+00:02:30,439 --> 00:02:33,910
+Competition-based pricing
+starts with alternatives.
+
+41
+00:02:34,329 --> 00:02:36,672
+Flow could match a nearby studio,
+
+42
+00:02:37,092 --> 00:02:41,368
+charge less to attract beginners
+or ask more for small groups.
+
+43
+00:02:41,788 --> 00:02:45,304
+Compare class length,
+equipment and booking conditions.
+
+44
+00:02:45,724 --> 00:02:49,862
+A competitor with different costs
+may be a poor model to copy.
+
+45
+00:02:50,740 --> 00:02:54,579
+Value-based pricing starts
+with what the customer gains.
+
+46
+00:02:54,999 --> 00:02:57,365
+Identify the best alternative.
+
+47
+00:02:57,784 --> 00:03:01,715
+Imagine a comparable gym
+class costs two hundred baht.
+
+48
+00:03:02,135 --> 00:03:04,685
+A student values the shorter journey
+
+49
+00:03:05,105 --> 00:03:08,828
+to Flow at forty baht
+and the extra feedback at sixty.
+
+50
+00:03:09,706 --> 00:03:14,535
+The estimated value relative
+to that alternative is three hundred baht.
+
+51
+00:03:14,954 --> 00:03:17,320
+That's an illustration for this student.
+
+52
+00:03:17,740 --> 00:03:21,717
+Someone who prefers an app may
+value the feedback differently.
+
+53
+00:03:22,137 --> 00:03:25,561
+Check what people actually
+choose at several prices.
+
+54
+00:03:26,439 --> 00:03:30,946
+One research tool is the Van
+Westendorp price sensitivity meter.
+
+55
+00:03:31,365 --> 00:03:35,112
+Describe exactly the same class
+to each participant.
+
+56
+00:03:35,532 --> 00:03:37,530
+Ask four price questions.
+
+57
+00:03:37,949 --> 00:03:40,177
+Record an amount for each answer.
+
+58
+00:03:41,055 --> 00:03:44,641
+At what price would it be so cheap
+that you'd doubt its quality?
+
+59
+00:03:45,061 --> 00:03:47,519
+At what price would
+it feel like a bargain?
+
+60
+00:03:47,938 --> 00:03:52,514
+These questions describe
+two different reactions to low prices.
+
+61
+00:03:53,392 --> 00:03:58,105
+At what price would it begin to seem
+expensive but still worth considering?
+
+62
+00:03:58,525 --> 00:04:01,604
+At what price would it be
+too expensive to consider?
+
+63
+00:04:02,024 --> 00:04:06,461
+Plot price across the bottom
+and the share of respondents up the side.
+
+64
+00:04:07,339 --> 00:04:11,178
+As price rises,
+fewer people say cheap or too cheap.
+
+65
+00:04:11,597 --> 00:04:14,838
+More people say expensive
+or too expensive.
+
+66
+00:04:15,258 --> 00:04:17,440
+In the four-curve version shown here,
+
+67
+00:04:17,859 --> 00:04:20,847
+two intersections mark a possible range.
+
+68
+00:04:21,725 --> 00:04:26,093
+The point of marginal cheapness
+is where too cheap meets expensive.
+
+69
+00:04:26,512 --> 00:04:31,180
+The point of marginal expensiveness
+is where cheap meets too expensive.
+
+70
+00:04:31,599 --> 00:04:35,300
+Look at the two marked boundaries
+on our illustrative chart.
+
+71
+00:04:36,178 --> 00:04:39,695
+Inside this range,
+the so-called optimal price
+
+72
+00:04:40,115 --> 00:04:43,332
+point balances too cheap
+and too expensive.
+
+73
+00:04:43,752 --> 00:04:47,568
+The indifference price point
+balances cheap and expensive.
+
+74
+00:04:47,987 --> 00:04:51,159
+Neither tells Flow
+which fee maximises profit.
+
+75
+00:04:51,578 --> 00:04:56,084
+The survey measures stated perceptions,
+so test actual demand too.
+
+76
+00:04:56,963 --> 00:05:00,387
+Now imagine Flow's
+estimated cost per visit is
+
+77
+00:05:00,807 --> 00:05:03,610
+higher than most customers
+are willing to pay.
+
+78
+00:05:04,030 --> 00:05:06,856
+Which number should the owner ignore?
+Neither.
+
+79
+00:05:07,276 --> 00:05:11,575
+First check the expected attendance used
+in the cost estimate.
+
+80
+00:05:11,994 --> 00:05:16,547
+Then check whether the offer solves
+a problem customers care enough about.
+
+81
+00:05:16,966 --> 00:05:18,665
+Changing the schedule,
+
+82
+00:05:19,085 --> 00:05:23,108
+the format or the group served
+might create a workable range.
+
+83
+00:05:23,527 --> 00:05:27,389
+If that still fails,
+delaying the launch can be more sensible
+
+84
+00:05:27,809 --> 00:05:31,302
+than choosing a fee
+that loses money on every visit.
+
+85
+00:05:32,181 --> 00:05:33,695
+Use three guides.
+
+86
+00:05:34,115 --> 00:05:37,839
+Costs suggest a sustainable floor
+at a given volume.
+
+87
+00:05:38,258 --> 00:05:40,693
+Customer value suggests a ceiling.
+
+88
+00:05:41,113 --> 00:05:45,550
+Competition helps Flow decide where
+to start testing between them.
+
+89
+00:05:46,428 --> 00:05:48,472
+Bring this question to class.
+
+90
+00:05:48,892 --> 00:05:53,067
+For which products would you start
+from cost, and for which from value?
+

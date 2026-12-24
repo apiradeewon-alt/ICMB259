@@ -1,0 +1,442 @@
+1
+00:00:00,508 --> 00:00:04,807
+Three names appear on the whiteboard.
+City savers. Pet parents.
+
+2
+00:00:05,867 --> 00:00:10,373
+Busy repeat buyers. Do these groups
+exist outside the meeting room?
+
+3
+00:00:10,683 --> 00:00:12,796
+Could one person fit all three?
+
+4
+00:00:13,856 --> 00:00:18,339
+A proposed segment is a hypothesis,
+an idea we can test.
+
+5
+00:00:18,649 --> 00:00:21,176
+Paw & Co has two ways to begin.
+
+6
+00:00:21,487 --> 00:00:25,394
+The team can make a logical split
+before collecting data.
+
+7
+00:00:25,705 --> 00:00:30,487
+Or it can collect evidence and look
+for groups that emerge from the data.
+
+8
+00:00:31,255 --> 00:00:34,335
+Start with a tree.
+Put all orders at the top.
+
+9
+00:00:34,645 --> 00:00:38,139
+Draw a branch for dog food
+and another for cat food.
+
+10
+00:00:38,449 --> 00:00:40,585
+Why orders instead of owners?
+
+11
+00:00:40,895 --> 00:00:43,008
+People can own both animals.
+
+12
+00:00:43,318 --> 00:00:45,661
+Be clear about what you are counting.
+
+13
+00:00:46,430 --> 00:00:48,496
+Follow the dog food branch.
+
+14
+00:00:48,807 --> 00:00:52,876
+Split orders by channel,
+online or in a physical store.
+
+15
+00:00:53,186 --> 00:00:58,037
+For a customer who orders online
+and collects at a shop, agree on a rule.
+
+16
+00:00:58,347 --> 00:01:00,828
+Here we'll use
+where the order was placed.
+
+17
+00:01:01,597 --> 00:01:05,735
+Now separate regular online buyers
+from occasional ones.
+
+18
+00:01:06,045 --> 00:01:10,873
+Define regular using a purchase interval
+that makes sense for this product.
+
+19
+00:01:11,183 --> 00:01:13,526
+Give the final branch a short name.
+
+20
+00:01:13,837 --> 00:01:16,341
+The tree makes every assumption visible.
+
+21
+00:01:17,109 --> 00:01:22,260
+A profile describes the people in a
+segment, what they want and how they buy.
+
+22
+00:01:22,570 --> 00:01:26,248
+Look at regular online buyers.
+Who places the order?
+
+23
+00:01:26,558 --> 00:01:28,556
+What problem are they solving?
+
+24
+00:01:28,866 --> 00:01:31,393
+When do they realise
+it's time to reorder?
+
+25
+00:01:32,453 --> 00:01:36,015
+Imagine interviews reveal
+that customers with little
+
+26
+00:01:36,326 --> 00:01:39,888
+storage buy small bags
+and worry about running out.
+
+27
+00:01:40,198 --> 00:01:42,541
+That suggests a reminder service.
+
+28
+00:01:42,852 --> 00:01:45,494
+Notice how the profile leads to an action
+
+29
+00:01:45,804 --> 00:01:48,837
+that a name like busy
+people couldn't specify.
+
+30
+00:01:49,606 --> 00:01:51,420
+Now try the data route.
+
+31
+00:01:51,730 --> 00:01:56,236
+Survey owners about storage,
+convenience and price sensitivity.
+
+32
+00:01:56,546 --> 00:01:58,705
+Use comparable rating scales.
+
+33
+00:01:59,015 --> 00:02:03,176
+Include people who rarely buy
+as well as loyal customers.
+
+34
+00:02:03,486 --> 00:02:07,693
+Otherwise you may rediscover only
+the people you already serve.
+
+35
+00:02:08,462 --> 00:02:13,566
+Cluster analysis is a way
+to group observations using similarity.
+
+36
+00:02:13,876 --> 00:02:16,450
+Imagine each dot is a respondent.
+
+37
+00:02:16,760 --> 00:02:19,770
+Left to right shows
+the importance of price.
+
+38
+00:02:20,080 --> 00:02:23,666
+Bottom to top shows the importance
+of convenience.
+
+39
+00:02:23,976 --> 00:02:25,744
+Where do the dots collect?
+
+40
+00:02:26,804 --> 00:02:30,412
+Some owners rate price highly
+and convenience lower.
+
+41
+00:02:30,723 --> 00:02:33,871
+Others do the opposite.
+Some rate both highly.
+
+42
+00:02:34,181 --> 00:02:38,089
+The number of groups depends partly
+on the variables and method.
+
+43
+00:02:38,399 --> 00:02:41,340
+Check whether the pattern holds
+with another sample.
+
+44
+00:02:42,109 --> 00:02:45,442
+Paw & Co has another source,
+its online store.
+
+45
+00:02:45,752 --> 00:02:49,890
+RFM summarises three aspects
+of past purchases.
+
+46
+00:02:50,200 --> 00:02:53,417
+Recency, frequency and monetary value.
+
+47
+00:02:53,727 --> 00:02:55,932
+Choose one observation period
+
+48
+00:02:56,243 --> 00:02:59,782
+and a consistent definition
+of a completed order.
+
+49
+00:03:00,551 --> 00:03:03,469
+Recency asks how recently someone bought.
+
+50
+00:03:03,779 --> 00:03:07,526
+A customer whose last order
+was two days ago bought more
+
+51
+00:03:07,836 --> 00:03:11,652
+recently than one whose last
+order was forty days ago.
+
+52
+00:03:11,962 --> 00:03:14,765
+Fewer days means a more recent purchase.
+
+53
+00:03:15,534 --> 00:03:19,764
+Frequency counts how many times
+a customer bought in the period.
+
+54
+00:03:20,074 --> 00:03:23,982
+One household placed six orders.
+A second placed two.
+
+55
+00:03:24,292 --> 00:03:26,405
+Does that mean the first spent more?
+
+56
+00:03:26,715 --> 00:03:28,529
+We need the third measure.
+
+57
+00:03:29,298 --> 00:03:32,400
+Monetary value records
+how much they spent.
+
+58
+00:03:32,710 --> 00:03:36,434
+Six orders of one hundred
+baht add up to six hundred.
+
+59
+00:03:36,744 --> 00:03:39,916
+Two orders of four hundred
+add up to eight hundred.
+
+60
+00:03:40,226 --> 00:03:43,374
+The less frequent buyer
+spent more in this example.
+
+61
+00:03:44,143 --> 00:03:47,084
+RFM describes past transactions.
+
+62
+00:03:47,394 --> 00:03:50,589
+A survey can help explain
+the needs behind them.
+
+63
+00:03:50,899 --> 00:03:54,047
+Neither guarantees what
+a customer will do next.
+
+64
+00:03:54,357 --> 00:03:57,943
+A small test offer can show
+whether the difference matters
+
+65
+00:03:58,253 --> 00:04:00,021
+to future behaviour.
+
+66
+00:04:00,790 --> 00:04:05,043
+How do we decide if a segment is useful?
+Apply five tests.
+
+67
+00:04:05,353 --> 00:04:09,468
+Measurable means we can estimate
+its size and buying power.
+
+68
+00:04:09,778 --> 00:04:14,560
+Substantial means it's large
+or valuable enough to justify serving.
+
+69
+00:04:15,329 --> 00:04:19,329
+Accessible means we can reach
+it through practical channels.
+
+70
+00:04:19,639 --> 00:04:23,017
+Different means buyers
+respond differently in a way
+
+71
+00:04:23,327 --> 00:04:25,279
+that changes our decisions.
+
+72
+00:04:25,589 --> 00:04:28,048
+If two groups want identical offers,
+
+73
+00:04:28,358 --> 00:04:30,816
+what does treating them
+separately achieve?
+
+74
+00:04:31,876 --> 00:04:35,093
+Actionable means
+the company has the ability
+
+75
+00:04:35,403 --> 00:04:38,229
+to design and deliver a suitable offer.
+
+76
+00:04:38,540 --> 00:04:42,793
+Imagine a group of regular buyers
+who want same-day delivery.
+
+77
+00:04:43,103 --> 00:04:48,092
+They are numerous, easy to identify
+and respond well to the idea.
+
+78
+00:04:48,861 --> 00:04:51,480
+Paw & Co delivers only twice a week.
+
+79
+00:04:51,790 --> 00:04:54,731
+The group fails the action test
+for this promise.
+
+80
+00:04:55,042 --> 00:04:57,799
+The next move could be
+a delivery partnership,
+
+81
+00:04:58,109 --> 00:05:00,636
+a different promise or another target.
+
+82
+00:05:00,946 --> 00:05:03,588
+Which option would you investigate first?
+
+83
+00:05:04,648 --> 00:05:06,347
+Here's a final check.
+
+84
+00:05:06,657 --> 00:05:11,601
+Suppose a cluster appears only
+when one unusual customer is included.
+
+85
+00:05:11,911 --> 00:05:16,095
+That customer placed a very large order
+for an animal shelter.
+
+86
+00:05:16,405 --> 00:05:20,106
+Should we build an entire consumer
+segment around that order?
+
+87
+00:05:20,416 --> 00:05:24,554
+First check whether a business purchase
+slipped into the household data.
+
+88
+00:05:24,864 --> 00:05:28,127
+Repeating the analysis
+with a fresh sample would give
+
+89
+00:05:28,437 --> 00:05:32,322
+the team a better idea
+of which patterns it can rely on.
+
+90
+00:05:33,091 --> 00:05:36,654
+Remember three things.
+A tree exposes assumptions.
+
+91
+00:05:36,964 --> 00:05:39,882
+Data helps you find and profile patterns.
+
+92
+00:05:40,192 --> 00:05:44,537
+The five tests tell you whether
+the company can actually serve a segment.
+
+93
+00:05:45,306 --> 00:05:47,350
+Bring this question to class.
+
+94
+00:05:47,660 --> 00:05:51,245
+Think of a segment that is real
+but too small to serve.
+
+95
+00:05:51,556 --> 00:05:53,176
+What makes it fail?
+

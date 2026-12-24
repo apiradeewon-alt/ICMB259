@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ICMB259 Course Hub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="pro.css">
+</head>
+<body class="hub">
+
+<div id="hero">
+<header class="top">
+  <a class="brandmark" href="#weeks"><span class="badge">MK</span><span><small>MUIC · BBA</small><b>ICMB259</b></span></a>
+  <label class="sw"><input type="checkbox" id="inst"> Teaching notes</label>
+</header>
+<section class="hello"><h1>Principles of Marketing</h1><p>Real brands, real trends, real decisions.</p></section>
+<div class="homegrid">
+  <a class="hero" id="cont" href="week-1.html"><span class="tag">Continue</span><span><small id="contwk">Week 1</small><h2 id="conttt">Marketing concepts &amp; planning</h2></span><span class="row"><small id="contmeta">2 sessions</small><span class="open">Open <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></a>
+  <div><div class="shead"><h2>Your term</h2><span class="meta" style="margin:0">Tap a week to open it · dark = where you left off</span></div><div class="term" id="term"></div></div>
+</div>
+</div>
+
+<nav class="tabs" aria-label="Sections"><div class="wrap" role="tablist">
+  <a class="tab" role="tab" href="#weeks" data-v="weeks"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M3 9h18M8 2v4M16 2v4"/></svg>Weeks</a>
+  <a class="tab" role="tab" href="#cases" data-v="cases"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2zM8 7h6"/></svg>Cases</a>
+  <a class="tab" role="tab" href="#assess" data-v="assess"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 12l2 2 4-4"/></svg>Assessment</a>
+  <a class="tab" role="tab" href="#course" data-v="course"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>Course</a>
+</div></nav>
+
+<main class="band" style="padding-top:24px"><div class="wrap">
+
+<section id="v-weeks" hidden>
+  <div class="tools">
+    <input id="q" type="search" placeholder="Search topics and cases — e.g. pricing, TikTok, Starbucks" aria-label="Search weeks">
+  </div>
+  <div id="weeks"></div>
+</section>
+
+
+<section id="v-cases" hidden>
+  <div class="tools">
+    <input id="cq" type="search" placeholder="Search cases" aria-label="Search cases">
+  </div>
+  <p class="meta" style="margin:-6px 0 16px">All cases are Kerin &amp; Hartley blog posts: free to read, with discussion questions. <a href="#assess-case">How to read a case →</a></p>
+  <div id="cases" class="clist"></div>
+</section>
+
+<section id="v-assess" hidden>
+  <div class="agrid">
+    <a href="#assess-exam"><b>30%</b><span>Final exam</span></a><a href="#assess-project"><b>30%</b><span>Group project</span></a><a href="#assess-midterm"><b>20%</b><span>Midterm trend video</span></a><a href="#assess-inclass"><b>20%</b><span>In-class assignments</span></a>
+  </div>
+
+  <div class="panel" style="margin-bottom:18px">
+    <p class="ey">Final exam · Individual · 30%</p>
+    <h2>Final exam: market a new product</h2>
+    <p style="margin:0">One new-product case and six questions on segmentation, targeting, positioning and the 4Ps. Don't only propose a strategy — judge the strategy already in the case first, then say what you'd change and why.</p>
+    <div class="four">
+      <div><b>The brand</b>Market position, target audience and product attributes</div>
+      <div><b>The field</b>Competitors and the alternatives customers compare</div>
+      <div><b>The buyer</b>Key consumer behaviours and preferences</div>
+      <div><b>The plan</b>Current price, place and promotion; the challenges and opportunities</div>
+    </div>
+    <p style="margin:0 0 6px">Pick out specific numbers from the case — growth, prices, consumer behaviour — and use them in each answer.</p>
+    <a class="go" href="week-10.html#session-10-2-case">Practise with a mock case →</a><a class="go" href="week-10.html#session-10-1-watch">Nine weeks on one page →</a><a class="go" href="#assess-case">How to read a case →</a>
+  </div>
+
+  <div class="panel" style="margin-bottom:18px">
+    <p class="ey">Cases · Every week and in the final exam</p>
+    <h2>How to read a case</h2>
+    <p style="margin:0">Read every case the same way: the Kerin cases in class and the final exam case. Retelling the story earns little. Marks come from judging it.</p>
+    <div class="four">
+      <div><b>1 · Read for four things</b>The problem or opportunity the brand faced · what it did (its target, positioning or 4Ps) · what happened, with numbers · which idea from this week explains it.</div>
+      <div><b>2 · Answer in four moves</b><strong>Judge:</strong> is the current strategy working? · <strong>Evidence:</strong> one fact or number from the case · <strong>Recommend:</strong> one change, and why · <strong>Risk:</strong> what could go wrong.</div>
+      <div><b>3 · Check before you finish</b>Did you use a number from the case? Did you name the concept? Did you say what <i>you</i> would do, not only what the brand did?</div>
+    </div>
+    <p style="margin:0 0 6px"><b>Practice case:</b> a café near campus sells coffee at ฿90. 70% of its customers are students. Sales fell 15% after a chain selling coffee at ฿45 opened next door. <b>Should the café cut its price?</b></p>
+    <div class="grid2 howcase-eg">
+      <div><b>Weak answer</b><p>“The chain is cheaper, so students go there. The café should cut its price to ฿45 to win them back.”</p><small>Retells the case and copies the rival. No judgement, no risk.</small></div>
+      <div><b>Strong answer</b><p>“Not across the board. The 15% fall shows some students care about price, but a ฿45 price war with a chain that buys in bulk would wipe out the café’s margin. I would keep the ฿90 coffee and add a cheaper student cup, so price-sensitive students have a reason to stay. The risk: regular customers may switch to the cheaper cup too.”</p><small>Judge · evidence · recommend · risk.</small></div>
+    </div>
+    <a class="go" href="#cases">Browse all cases →</a><a class="go" href="week-10.html#session-10-2-case">Try the mock exam case →</a>
+  </div>
+
+  <div class="panel" style="margin-bottom:18px">
+    <p class="ey">Midterm · Individual · 20%</p>
+    <h2>Consumer in the Wild: Thailand Trend Watch</h2>
+    <p style="margin:0">Individual video, 5 minutes maximum, 20 marks. Due date announced in class. Find one emerging consumer behaviour in Thailand, explain why it's happening, and show the business opportunity it creates.</p>
+    <div class="four">
+      <div><b>1 · Spot the trend</b><small>about 1:00</small><br>What are consumers doing differently? Show what, who, where/when and why it's growing.</div>
+      <div><b>2 · Explain the consumer</b><small>about 1:15</small><br>Why are they behaving this way? Use 1–2 class ideas and explain the connection, don't just name them.</div>
+      <div><b>3 · Find the opportunity</b><small>about 1:15</small><br>Suggest one specific opportunity: what the business should do, for whom, and how it responds to the behaviour.</div>
+      <div><b>4 · Evaluate it</b><small>about 1:30</small><br>Is it realistic? Pick 2–3 factors: why it could work and what could make it difficult.</div>
+    </div>
+    <ul>
+      <li><b>Choose a trend that is</b> recent or emerging, about behaviour (not just a popular product), evidence-based, and specific enough to act on.</li>
+      <li><b>Evidence:</b> at least two pieces, and at least one you observed or collected yourself (your photo, a store observation, a short poll, a screenshot). "Matcha is popular" is too broad; "more university students are replacing coffee with matcha as part of a wellness routine" is better.</li>
+      <li><b>Show, don't just tell:</b> real places, visuals and examples. Professional equipment is not required.</li>
+      <li><b>GenAI</b> may support your brainstorming and research, but the observation, interpretation and judgement must be yours.</li>
+      <li><b>Marks:</b> evidence 6 · marketing thinking 6 · story and clarity 5 · creative presentation 3.</li>
+    </ul>
+  </div>
+
+  <div class="panel" style="margin-bottom:18px">
+    <p class="ey">Group · 30% · Final presentation in week 12</p>
+    <h2>Group project: a real brand, a real brief</h2>
+    <p style="margin:0">Each term, your team works on a brief from one real brand, announced in week 1. Investigate the market and recommend how its product should be marketed to its most promising customers. Groups of 6–7; send your member names in the LINE group by the end of week 2. Meet your instructor for project consultations in weeks 5–6 and week 11; the final presentation is in week 12. Dates and times are in Google Classroom. Scores can differ within a group, based on peer evaluation.</p>
+    <div class="four">
+      <div><b>1 · Who</b>should the brand focus on? Find the customer group with the best opportunity: who has the problem, who influences the purchase, what they need and care about.</div>
+      <div><b>2 · Why</b>would they choose it? Build a clear value proposition and positioning: which problem, which benefit matters most, why choose it over alternatives.</div>
+      <div><b>3 · How</b>should it go to market? Recommend the 4Ps. You don't have to accept the current product, price, channels or ideas — say what will work and why.</div>
+      <div><b>4 · Show</b>your idea. Bring the strategy to life with one execution: packaging, social content, a short video, a store display, a campaign or launch event.</div>
+    </div>
+    <p style="margin:0"><b>The key rule:</b> don't just tell us what you think — show us what you found. Use observations, interviews, surveys, market information or competitor examples. A strong project connects evidence → customer insight → marketing decision → creative execution.</p>
+    <p style="margin:10px 0 0"><b>On the day:</b> be ready for questions — why this segment over others, what evidence shows customers want it, what could make the plan fail, and how you'd know after three months whether it worked. Peer evaluation follows the presentation.</p>
+  </div>
+
+  <div class="panel" style="margin-bottom:18px">
+    <p class="ey">Group · Weeks 6–9</p>
+    <h2>Presentations in weeks 6–9</h2>
+    <p style="margin:0 0 10px">Each brief is on that week's page, under “Before class” in session 2. Every presentation follows three rules:</p>
+    <ul style="margin:0 0 12px;padding-left:20px"><li>At least <b>2 pieces of your own evidence</b>: photos you took, screenshots of real reviews, or short interviews.</li><li><b>Check the brand isn't already doing</b> what you suggest, and say how you checked.</li><li>Go deep on <b>one main problem</b>, using at least 3 ideas from class.</li></ul>
+    <div class="four">
+      <div><b>Evidence</b>you collected yourselves</div>
+      <div><b>Class ideas</b>used correctly to explain what you found</div>
+      <div><b>Your idea</b>specific, workable, and not already done</div>
+      <div><b>Delivery</b>clear in 5 minutes, with good answers to questions</div>
+    </div>
+    <p class="meta" style="margin:10px 0 0">5 minutes plus 2 minutes of questions. Any member may be asked to present. AI can help you brainstorm, but your evidence and judgement must be your own — note where you used it. In week 9, AI may also generate the images, video, voice and music for your ad or storyboard.</p>
+  </div>
+
+  <div class="panel" style="margin-bottom:18px">
+    <p class="ey">In class · 20%</p>
+    <h2>In-class assignments</h2>
+    <p style="margin:0">Most assignments happen in class, so the thinking happens in the room. Look for these labels on each week's page:</p>
+    <div class="four">
+      <div><b>Writing · group slide</b>A short group answer on one slide, written during class</div>
+      <div><b>Presentation</b>Group presentations in weeks 6–9, and the idea pitch in week 9</div>
+      <div><b>Hands-on</b>Activities done together in the room</div>
+      <div><b>Before class</b>Two short tasks: the market-database search (week 2, group) and your own purchase-journey evidence (week 4, individual)</div>
+    </div>
+  </div>
+
+  <div class="panel" style="margin-bottom:18px">
+    <p class="ey">Weeks 1–9 · Individual · About 5 minutes</p>
+    <h2>Weekly check-in and reflection</h2>
+    <p style="margin:0">At the end of each week's session 2 page: three quick questions on the week's ideas and one short reflection, in a Google Form. Sign in with Google; one response per person. No check-in in week 10.</p>
+  </div>
+
+  <div class="panel" style="margin-bottom:18px">
+    <p class="ey">Throughout the term</p>
+    <h2>Participation and penalties</h2>
+    <p style="margin:0"><b>Participation:</b> share real-life marketing news or experiences related to the course, in class or in the LINE group.</p>
+    <p style="margin:8px 0 0"><b>Penalties:</b> missing a class and group discussion; being a free rider in your group.</p>
+  </div>
+
+</section>
+
+<section id="v-course" hidden>
+  <div class="panel readme" style="margin-bottom:18px">
+    <p class="ey">Read me first</p>
+    <h2>How to use this site</h2>
+    <p style="margin:0">Everything for the course is here: what to watch before class, what we do in class, how to review, and how you're assessed. It works on your phone.</p>
+    <div class="steps4">
+      <div><span>1</span><b>Before class</b>Open the week and the session. Do the <i>Before class</i> task if there is one, then watch the short videos. Check yourself with the <i>At a glance</i> summary beside each video.</div>
+      <div><span>2</span><b>In class</b>Follow along under <i>In class</i>: three parts, each a short idea and an activity. Labels tell you the format — Discuss, Writing · group slide, Presentation, Hands-on.</div>
+      <div><span>3</span><b>After class</b>Under <i>Review after class</i>: read the key takeaways and play the review games — tap an answer to see why it's right or wrong. In session 2, do the weekly check-in form.</div>
+      <div><span>4</span><b>Before the exam</b>Week 10 has all nine weeks on one page and a mock exam case with six questions. Try each question before you open its guide.</div>
+    </div>
+    <h4>Finding your way</h4>
+    <ul class="rm">
+      <li><b>Home:</b> <i>Continue</i> takes you back to the last week you opened; <i>Your term</i> jumps to any week.</li>
+      <li><b>Weeks</b> tab: every week's topics, briefs and cases. Use the search box to find a topic, such as "positioning" or "5A".</li>
+      <li><b>Cases</b> tab: all the case readings, with the year each was written.</li>
+      <li><b>Assessment</b> tab: the exam, the midterm video, the group project, presentations and how each is graded.</li>
+      <li><b>Present</b> button on a week page shows a session full-screen, one step at a time — useful for going back over a class.</li>
+    </ul>
+    <h4>Good to know</h4>
+    <ul class="rm">
+      <li>Submit work in <b>Google Classroom</b>, not on this site. The check-in forms ask you to sign in with Google.</li>
+      <li>Videos marked <i>coming soon</i> will be added before that class.</li>
+      <li>Cases and examples change every term; the concepts in the videos don't.</li>
+      <li>On your phone, add this site to your home screen to open it like an app.</li>
+    </ul>
+    <div class="teach" style="margin-top:12px"><h4>For lecturers</h4><ul class="rm"><li>Open any page once with <code>?teacher</code> at the end of the address to show the Teaching notes switch on this device; <code>?teacher=0</code> hides it again.</li><li>Teaching notes add facilitation tips under steps and a slide-by-slide map on each week page.</li><li>Present mode has a timer on every activity step; parts and optional activities appear as their own slides.</li></ul></div>
+  </div>
+  <div class="two">
+    <div class="panel">
+      <h2>What this course is about</h2>
+      <p>A basic understanding of the role and scope of responsibilities facing contemporary marketing management. Emphasis is placed on the integration of marketing principles into an organized approach for decision making.</p>
+      <p lang="th" style="color:var(--mute)">ความเข้าใจเบื้องต้นในบทบาทและขอบข่ายของความรับผิดชอบที่การบริหารการตลาดร่วมสมัย การเน้นย้ำในเรื่องของการบูรณาการหลักการตลาดในการตัดสินใจอย่างมีระบบ</p>
+      <h4>How each class runs</h4>
+      <p style="margin:0">Every class is onsite: two classes a week, on different days, about 2 hours each.</p>
+      <div class="rhythm"><div><strong>Hook</strong>a real case</div><div><strong>Concept</strong>short and sharp</div><div><strong>Activity</strong>groups, games, debate</div><div><strong>Debrief</strong>what we learned</div></div>
+    </div>
+    <div class="panel">
+      <h2>Where to find things</h2>
+      <p style="margin:0">Google Classroom for materials, downloads and submissions — you get the class code in week 1. Email: apiradee.won@mahidol.ac.th</p>
+      <p class="meta" style="margin:10px 0 0">Grades, the exam, the midterm video, the group project and presentations are all under the Assessment tab.</p>
+    </div>
+  </div>
+
+  <div class="panel"><h2>Course learning objectives</h2><div id="clos"></div></div>
+</section>
+
+</div></main>
+
+<footer>ICMB259 Principles of Marketing · Mahidol University International College</footer>
+<script src="search-kw.js"></script>
+<script>
+{
+/* ---------- weeks ---------- */
+const W=[
+{n:1,m:"on",t:[["Marketing Concept",["Marketing definition and role","Customer needs/wants/demand/value","Current marketing concept","Who can use marketing?"]],["Marketing Planning and Environment",["PESTLE","Trend analysis","SWOT analysis"]]],lessons:1},
+{n:2,m:"on",lessons:1,flag:"Group names due · database homework",t:[["Marketing Research Plan",["Research process","Secondary data practice"]],["Marketing Research Tools",["Research tools","Research planning"]]]},
+{n:3,m:"on",lessons:1,t:[["Cultural Influence on Consumer Behavior",["Customer, consumer, buyer, user","Cultural factors (cross culture, national culture, sub-culture)"]],["Social and Personal Influence",["Social groups","Personal factors"]]]},
+{n:4,m:"on",lessons:1,t:[["Psychological Influence",["Psychological influence","How to motivate consumers to buy certain products?"]],["Consumer Decision-making",["Problem recognition, information search, evaluation, purchase, post-purchase","Recall a past purchase and describe the consumer journey"]]]},
+{n:5,m:"on",lessons:1,t:[["Segmentation",["Segmentation bases","Segmentation process"]],["Targeting / Positioning",["Targeting strategies","Positioning process","Positioning map"]]]},
+{n:6,m:"on",flag:"Presentation",lessons:1,t:[["Product Component",["Product, brand, service elements","Product evaluation"]],["Product Management",["New product development","Product life cycle","Presentation: what customers really think"]]],
+ brief:"Pick one product your group actually uses and judge it through customers' eyes, not yours: a 5-second shelf test with 5 people, a scorecard weighted and rated by 5 real users (in their own words), and a redesign of the element customers care about most but rate lowest."},
+{n:7,m:"on",flag:"Presentation",lessons:1,t:[["Pricing Process",["Price perception","Reference price","Price methods","Economic value"]],["Pricing Strategies",["New product","Product mix pricing","Price adjustment","Presentation: price the drink"]]],
+ brief:"Recommend one price for a new drink brand's kiosk in a mall your group chooses: a cost floor from ingredient and cup prices you check yourselves, rivals' menus photographed at the counter, and a value ceiling from economic value, checked with Van Westendorp answers from 10 people in your target. Use the Pricing lab for the numbers."},
+{n:8,m:"on",flag:"Presentation",lessons:1,t:[["Distribution Channel",["Role and importance of channel","Channel design"]],["Channel Management",["Channel design and management","Retail trends","Presentation: store experience improvement"]]],
+ brief:"Choose one brand with a serious problem in its distribution channels or retail experience. Describe the problems, suggest alternative channels or how its channels can connect better (omnichannel), and propose how to improve its offline and online channels for a better consumer experience."},
+{n:9,m:"on",flag:"Presentation",lessons:1,t:[["Communication Process",["Communication process","Message design","Successful campaigns","Idea pitch"]],["Communication Tools",["Communication mix, 5A and IMC","Presentation: show the campaign"]]],
+ brief:"Choose an everyday product whose ads all look alike (detergent, toothpaste, shampoo…) and make it extraordinary. Session 1: pitch the idea in 2 minutes — what's wrong with current ads, the insight and the one line — and get feedback. Session 2: show it built as a 60-second ad video, a 6–8 frame storyboard or a 90-second live role play, with the channels and tools across the 5A path, tagline and call to action."},
+{n:10,m:"on",flag:"Exam review",lessons:1,t:[["Course review",["Nine weeks on one page","Concepts that get mixed up","What the final exam asks"]],["Exam practice",["Mock case: six exam-style questions on STP and the 4Ps","Exam drill and peer marking"]]]}];
+
+const SHORT=["Concepts","Research","Culture","Decisions","STP","Product","Price","Place","Promotion","Finals"];
+const KB="https://kerinmarketing.com/";
+const C=[
+["K","Marketing in 2026: Strategy Meets Special Sauce",KB+"2026/01/12/marketing-in-2026-strategy-meets-special-sauce/",[1],"What marketing does today and why authenticity matters"],
+["K","How Nuuly Is Riding Macro Trends",KB+"2026/01/19/how-nuuly-is-riding-macro-trends/",[1],"Economic, socio-cultural and tech forces behind a rental brand — PESTLE in action"],
+["K","The Sustainability Sweet Spot: Marketing Meets “Greenproofing”",KB+"2026/01/27/the-sustainability-sweet-spot-marketing-meets-greenproofing/",[1],"A macro trend reshaping marketing strategy"],
+["K","Global Brands Connect Across Cultures",KB+"2026/10/19/global-brands-connect-across-cultures/",[3],"Keeping a global core while adding local meaning; Hofstede in action"],
+["K","Nostalgia Economy",KB+"2026/02/23/nostalgia-economy/",[2,3,4],"Social data as a research tool; generational and emotional drivers of buying"],
+["K","Cheesecake Factory Has a Seat at Gen Z's Table",KB+"2026/11/09/cheesecake-factory-has-a-seat-at-gen-zs-table/",[5],"STP and positioning maps: a brand that kept its identity and won a new generation"],
+["K","Cold, Custom, and Craving Attention: How Dutch Bros Wins Gen Z",KB+"2026/03/02/cold-custom-and-craving-attention-how-dutch-bros-wins-gen-z/",[5],"Four segmentation bases plus a positioning-map activity"],
+["K","The Next Big Thing?",KB+"2026/11/16/the-next-big-thing/",[6],"New product development: customer insight, fast prototyping and testing demand before launch"],
+["K","New Look New Life for Brands",KB+"2026/03/16/new-look-new-life-for-brands/",[6],"Packaging and brand elements as part of the product"],
+["K","Why Some New Products Blow Up and Others Flop",KB+"2026/03/09/why-some-new-products-blow-up-and-others-flop/",[6],"New product development and launch"],
+["K","When Prices Move People Notice",KB+"2026/03/31/when-prices-move-people-notice/",[7],"Price perception, introductory pricing and price changes"],
+["K","Soda Wars 2025: Is Pepsi Losing Its Fizz?",KB+"2025/10/13/soda-wars-2025-is-pepsi-losing-its-fizz/",[8],"Bottling and distribution as a competitive edge"],
+["K","The Mall Evolves – Again.",KB+"2024/10/29/the-mall-evolves-again/",[8],"Experiential retail and the future of malls"],
+["K","Not an 'Ethnic' Store, it's a Grocery Store",KB+"2024/07/10/not-an-ethnic-store-its-a-grocery-store/",[8],"Specialty grocery chains widening their customer base"],
+["K","Fasten Your Seatbelt for a New Southwest",KB+"2026/03/25/fasten-your-seatbelt-for-a-new-southwest/",[8],"Redesigning a service process and customer experience"],
+["K","Make It Memorable",KB+"2026/11/03/make-it-memorable/",[9],"Memorable campaigns, brand traditions and how to judge if they worked"],
+["K","When Brands Ignore Social Values",KB+"2026/09/22/when-brands-ignore-social-values/",[9],"When an ad clashes with cultural values"],
+["K","Your Feed Is Not My Feed – Or Is It?",KB+"2026/08/18/your-feed-is-not-my-feed-or-is-it/",[9],"Personalised ads vs shared mass moments"],
+["K","The Strategy Behind the Scroll",KB+"2026/08/31/the-strategy-behind-the-scroll/",[9],"Connected marketing systems over single tactics (IMC)"]
+].map(([s,t,u,w,why])=>({s,t,u,w,why}));
+
+const CLO=[["CLO1","Describe and discuss key terms and frameworks in marketing."],["CLO2","Discuss the role that marketing plays in the organization and the economy."],["CLO3","Describe steps in the marketing process/marketing strategy and the effect of the marketing environment.","LO3.1 identify business opportunities/problems · LO3.2 propose new, practical ideas"],["CLO4","Demonstrate knowledge of consumer behavior and the consumer buying decision process."],["CLO5","Demonstrate knowledge of marketing mix elements and their role in the marketing plan.","LO5.1 demonstrate knowledge of main business functions and organizational management"],["CLO6","Demonstrate practical understanding of marketing concepts and strategic planning through project and group work."]];
+const GRADE=[["Group project (final presentation, week 12)",30],["Final exam: new-product case, STP and 4Ps",30],["Consumer in the Wild trend video",20],["In-class assignments (weeks 1–9)",20]];
+
+/* ---------- helpers ---------- */
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const SRC={K:"Kerin"},MODE={on:"Onsite",off:"Online",tbc:"Onsite or online TBC"};
+const caseLink=c=>{const y=(c.u.match(/\/(20\d\d)\//)||[])[1];return `<a class="cl" href="${c.u}" target="_blank" rel="noopener"><b class="src ${c.s}">${SRC[c.s]}</b><span>${c.t}${y&&!c.t.includes(y)?` (${y})`:""}<em>${c.why}</em></span></a>`};
+
+
+/* ---------- term strip + weeks ---------- */
+const TITLE=["Marketing concepts & planning","Marketing research","Culture & social influence","Psychology & decision-making","Segmentation, targeting & positioning","Product","Price","Place","Promotion","Review & exam preparation"];
+let last=+(store.get("icmb-last")||0);if(!W[last-1]?.lessons)last=1;
+$("#term").innerHTML=W.map(w=>`<button class="wk${w.n==last?" now":""}${w.lessons?" ready":""}" data-go="${w.n}" aria-label="Week ${w.n}: ${SHORT[w.n-1]}${w.lessons?", lessons ready":""}"><b>${w.n}</b><small>${SHORT[w.n-1]}</small></button>`).join("");
+$("#cont").href="week-"+last+".html";$("#contwk").textContent="Week "+last+" of 10";$("#conttt").textContent=TITLE[last-1];$("#contmeta").textContent=W[last-1].t.length+" sessions · lessons, cases and review";
+$("#clos").innerHTML=CLO.map(([a,b,c])=>`<div class="clo"><b>${a}</b><span>${b}</span>${c?`<small>${c}</small>`:""}</div>`).join("");
+
+
+function renderWeeks(){
+  const q=$("#q").value.trim().toLowerCase();
+  const html=W.map(w=>{
+    const cs=C.filter(c=>c.w.includes(w.n));
+    const text=[w.flag,w.brief,...w.t.flat(2),...cs.map(c=>c.t+" "+c.why),(window.ICMB_KW||{})[w.n]||""].join(" ").toLowerCase();
+    if(q&&!text.includes(q))return"";
+    const body=w.t.map(([h,l],i)=>`<div class="blk"><h4>Topic ${i+1}: ${h}</h4><ul>${l.map(x=>`<li>${x}</li>`).join("")}</ul></div>`).join("")+
+      (w.lessons?`<div class="blk full warm"><h4>Lessons</h4><a class="go" href="week-${w.n}.html#session-${w.n}-1">Open Session ${w.n}.1 →</a><a class="go" href="week-${w.n}.html#session-${w.n}-2">Open Session ${w.n}.2 →</a></div>`:"")+
+      (w.brief?`<div class="blk full warm"><h4>Presentation brief</h4><p style="margin:0">${w.brief}</p></div>`:"")+
+      `<div class="blk full"><h4>Cases for this week</h4>${cs.length?`<div class="clist">${cs.map(caseLink).join("")}</div>`:`<p class="meta" style="margin:0">No cases yet.</p>`}</div>`+
+      `<div class="blk full teach"><h4>Teaching notes</h4>${w.teach?`<ul>${w.teach.map(x=>`<li>${x}</li>`).join("")}</ul>`:w.lessons?`<p style="margin:0">Lesson steps, teaching notes and the slide-to-web map are on this week's page.</p>`:`<p style="margin:0">Not planned yet. Default rhythm per block: hook with a case → short concept → activity, game or debate → debrief and bridge.</p>`}</div>`;
+    return `<details class="card" id="week-${w.n}"${q?" open":""}><summary><span class="num ${w.m}">${w.n}</span><span><h3>${TITLE[w.n-1]}</h3><div class="meta">${w.t.map(t=>t[0]).join(" · ")}${w.flag?`<span class="pill">${w.flag}</span>`:""}</div></span><span class="chev">›</span></summary><div class="body">${body}</div></details>`;
+  }).join("");
+  $("#weeks").innerHTML=html||`<p class="empty">Nothing matches “${q.replace(/[<>&"]/g,"")}”. Try a broader word.</p>`;
+}
+let src="all";
+function renderCases(){
+  const q=$("#cq").value.trim().toLowerCase();
+  const list=C.filter(c=>(src=="all"||c.s==src)&&(!q||(c.t+" "+c.why).toLowerCase().includes(q)));
+  $("#cases").innerHTML=list.length?list.map(c=>caseLink(c).replace("</em>",` · Week ${c.w.join(", ")}</em>`)).join(""):`<p class="empty">No cases match.</p>`;
+}
+
+/* ---------- assessment accordion ---------- */
+(function(){const box=$("#v-assess");if(!box)return;const ids={"Final exam":"exam","How to read a case":"case","Consumer in the Wild":"midterm","Group project":"project","In-class assignments":"inclass","Presentations":"pres","Weekly check-in":"checkin","Participation":"part"};
+  [...box.querySelectorAll(":scope>.panel")].forEach((p,i)=>{const ey=p.querySelector(":scope>.ey"),h=p.querySelector(":scope>h2");if(!h)return;
+    const d=document.createElement("details");d.className="card acard";if(i===0)d.open=true;
+    const key=Object.keys(ids).find(k=>h.textContent.startsWith(k));if(key)d.id="assess-"+ids[key];
+    const s=document.createElement("summary");const sp=document.createElement("span");if(ey)sp.appendChild(ey);sp.appendChild(h);s.appendChild(sp);
+    const b=document.createElement("div");b.className="abody";while(p.firstChild)b.appendChild(p.firstChild);
+    d.appendChild(s);d.appendChild(b);p.replaceWith(d)});
+  box.addEventListener("click",e=>{const a=e.target.closest(".agrid a");if(!a)return;e.preventDefault();const d=document.querySelector(a.getAttribute("href"));if(d){d.open=true;d.scrollIntoView({behavior:"smooth",block:"start"})}});
+})();
+/* ---------- routing ---------- */
+const VIEWS=["weeks","cases","assess","course"];
+function show(){
+  const h=location.hash.slice(1);
+  let v=VIEWS.find(x=>h==x||h.startsWith(x+"-"))||(h.startsWith("week-")?"weeks":"weeks");
+  if(h.startsWith("week-"))v="weeks";
+  VIEWS.forEach(x=>{$("#v-"+x).hidden=x!=v});
+  
+  $$(".tab").forEach(t=>t.setAttribute("aria-selected",t.dataset.v==v));
+  const el=h&&h!=v?document.getElementById(h):null;
+  if(el){if(el.tagName=="DETAILS")el.open=true;requestAnimationFrame(()=>el.scrollIntoView({behavior:"smooth"}))}else if(v.startsWith("session"))scrollTo(0,0);
+  else if(show.ran&&h==v){const sec=$("#v-"+v);if(sec){const y=Math.max(0,sec.getBoundingClientRect().top+scrollY-12);if(Math.abs(scrollY-y)>40)scrollTo({top:y})}}
+  show.ran=true;
+}
+$$(".cs").forEach(b=>b.addEventListener("click",()=>{src=b.dataset.s;$$(".cs").forEach(x=>x.setAttribute("aria-pressed",x==b));renderCases()}));
+$("#q").addEventListener("input",renderWeeks);$("#cq").addEventListener("input",renderCases);
+$("#term").addEventListener("click",e=>{const b=e.target.closest("[data-go]");if(!b)return;if(W[b.dataset.go-1].lessons){location.href="week-"+b.dataset.go+".html";return}$("#q").value="";renderWeeks();if(location.hash=="#week-"+b.dataset.go)show();else location.hash="week-"+b.dataset.go});
+(()=>{const q=new URLSearchParams(location.search).get("teacher");if(q!==null)store.set("icmb-teacher",q=="0"?"0":"1");if(store.get("icmb-teacher")!="1"){$("#inst").closest(".sw").style.display="none";store.set("icmb-inst","0")}})();
+const inst=$("#inst");inst.checked=store.get("icmb-inst")=="1";document.body.classList.toggle("inst",inst.checked);
+inst.addEventListener("change",()=>{document.body.classList.toggle("inst",inst.checked);store.set("icmb-inst",inst.checked?"1":"0")});
+renderWeeks();renderCases();show();addEventListener("hashchange",show);
+}
+</script>
+</body>
+</html>

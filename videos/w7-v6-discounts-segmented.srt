@@ -1,0 +1,299 @@
+1
+00:00:00,508 --> 00:00:02,828
+Two friends sit next to each other,
+
+2
+00:00:03,887 --> 00:00:08,117
+listening to exactly the same Beat service.
+One pays less.
+
+3
+00:00:08,426 --> 00:00:11,505
+Is that fair?
+Would your answer change if you knew why?
+
+4
+00:00:12,564 --> 00:00:16,633
+A company may adjust prices
+to encourage a certain behaviour,
+
+5
+00:00:16,942 --> 00:00:19,883
+reach another segment or manage demand.
+
+6
+00:00:20,193 --> 00:00:24,031
+To understand an adjustment,
+identify who qualifies,
+
+7
+00:00:24,341 --> 00:00:28,709
+what changes and which business
+problem the price is meant to solve.
+
+8
+00:00:29,476 --> 00:00:34,028
+A discount reduces the usual price
+when someone meets a condition.
+
+9
+00:00:34,337 --> 00:00:39,004
+Imagine Beat costs a hundred baht
+a month or a thousand for a year.
+
+10
+00:00:39,314 --> 00:00:41,933
+Twelve monthly payments
+cost twelve hundred.
+
+11
+00:00:42,242 --> 00:00:45,897
+Paying in advance saves two hundred
+if you stay all year.
+
+12
+00:00:46,664 --> 00:00:49,352
+What if a listener stops
+after six months?
+
+13
+00:00:49,661 --> 00:00:52,327
+The monthly option would
+have cost six hundred.
+
+14
+00:00:52,636 --> 00:00:55,968
+A prepaid plan without
+a refund would cost more.
+
+15
+00:00:56,277 --> 00:00:58,183
+Beat gets cash earlier.
+
+16
+00:00:58,492 --> 00:01:03,597
+The listener accepts a longer commitment
+in exchange for a possible saving.
+
+17
+00:01:04,364 --> 00:01:06,431
+An allowance gives a reduction
+
+18
+00:01:06,740 --> 00:01:10,349
+or payment in return
+for a particular activity.
+
+19
+00:01:10,658 --> 00:01:13,760
+Imagine Beat gives
+a retail partner credit
+
+20
+00:01:14,070 --> 00:01:16,919
+for displaying its service
+at a listening event.
+
+21
+00:01:17,228 --> 00:01:20,353
+Ask what the partner
+has to do to earn that credit.
+
+22
+00:01:21,121 --> 00:01:25,328
+Segmented pricing means selling
+an offer at different prices
+
+23
+00:01:25,637 --> 00:01:28,647
+where the difference isn't
+fully explained by cost.
+
+24
+00:01:28,957 --> 00:01:31,691
+Students and other
+listeners might receive
+
+25
+00:01:32,000 --> 00:01:34,987
+identical access but pay different fees.
+
+26
+00:01:35,296 --> 00:01:38,698
+Beat needs a clear way
+to explain eligibility.
+
+27
+00:01:39,466 --> 00:01:42,269
+A version could limit offline downloads.
+
+28
+00:01:42,578 --> 00:01:45,703
+A service tier could include
+priority support.
+
+29
+00:01:46,012 --> 00:01:49,667
+Image pricing relies
+on how an offer is presented
+
+30
+00:01:49,976 --> 00:01:52,802
+or associated with a special experience.
+
+31
+00:01:53,112 --> 00:01:55,708
+Some changes also affect costs.
+
+32
+00:01:56,017 --> 00:01:59,672
+Check how much of the price
+difference those costs explain.
+
+33
+00:02:00,439 --> 00:02:04,646
+Prices can vary by location,
+such as a seat near the stage.
+
+34
+00:02:04,955 --> 00:02:08,702
+They can differ by channel,
+such as a direct booking offer.
+
+35
+00:02:09,011 --> 00:02:13,356
+Time-based prices include a lower fee
+for an off-peak event.
+
+36
+00:02:14,124 --> 00:02:18,285
+For segmentation to work,
+buyers need to respond differently,
+
+37
+00:02:18,594 --> 00:02:21,742
+and the cost of managing
+the groups must be worthwhile.
+
+38
+00:02:22,051 --> 00:02:25,315
+If anyone can easily
+resell a discounted pass,
+
+39
+00:02:25,624 --> 00:02:27,714
+what happens to the higher price?
+
+40
+00:02:28,773 --> 00:02:30,632
+Return to our two friends.
+
+41
+00:02:30,941 --> 00:02:33,192
+One verified student status.
+
+42
+00:02:33,502 --> 00:02:37,179
+The other saw the eligibility rule
+before subscribing.
+
+43
+00:02:37,488 --> 00:02:40,292
+Compare that with a higher
+price appearing only
+
+44
+00:02:40,601 --> 00:02:43,542
+at the final screen
+without an explanation.
+
+45
+00:02:43,851 --> 00:02:46,539
+Which arrangement would
+be easier to defend?
+
+46
+00:02:47,598 --> 00:02:51,437
+Try writing one sentence
+for the customer who pays more.
+
+47
+00:02:51,746 --> 00:02:55,723
+Explain the benefit or condition
+that accounts for the difference.
+
+48
+00:02:56,032 --> 00:02:59,457
+If you cannot explain it plainly,
+review the policy.
+
+49
+00:02:59,766 --> 00:03:03,029
+Remember that a student
+discount can be clear even
+
+50
+00:03:03,338 --> 00:03:05,658
+to someone who doesn't qualify.
+
+51
+00:03:06,426 --> 00:03:08,217
+Try sorting two offers.
+
+52
+00:03:08,526 --> 00:03:12,088
+One customer pays less
+because she commits to a year.
+
+53
+00:03:12,398 --> 00:03:16,282
+A second pays less because
+she is enrolled at university.
+
+54
+00:03:16,592 --> 00:03:19,533
+The first offer rewards
+a payment decision.
+
+55
+00:03:19,842 --> 00:03:22,576
+The second depends on customer status.
+
+56
+00:03:22,885 --> 00:03:25,458
+Could one listener qualify for both?
+
+57
+00:03:25,768 --> 00:03:28,663
+Beat should explain
+whether it allows customers
+
+58
+00:03:28,972 --> 00:03:32,351
+to combine offers before they
+reach the payment screen.
+
+59
+00:03:33,118 --> 00:03:36,911
+Three points.
+A discount often rewards a behaviour.
+
+60
+00:03:37,220 --> 00:03:41,887
+Segmented pricing varies the price
+across groups or situations.
+
+61
+00:03:42,196 --> 00:03:46,564
+Transparent rules help customers judge
+whether the difference is fair.
+
+62
+00:03:47,332 --> 00:03:49,376
+Bring this question to class.
+
+63
+00:03:49,685 --> 00:03:53,469
+A price difference you think is fair,
+and one you think isn't.
+

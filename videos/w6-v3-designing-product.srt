@@ -1,0 +1,419 @@
+1
+00:00:00,508 --> 00:00:03,887
+Two jars of chilli
+paste sit side by side.
+
+2
+00:00:05,199 --> 00:00:07,289
+One is heavy with a thick lid.
+
+3
+00:00:07,852 --> 00:00:10,586
+The other lets you see
+crisp flakes in the oil.
+
+4
+00:00:11,149 --> 00:00:13,860
+Before tasting either,
+which looks better?
+
+5
+00:00:15,173 --> 00:00:20,185
+Pa Jit needs to design the actual
+product around a quick, tasty meal.
+
+6
+00:00:20,748 --> 00:00:23,827
+Let's separate three questions.
+What should it do?
+
+7
+00:00:24,390 --> 00:00:26,043
+How well should it do it?
+
+8
+00:00:26,605 --> 00:00:30,053
+And what helps someone recognise
+that quality before buying?
+
+9
+00:00:31,365 --> 00:00:34,261
+Function is the job a product performs.
+
+10
+00:00:34,824 --> 00:00:38,501
+Imagine a customer mixing
+one spoonful into rice.
+
+11
+00:00:39,064 --> 00:00:41,568
+She expects the paste to spread easily
+
+12
+00:00:42,131 --> 00:00:44,612
+and add flavour without further cooking.
+
+13
+00:00:45,175 --> 00:00:47,564
+Test the recipe in that situation.
+
+14
+00:00:48,127 --> 00:00:52,357
+A delicious paste that needs
+long preparation misses the job.
+
+15
+00:00:53,378 --> 00:00:57,792
+Quality level describes how well
+a product performs on attributes
+
+16
+00:00:58,355 --> 00:01:00,698
+that matter to its target customer.
+
+17
+00:01:01,261 --> 00:01:05,813
+For Pa Jit, those could include taste,
+texture and ease of serving.
+
+18
+00:01:06,376 --> 00:01:09,777
+Do customers want
+the hottest possible recipe?
+
+19
+00:01:10,340 --> 00:01:14,133
+Only ask that after
+identifying the intended buyer.
+
+20
+00:01:15,154 --> 00:01:19,752
+Consistency means delivering
+the intended quality reliably.
+
+21
+00:01:20,315 --> 00:01:25,166
+Imagine a customer who loved the first
+jar because the heat was gentle.
+
+22
+00:01:25,729 --> 00:01:28,049
+The second jar is twice as hot.
+
+23
+00:01:28,612 --> 00:01:31,277
+Even if a chilli enthusiast loves it,
+
+24
+00:01:31,840 --> 00:01:34,689
+the original customer may feel let down.
+
+25
+00:01:35,710 --> 00:01:38,675
+Suppose the team sets
+a medium heat target.
+
+26
+00:01:39,237 --> 00:01:43,652
+A tasting panel compares several
+batches under the same conditions.
+
+27
+00:01:44,214 --> 00:01:48,306
+The average might be right
+while individual jars vary widely.
+
+28
+00:01:48,869 --> 00:01:52,110
+Why would a repeat buyer care
+about that variation?
+
+29
+00:01:53,422 --> 00:01:56,939
+Back on the shelf,
+customers can't taste every jar.
+
+30
+00:01:57,501 --> 00:02:01,524
+They use cues, pieces
+of information that suggest quality.
+
+31
+00:02:02,087 --> 00:02:04,591
+Some cues are part of the food itself.
+
+32
+00:02:05,154 --> 00:02:06,991
+Others come from around it.
+
+33
+00:02:08,012 --> 00:02:11,506
+Intrinsic cues are features
+of the product itself.
+
+34
+00:02:12,068 --> 00:02:14,964
+Through clear glass you can see
+the colour of the oil
+
+35
+00:02:15,526 --> 00:02:17,386
+and the size of the flakes.
+
+36
+00:02:17,949 --> 00:02:20,890
+To change the texture,
+the producer would have
+
+37
+00:02:21,453 --> 00:02:24,395
+to change the food
+or how it was prepared.
+
+38
+00:02:25,416 --> 00:02:28,587
+Extrinsic cues are signals
+outside the food.
+
+39
+00:02:29,150 --> 00:02:32,713
+Think about the price,
+brand name and weight of the jar.
+
+40
+00:02:33,275 --> 00:02:36,654
+Moving the same paste
+into a heavier container could
+
+41
+00:02:37,217 --> 00:02:40,733
+change expectations
+without changing the recipe.
+
+42
+00:02:41,755 --> 00:02:45,248
+Imagine two groups tasting
+exactly the same paste.
+
+43
+00:02:45,811 --> 00:02:48,039
+One group sees a premium jar.
+
+44
+00:02:48,602 --> 00:02:50,600
+The other sees a plain jar.
+
+45
+00:02:51,162 --> 00:02:55,070
+Randomly assign the groups
+and keep serving conditions alike.
+
+46
+00:02:55,633 --> 00:03:00,070
+A difference in ratings could reveal
+the effect of that packaging cue.
+
+47
+00:03:01,091 --> 00:03:05,851
+A feature is a specific characteristic
+the company can add or change.
+
+48
+00:03:06,413 --> 00:03:08,895
+Pa Jit could offer three heat levels.
+
+49
+00:03:09,457 --> 00:03:11,708
+It could also try a squeeze bottle.
+
+50
+00:03:12,271 --> 00:03:16,110
+Before choosing,
+ask what benefit each feature provides
+
+51
+00:03:16,673 --> 00:03:18,624
+and what it costs to deliver.
+
+52
+00:03:19,646 --> 00:03:23,738
+A squeeze bottle might let cooks
+control the amount with one hand.
+
+53
+00:03:24,300 --> 00:03:28,300
+But what happens to large crispy
+pieces at a narrow opening?
+
+54
+00:03:28,863 --> 00:03:31,735
+A feature that makes one task easier can
+
+55
+00:03:32,298 --> 00:03:34,986
+damage another part of the experience.
+
+56
+00:03:36,008 --> 00:03:40,261
+Form describes a product's physical size,
+shape and structure.
+
+57
+00:03:40,823 --> 00:03:44,087
+Compare a tall narrow jar
+and a short wide one.
+
+58
+00:03:44,650 --> 00:03:46,509
+Both hold the same amount.
+
+59
+00:03:47,072 --> 00:03:49,461
+Which works with an ordinary spoon?
+
+60
+00:03:50,024 --> 00:03:52,229
+Which fits a crowded kitchen shelf?
+
+61
+00:03:53,542 --> 00:03:56,000
+Style is about how the product looks.
+
+62
+00:03:56,562 --> 00:04:01,667
+A copper lid and a simple label might
+make the jar feel suitable as a gift.
+
+63
+00:04:02,230 --> 00:04:05,217
+Those changes can attract attention even
+
+64
+00:04:05,780 --> 00:04:08,537
+if the product works exactly as before.
+
+65
+00:04:09,558 --> 00:04:13,604
+Design considers appearance
+and how the product works together.
+
+66
+00:04:14,167 --> 00:04:19,294
+Imagine a wide mouth, a lid that is easy
+to grip and a shape that stacks.
+
+67
+00:04:19,857 --> 00:04:23,903
+Watch a customer opening the jar
+and reaching the last spoonful.
+
+68
+00:04:24,466 --> 00:04:26,027
+Where do they struggle?
+
+69
+00:04:27,339 --> 00:04:29,268
+Now follow the first use.
+
+70
+00:04:29,831 --> 00:04:33,255
+The customer sees the oil,
+smells roasted chilli
+
+71
+00:04:33,818 --> 00:04:36,966
+when the lid opens
+and hears a crunch while eating.
+
+72
+00:04:37,529 --> 00:04:41,115
+A benefit promised
+by the picture on the label needs
+
+73
+00:04:41,678 --> 00:04:43,768
+to survive that whole sequence.
+
+74
+00:04:44,789 --> 00:04:46,971
+The team keeps the crisp pieces
+
+75
+00:04:47,533 --> 00:04:50,866
+and tests a wider jar instead
+of a squeeze bottle.
+
+76
+00:04:51,429 --> 00:04:55,222
+That's a design decision driven
+by the original benefit.
+
+77
+00:04:55,784 --> 00:04:58,242
+What result would make you reconsider it?
+
+78
+00:04:58,805 --> 00:05:01,447
+Watch how much paste people leave behind.
+
+79
+00:05:02,469 --> 00:05:04,490
+Design a quick comparison.
+
+80
+00:05:05,052 --> 00:05:08,638
+Give half the cooks the tall jar
+and half the wide jar.
+
+81
+00:05:09,201 --> 00:05:12,487
+Keep the paste, serving spoon
+and portion the same.
+
+82
+00:05:13,050 --> 00:05:17,533
+Count how often someone scrapes the side
+or leaves a spoonful behind.
+
+83
+00:05:18,096 --> 00:05:20,002
+Ask what felt difficult.
+
+84
+00:05:20,565 --> 00:05:25,232
+A preference for the better-looking
+jar might disappear after actual use.
+
+85
+00:05:25,795 --> 00:05:30,140
+That is useful evidence before
+ordering thousands of containers.
+
+86
+00:05:31,161 --> 00:05:32,560
+Three ideas.
+
+87
+00:05:33,123 --> 00:05:37,100
+Define the performance you want
+and deliver it consistently.
+
+88
+00:05:37,663 --> 00:05:41,018
+Separate qualities of the food
+from signals around it.
+
+89
+00:05:41,581 --> 00:05:45,558
+Test design in the customer's hands
+as well as on the shelf.
+
+90
+00:05:46,579 --> 00:05:48,623
+Bring this question to class.
+
+91
+00:05:49,186 --> 00:05:52,924
+What makes you think a product
+is good quality before you use it?
+

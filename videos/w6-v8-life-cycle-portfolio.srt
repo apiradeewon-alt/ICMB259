@@ -1,0 +1,443 @@
+1
+00:00:00,508 --> 00:00:03,841
+Think back to the first time
+you saw oat milk on a shelf.
+
+2
+00:00:04,842 --> 00:00:08,220
+Was it unfamiliar?
+Now look at Ruam's range.
+
+3
+00:00:08,471 --> 00:00:11,459
+Is every product
+in the same stage of life?
+
+4
+00:00:12,460 --> 00:00:17,288
+The product life cycle describes
+common patterns in sales over time.
+
+5
+00:00:17,539 --> 00:00:22,644
+The four familiar stages are introduction,
+growth, maturity and decline.
+
+6
+00:00:22,895 --> 00:00:26,227
+A category, a brand
+and a particular flavour
+
+7
+00:00:26,478 --> 00:00:29,328
+can be at different stages
+at the same time.
+
+8
+00:00:30,037 --> 00:00:33,853
+At introduction,
+relatively few people know the product.
+
+9
+00:00:34,104 --> 00:00:35,757
+Sales start small.
+
+10
+00:00:36,008 --> 00:00:39,893
+Development and launch costs
+can leave profit below zero.
+
+11
+00:00:40,144 --> 00:00:43,224
+Imagine Ruam introducing oat ice cream.
+
+12
+00:00:43,475 --> 00:00:46,692
+A sample helps customers
+understand the texture.
+
+13
+00:00:46,944 --> 00:00:49,609
+The team needs to learn
+who tries it again.
+
+14
+00:00:50,318 --> 00:00:53,375
+During growth,
+more customers adopt the offer.
+
+15
+00:00:53,626 --> 00:00:58,316
+Sales rise and spreading costs
+over more units can improve profit.
+
+16
+00:00:58,567 --> 00:01:04,017
+Competitors may enter. Ruam needs
+reliable supply and a clear reason
+
+17
+00:01:04,268 --> 00:01:07,302
+to choose its version
+over new alternatives.
+
+18
+00:01:08,011 --> 00:01:10,538
+At maturity, sales growth slows.
+
+19
+00:01:10,790 --> 00:01:14,007
+Many likely buyers know
+the category already.
+
+20
+00:01:14,258 --> 00:01:17,292
+Competition can put pressure on margins.
+
+21
+00:01:17,543 --> 00:01:21,382
+A familiar plain oat drink
+may need better availability,
+
+22
+00:01:21,633 --> 00:01:25,840
+consistent quality or a new use
+to protect repeat buying.
+
+23
+00:01:26,550 --> 00:01:29,514
+Decline means sales trend down over time.
+
+24
+00:01:29,765 --> 00:01:31,740
+A flavour may lose appeal.
+
+25
+00:01:31,991 --> 00:01:37,073
+The team can simplify the range,
+serve a loyal niche or withdraw the item.
+
+26
+00:01:37,324 --> 00:01:39,345
+Check profitability first.
+
+27
+00:01:39,596 --> 00:01:43,458
+A declining item can still
+contribute money to the business.
+
+28
+00:01:44,167 --> 00:01:46,971
+A single weak month
+doesn't prove decline.
+
+29
+00:01:47,222 --> 00:01:50,071
+Check whether a shortage,
+a seasonal pattern
+
+30
+00:01:50,322 --> 00:01:53,402
+or a temporary promotion
+explains the change.
+
+31
+00:01:53,653 --> 00:01:56,157
+The curve helps organise questions.
+
+32
+00:01:56,408 --> 00:01:59,326
+It doesn't tell us
+how long a stage must last.
+
+33
+00:02:00,036 --> 00:02:03,392
+Adoption is the process
+of taking up a new product.
+
+34
+00:02:03,643 --> 00:02:06,929
+Five characteristics
+can make adoption easier.
+
+35
+00:02:07,181 --> 00:02:10,168
+Relative advantage asks whether it offers
+
+36
+00:02:10,419 --> 00:02:13,844
+a meaningful improvement
+over what people use now.
+
+37
+00:02:14,095 --> 00:02:16,898
+Does the barista drink make better foam?
+
+38
+00:02:17,899 --> 00:02:21,738
+Compatibility means fitting
+existing habits and values.
+
+39
+00:02:21,989 --> 00:02:25,345
+Can a café use the drink
+in its current recipes?
+
+40
+00:02:25,596 --> 00:02:30,194
+Simplicity means the new product
+is easy to understand and use.
+
+41
+00:02:30,445 --> 00:02:33,364
+What if every cup needed
+a different machine setting?
+
+42
+00:02:34,364 --> 00:02:38,894
+Trialability means being able
+to try the product on a small scale.
+
+43
+00:02:39,145 --> 00:02:42,776
+A café could test one carton
+before ordering a case.
+
+44
+00:02:43,028 --> 00:02:46,222
+Observability means people
+can see the benefit.
+
+45
+00:02:46,473 --> 00:02:50,772
+Customers might notice the texture
+of the foam in a demonstration.
+
+46
+00:02:51,482 --> 00:02:54,078
+People also adopt at different times.
+
+47
+00:02:54,329 --> 00:02:56,488
+Innovators experiment early.
+
+48
+00:02:56,739 --> 00:02:59,934
+Early adopters may help
+others judge the idea.
+
+49
+00:03:00,185 --> 00:03:04,024
+The early majority tends
+to look for practical evidence.
+
+50
+00:03:04,275 --> 00:03:08,068
+The late majority may wait
+until the choice feels familiar.
+
+51
+00:03:08,778 --> 00:03:12,018
+The final group
+in this model is called laggards.
+
+52
+00:03:12,269 --> 00:03:14,313
+They adopt relatively late.
+
+53
+00:03:14,564 --> 00:03:17,897
+These labels describe timing
+for one innovation.
+
+54
+00:03:18,148 --> 00:03:22,585
+A café can be early with oat milk
+and late with a payment system.
+
+55
+00:03:22,836 --> 00:03:26,307
+Cumulative adoption
+can form an S-shaped curve.
+
+56
+00:03:27,017 --> 00:03:30,165
+How might Ruam extend
+a mature product's life?
+
+57
+00:03:30,416 --> 00:03:33,220
+Reach new users such as small cafés.
+
+58
+00:03:33,471 --> 00:03:36,389
+Suggest new uses such as cooking sauces.
+
+59
+00:03:36,640 --> 00:03:39,651
+Offer new versions such
+as a smaller carton.
+
+60
+00:03:39,902 --> 00:03:45,029
+Check whether the change creates extra
+demand or just moves existing buyers.
+
+61
+00:03:45,739 --> 00:03:47,898
+Now step back from one item.
+
+62
+00:03:48,149 --> 00:03:52,747
+A portfolio is the set of businesses
+or products managed together.
+
+63
+00:03:52,998 --> 00:03:55,848
+The BCG growth-share matrix compares
+
+64
+00:03:56,099 --> 00:03:58,856
+market growth with relative market share.
+
+65
+00:03:59,107 --> 00:04:02,762
+Divide the product's share
+by its largest rival's share.
+
+66
+00:04:03,472 --> 00:04:06,597
+Suppose Ruam has thirty
+percent of a market
+
+67
+00:04:06,848 --> 00:04:09,491
+and its biggest rival
+has fifteen percent.
+
+68
+00:04:09,742 --> 00:04:11,694
+Its relative share is two.
+
+69
+00:04:11,945 --> 00:04:16,198
+The horizontal axis here puts
+high relative share on the left.
+
+70
+00:04:16,449 --> 00:04:19,275
+Market growth increases as we move up.
+
+71
+00:04:19,985 --> 00:04:21,845
+Use fictional positions.
+
+72
+00:04:22,096 --> 00:04:26,372
+Barista milk has high relative share
+in a fast-growing market.
+
+73
+00:04:26,623 --> 00:04:30,899
+That's a star. Plain milk has high share
+in a slow-growing market.
+
+74
+00:04:31,150 --> 00:04:35,472
+That's a cash cow, a potential source
+of funds for other products.
+
+75
+00:04:36,182 --> 00:04:39,377
+Oat ice cream has low share
+in a growing market.
+
+76
+00:04:39,628 --> 00:04:43,536
+That's a question mark.
+Should Ruam invest to build share?
+
+77
+00:04:43,787 --> 00:04:48,569
+An older flavour with low share
+and low market growth is called a dog.
+
+78
+00:04:48,820 --> 00:04:51,739
+Check its contribution
+before removing it.
+
+79
+00:04:52,448 --> 00:04:56,839
+The life cycle asks how an item's
+market is changing over time.
+
+80
+00:04:57,090 --> 00:05:00,906
+The matrix asks how to allocate
+resources across items.
+
+81
+00:05:01,157 --> 00:05:05,687
+A fast-growing category can contain
+a product with very little share.
+
+82
+00:05:05,938 --> 00:05:08,166
+Keep those two questions separate.
+
+83
+00:05:08,875 --> 00:05:12,507
+Suppose the cash cow helps
+finance the ice cream test.
+
+84
+00:05:12,758 --> 00:05:17,311
+Decide in advance what result
+would justify the next investment.
+
+85
+00:05:17,562 --> 00:05:20,411
+An increase in repeat orders might matter
+
+86
+00:05:20,662 --> 00:05:23,396
+more than a single large retail order.
+
+87
+00:05:23,648 --> 00:05:25,968
+A matrix is useful when it leads
+
+88
+00:05:26,219 --> 00:05:29,897
+to a decision you can revisit
+as evidence changes.
+
+89
+00:05:30,606 --> 00:05:32,328
+Remember three ideas.
+
+90
+00:05:32,579 --> 00:05:35,981
+Marketing priorities change
+over a product's life.
+
+91
+00:05:36,232 --> 00:05:41,060
+Adoption depends partly on how easy
+the benefit is to try and see.
+
+92
+00:05:41,311 --> 00:05:46,945
+Portfolio decisions require evidence
+about growth and competitive position.
+
+93
+00:05:47,655 --> 00:05:49,699
+Bring this question to class.
+
+94
+00:05:49,950 --> 00:05:53,526
+Name a product in decline
+that got a second life.
+

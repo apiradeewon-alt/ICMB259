@@ -1,0 +1,446 @@
+1
+00:00:00,508 --> 00:00:04,416
+A perfect chocolate bar sits
+in a workshop in Chiang Mai.
+
+2
+00:00:05,609 --> 00:00:08,274
+A customer in Phuket wants one tonight.
+
+3
+00:00:08,717 --> 00:00:10,600
+Which matters more right now,
+
+4
+00:00:11,043 --> 00:00:14,582
+another beautiful wrapper
+or a way to get the bar there?
+
+5
+00:00:15,775 --> 00:00:19,706
+Meet Doi Cocoa,
+a fictional Thai craft chocolate maker.
+
+6
+00:00:20,149 --> 00:00:23,712
+A distribution channel is the set
+of organisations
+
+7
+00:00:24,155 --> 00:00:27,901
+that help make a product available
+for use or consumption.
+
+8
+00:00:28,344 --> 00:00:31,102
+It connects what the maker
+produces with where,
+
+9
+00:00:31,545 --> 00:00:33,911
+when and how people want to buy.
+
+10
+00:00:34,812 --> 00:00:37,846
+Would you promise delivery
+tonight from the workshop?
+
+11
+00:00:38,289 --> 00:00:41,989
+First check whether a shop
+in Phuket already holds the bar.
+
+12
+00:00:42,432 --> 00:00:45,788
+The fastest solution could be
+a decision the company
+
+13
+00:00:46,231 --> 00:00:49,379
+made last week about
+where to store inventory.
+
+14
+00:00:50,281 --> 00:00:52,440
+Five things move through a channel.
+
+15
+00:00:52,883 --> 00:00:57,205
+They can travel in different directions
+and involve different partners.
+
+16
+00:00:57,648 --> 00:01:02,200
+Trace one bar from the workshop
+to a gift shop, then to the customer.
+
+17
+00:01:03,101 --> 00:01:07,193
+Physical product flow is the movement
+and storage of the bar.
+
+18
+00:01:07,636 --> 00:01:10,394
+The maker packs it. A carrier moves it.
+
+19
+00:01:10,837 --> 00:01:13,479
+The shop keeps it in suitable conditions.
+
+20
+00:01:13,922 --> 00:01:17,623
+If it arrives melted,
+where might the problem have started?
+
+21
+00:01:18,815 --> 00:01:21,066
+Ownership is the right to the goods.
+
+22
+00:01:21,509 --> 00:01:27,258
+Suppose the gift shop buys a box
+from Doi Cocoa and resells individual bars.
+
+23
+00:01:27,701 --> 00:01:29,860
+Ownership changes hands twice.
+
+24
+00:01:30,303 --> 00:01:34,119
+The carrier can hold the box
+without ever owning the chocolate.
+
+25
+00:01:35,020 --> 00:01:38,100
+Payment often moves back
+towards the producer.
+
+26
+00:01:38,543 --> 00:01:40,517
+The customer pays the shop.
+
+27
+00:01:40,960 --> 00:01:43,534
+The shop settles its invoice
+with the maker.
+
+28
+00:01:43,977 --> 00:01:47,447
+The amounts can differ because
+the shop keeps a margin
+
+29
+00:01:47,890 --> 00:01:50,394
+to cover its work and earn a return.
+
+30
+00:01:51,296 --> 00:01:53,777
+Information can travel both ways.
+
+31
+00:01:54,220 --> 00:01:58,542
+Doi Cocoa sends ingredient
+and storage details to the shop.
+
+32
+00:01:58,985 --> 00:02:01,880
+The shop reports
+which flavours sell out first.
+
+33
+00:02:02,323 --> 00:02:05,081
+A request for smaller
+gift packs might travel
+
+34
+00:02:05,524 --> 00:02:08,028
+all the way back to the product designer.
+
+35
+00:02:08,929 --> 00:02:12,193
+Promotion carries a message
+to potential buyers.
+
+36
+00:02:12,636 --> 00:02:15,922
+The maker might describe
+how the beans are roasted.
+
+37
+00:02:16,365 --> 00:02:21,309
+Shop staff could offer a tasting and
+explain the difference between two bars.
+
+38
+00:02:21,752 --> 00:02:24,808
+Which part of that story
+helps someone choose a gift?
+
+39
+00:02:26,001 --> 00:02:28,689
+A partner can perform several functions.
+
+40
+00:02:29,132 --> 00:02:32,349
+Transactional functions
+help people make a deal.
+
+41
+00:02:32,792 --> 00:02:37,368
+They include finding buyers,
+negotiating terms, buying and selling.
+
+42
+00:02:37,811 --> 00:02:40,844
+When a store purchases stock
+in advance it may
+
+43
+00:02:41,287 --> 00:02:44,758
+also carry the risk
+that some bars remain unsold.
+
+44
+00:02:45,659 --> 00:02:49,268
+Logistical functions move,
+store and sort products.
+
+45
+00:02:49,711 --> 00:02:52,284
+Doi Cocoa ships a large carton.
+
+46
+00:02:52,727 --> 00:02:56,060
+The shop opens it and sells
+individual bars.
+
+47
+00:02:56,503 --> 00:02:59,076
+The customer doesn't need to buy a carton
+
+48
+00:02:59,519 --> 00:03:01,954
+or arrange transport from Chiang Mai.
+
+49
+00:03:02,855 --> 00:03:06,349
+Facilitating functions
+make other work possible.
+
+50
+00:03:06,792 --> 00:03:08,882
+A partner might offer credit,
+
+51
+00:03:09,325 --> 00:03:13,210
+collect market information
+or help sort goods by quality.
+
+52
+00:03:13,653 --> 00:03:16,640
+Imagine the shop can pay
+after a short period.
+
+53
+00:03:17,083 --> 00:03:20,853
+That may let it stock more flavours
+before a busy weekend.
+
+54
+00:03:21,754 --> 00:03:23,821
+Why involve another company?
+
+55
+00:03:24,264 --> 00:03:27,804
+A distributor serving many
+makers might already know
+
+56
+00:03:28,247 --> 00:03:31,303
+how to move chocolate
+and manage inventory.
+
+57
+00:03:31,746 --> 00:03:35,447
+Specialisation lets the maker focus
+on its craft.
+
+58
+00:03:35,890 --> 00:03:40,189
+Compare the distributor's fee
+with the cost of doing that work alone.
+
+59
+00:03:41,090 --> 00:03:44,860
+Draw three producers on the left
+and four shops on the right.
+
+60
+00:03:45,303 --> 00:03:48,567
+If every producer deals
+separately with every shop,
+
+61
+00:03:49,010 --> 00:03:52,043
+there are twelve possible
+business relationships.
+
+62
+00:03:52,486 --> 00:03:55,796
+What happens if one distributor
+connects both sides?
+
+63
+00:03:56,988 --> 00:03:59,654
+Three producers deal
+with the distributor.
+
+64
+00:04:00,097 --> 00:04:02,739
+The distributor deals with four shops.
+
+65
+00:04:03,182 --> 00:04:06,123
+Three plus four gives
+seven relationships.
+
+66
+00:04:06,566 --> 00:04:08,587
+That's five fewer than before.
+
+67
+00:04:09,030 --> 00:04:12,892
+We're counting relationships here,
+not individual shipments.
+
+68
+00:04:13,335 --> 00:04:16,115
+The saving depends on the work involved.
+
+69
+00:04:17,017 --> 00:04:19,014
+Channels also close gaps.
+
+70
+00:04:19,457 --> 00:04:22,514
+The maker produces many identical bars.
+
+71
+00:04:22,957 --> 00:04:27,187
+A shopper wants one bar, perhaps
+with a bag of coffee and a card.
+
+72
+00:04:27,630 --> 00:04:30,709
+Breaking large batches
+into small quantities
+
+73
+00:04:31,152 --> 00:04:35,014
+and combining different products
+creates a useful assortment.
+
+74
+00:04:35,916 --> 00:04:37,545
+Return to Phuket.
+
+75
+00:04:37,988 --> 00:04:42,264
+The bar made earlier in Chiang Mai
+is already waiting near the buyer.
+
+76
+00:04:42,707 --> 00:04:44,590
+Storage bridges time.
+
+77
+00:04:45,033 --> 00:04:48,343
+Transport and local
+availability bridge distance.
+
+78
+00:04:48,786 --> 00:04:51,037
+The buyer can collect a gift tonight.
+
+79
+00:04:51,480 --> 00:04:55,065
+Doi Cocoa can serve someone
+far beyond its own shop.
+
+80
+00:04:55,967 --> 00:04:59,668
+Suppose the shop reports
+two gift boxes on its website.
+
+81
+00:05:00,111 --> 00:05:04,087
+A customer travels across town
+and finds an empty shelf.
+
+82
+00:05:04,530 --> 00:05:07,288
+The delivery worked,
+yet the channel failed.
+
+83
+00:05:07,731 --> 00:05:09,936
+Which flow needs attention first?
+
+84
+00:05:10,379 --> 00:05:14,194
+Compare the stock record
+with what staff can actually see.
+
+85
+00:05:15,096 --> 00:05:17,669
+A useful fix could be a reservation.
+
+86
+00:05:18,112 --> 00:05:22,227
+When a shopper orders,
+staff confirm the item and set it aside.
+
+87
+00:05:22,670 --> 00:05:24,898
+The shop sends a collection message.
+
+88
+00:05:25,341 --> 00:05:28,674
+Information and product
+movement now work together.
+
+89
+00:05:29,117 --> 00:05:31,391
+No extra van was required.
+
+90
+00:05:32,292 --> 00:05:34,129
+Remember three questions.
+
+91
+00:05:34,572 --> 00:05:36,432
+What flows through the channel?
+
+92
+00:05:36,875 --> 00:05:38,826
+Who performs each function?
+
+93
+00:05:39,269 --> 00:05:42,050
+Which customer problem does
+that work solve?
+
+94
+00:05:42,493 --> 00:05:45,894
+The best answer may involve
+more than one partner.
+
+95
+00:05:46,796 --> 00:05:48,840
+Bring this question to class.
+
+96
+00:05:49,283 --> 00:05:53,043
+Something you bought this week:
+how many hands did it pass through?
+

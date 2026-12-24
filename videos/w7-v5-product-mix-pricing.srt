@@ -1,0 +1,369 @@
+1
+00:00:00,508 --> 00:00:02,851
+Four Beat plans appear on a phone.
+
+2
+00:00:03,869 --> 00:00:06,902
+Free, Student, Individual and Family.
+
+3
+00:00:07,170 --> 00:00:09,329
+You came to listen to one song.
+
+4
+00:00:09,597 --> 00:00:11,779
+Why does the app need four offers?
+
+5
+00:00:12,797 --> 00:00:17,648
+Product-line pricing sets a series
+of prices across related offers.
+
+6
+00:00:17,916 --> 00:00:21,686
+Each step should pay for a difference
+the target customer values.
+
+7
+00:00:21,954 --> 00:00:26,069
+Ask what someone gains when moving
+from one plan to the next.
+
+8
+00:00:26,795 --> 00:00:30,012
+Imagine the free plan
+includes advertising.
+
+9
+00:00:30,280 --> 00:00:35,132
+The individual plan removes interruptions
+and allows offline listening.
+
+10
+00:00:35,400 --> 00:00:38,111
+That's a clear benefit
+for someone travelling
+
+11
+00:00:38,379 --> 00:00:40,561
+through areas with poor reception.
+
+12
+00:00:40,829 --> 00:00:43,609
+How would you explain the difference
+in a few words?
+
+13
+00:00:44,627 --> 00:00:48,558
+The student option offers
+eligible users a lower fee.
+
+14
+00:00:48,826 --> 00:00:53,838
+The family plan allows several separate
+profiles under one subscription.
+
+15
+00:00:54,106 --> 00:00:57,369
+Compare the price per person
+and the total payment.
+
+16
+00:00:57,637 --> 00:01:02,143
+A household with one listener might
+gain little from the family option.
+
+17
+00:01:02,870 --> 00:01:07,353
+A decoy is an option that changes
+how buyers compare the others.
+
+18
+00:01:07,621 --> 00:01:11,414
+Try a separate example.
+Basic costs a hundred baht.
+
+19
+00:01:11,682 --> 00:01:15,958
+Plus costs a hundred and fifty
+and supports offline listening.
+
+20
+00:01:16,226 --> 00:01:17,786
+Which would you choose?
+
+21
+00:01:18,804 --> 00:01:22,090
+Add a third plan at a hundred
+and fifty-five baht.
+
+22
+00:01:22,358 --> 00:01:26,588
+It has the same features as Plus
+but fewer offline downloads.
+
+23
+00:01:26,856 --> 00:01:29,545
+It costs more and gives less than Plus.
+
+24
+00:01:29,813 --> 00:01:32,754
+Suddenly Plus may look
+especially attractive.
+
+25
+00:01:33,480 --> 00:01:36,099
+We call that a possible decoy effect.
+
+26
+00:01:36,367 --> 00:01:39,677
+To test it,
+show comparable groups different menus.
+
+27
+00:01:39,945 --> 00:01:42,725
+One sees two plans. One sees three.
+
+28
+00:01:42,993 --> 00:01:45,037
+Compare the share choosing Plus.
+
+29
+00:01:45,305 --> 00:01:49,420
+You can't conclude that a decoy worked
+just because few people bought it.
+
+30
+00:01:50,146 --> 00:01:53,939
+With optional-product pricing,
+customers choose extras.
+
+31
+00:01:54,207 --> 00:01:58,161
+Beat could offer higher audio
+quality for an additional fee.
+
+32
+00:01:58,429 --> 00:02:01,577
+A listener using basic
+earphones may skip it.
+
+33
+00:02:01,845 --> 00:02:05,224
+The regular plan remains useful
+without the extra.
+
+34
+00:02:05,950 --> 00:02:09,490
+Captive-product pricing
+involves a main product
+
+35
+00:02:09,758 --> 00:02:11,917
+and something required to use it.
+
+36
+00:02:12,185 --> 00:02:16,530
+Imagine a special player
+that only works with paid Beat access.
+
+37
+00:02:16,798 --> 00:02:19,900
+A cheap player could lead
+to continuing spending.
+
+38
+00:02:20,168 --> 00:02:24,881
+An optional sound upgrade is different
+because the base plan still works.
+
+39
+00:02:25,608 --> 00:02:30,804
+Two-part pricing combines a fixed
+entry fee with charges based on use.
+
+40
+00:02:31,072 --> 00:02:35,141
+Imagine a membership that gives
+access to a concert library
+
+41
+00:02:35,409 --> 00:02:38,143
+and an extra payment for every live show.
+
+42
+00:02:38,411 --> 00:02:42,411
+Calculate both parts before
+comparing it with a single fee.
+
+43
+00:02:43,138 --> 00:02:45,964
+Buffet pricing gives access to as much
+
+44
+00:02:46,232 --> 00:02:49,610
+as the customer wants within
+the offer for one fee.
+
+45
+00:02:49,878 --> 00:02:54,016
+All the included music is available
+without a charge per song.
+
+46
+00:02:54,284 --> 00:02:56,857
+Heavy listeners may see strong value.
+
+47
+00:02:57,125 --> 00:03:00,021
+Beat must estimate the cost
+of serving them.
+
+48
+00:03:00,747 --> 00:03:03,919
+A bundle combines several
+products in one offer.
+
+49
+00:03:04,187 --> 00:03:09,130
+Beat could partner with a mobile provider
+to package music with a phone plan.
+
+50
+00:03:09,398 --> 00:03:12,615
+Some people already pay
+for a different music service.
+
+51
+00:03:12,883 --> 00:03:15,871
+Will the combination
+actually save them money?
+
+52
+00:03:16,888 --> 00:03:21,440
+In pure bundling, the items
+in that offer are available only together.
+
+53
+00:03:21,708 --> 00:03:26,882
+Imagine a special music service
+available solely with one mobile plan.
+
+54
+00:03:27,150 --> 00:03:31,955
+Someone who wants only that service
+must take the package or walk away.
+
+55
+00:03:32,681 --> 00:03:36,313
+Mixed bundling lets customers
+buy separately or together.
+
+56
+00:03:36,581 --> 00:03:41,179
+Imagine music costs one hundred
+and a phone plan costs three hundred.
+
+57
+00:03:41,447 --> 00:03:43,997
+Together they cost
+three hundred and fifty.
+
+58
+00:03:44,265 --> 00:03:48,012
+The saving is fifty only
+for someone who wanted both.
+
+59
+00:03:48,739 --> 00:03:50,529
+Return to Beat's screen.
+
+60
+00:03:50,797 --> 00:03:52,933
+Point to the user for each plan.
+
+61
+00:03:53,201 --> 00:03:56,580
+Identify which feature
+justifies the price step.
+
+62
+00:03:56,848 --> 00:03:59,835
+Check whether an extra
+is genuinely optional.
+
+63
+00:04:00,103 --> 00:04:02,515
+If a buyer cannot tell
+what they will pay,
+
+64
+00:04:02,783 --> 00:04:06,024
+simplify the menu
+before adding another tier.
+
+65
+00:04:06,750 --> 00:04:08,886
+Try a household calculation.
+
+66
+00:04:09,154 --> 00:04:12,648
+Suppose three listeners
+each pay one hundred baht.
+
+67
+00:04:12,916 --> 00:04:15,788
+A family plan costs
+two hundred and forty.
+
+68
+00:04:16,056 --> 00:04:19,250
+The household saves sixty
+when all three switch.
+
+69
+00:04:19,518 --> 00:04:22,183
+But if just two listeners
+want paid access,
+
+70
+00:04:22,451 --> 00:04:24,909
+two separate plans cost two hundred.
+
+71
+00:04:25,177 --> 00:04:28,487
+The very same family offer
+now costs forty more.
+
+72
+00:04:28,755 --> 00:04:31,811
+Who uses the service is just as important
+
+73
+00:04:32,079 --> 00:04:34,606
+as the number of profiles Beat allows.
+
+74
+00:04:35,333 --> 00:04:38,849
+Three ideas.
+Make the difference between plans clear.
+
+75
+00:04:39,117 --> 00:04:42,450
+Separate optional benefits
+from required payments.
+
+76
+00:04:42,718 --> 00:04:46,810
+Compare bundles with what a person
+would actually buy separately.
+
+77
+00:04:47,536 --> 00:04:49,580
+Bring this question to class.
+
+78
+00:04:49,848 --> 00:04:53,218
+Which plan would you pick,
+and did a decoy push you there?
+

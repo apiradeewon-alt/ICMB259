@@ -1,0 +1,216 @@
+1
+00:00:00,508 --> 00:00:04,991
+Two rows of rental bikes stand
+outside the station. Same shape.
+
+2
+00:00:06,169 --> 00:00:10,145
+Same colour. Similar prices.
+One belongs to Pedal.
+
+3
+00:00:10,574 --> 00:00:12,456
+Why would you pick that bike?
+
+4
+00:00:13,634 --> 00:00:16,736
+Pedal is a fictional city
+bike sharing service.
+
+5
+00:00:17,165 --> 00:00:20,290
+Perhaps it has a return
+point beside your office.
+
+6
+00:00:20,718 --> 00:00:23,912
+That difference only helps you choose
+if you know about it
+
+7
+00:00:24,341 --> 00:00:27,121
+and understand
+why it matters on your trip.
+
+8
+00:00:28,007 --> 00:00:32,375
+Corporate communication shapes
+how people see the organisation.
+
+9
+00:00:32,803 --> 00:00:36,780
+Pedal might explain its work
+with the city to keep paths clear.
+
+10
+00:00:37,208 --> 00:00:40,932
+Marketing communication
+supports a particular offer.
+
+11
+00:00:41,360 --> 00:00:44,922
+A map shows commuters exactly
+where to leave a bike.
+
+12
+00:00:45,809 --> 00:00:48,888
+The main job changes
+as the service grows.
+
+13
+00:00:49,316 --> 00:00:51,406
+At launch, inform people.
+
+14
+00:00:51,835 --> 00:00:54,062
+Explain how to unlock a bike.
+
+15
+00:00:54,491 --> 00:00:57,363
+When riders have alternatives,
+persuade them.
+
+16
+00:00:57,791 --> 00:01:00,640
+Show the return point
+at their destination.
+
+17
+00:01:01,068 --> 00:01:05,114
+Later, remind occasional users
+about a familiar trip.
+
+18
+00:01:06,001 --> 00:01:09,724
+How does that idea reach a commuter?
+Pedal is the sender.
+
+19
+00:01:10,152 --> 00:01:14,129
+Encoding means turning an idea
+into words or pictures.
+
+20
+00:01:14,557 --> 00:01:19,546
+Pedal draws a line from the station
+to the office and adds a parking symbol.
+
+21
+00:01:20,433 --> 00:01:24,893
+The message is the route and the promise
+of a place to return the bike.
+
+22
+00:01:25,321 --> 00:01:27,986
+The channel is how that message travels.
+
+23
+00:01:28,414 --> 00:01:32,000
+In our example,
+it's a poster by the station exit.
+
+24
+00:01:32,886 --> 00:01:34,953
+The commuter is the receiver.
+
+25
+00:01:35,381 --> 00:01:38,230
+Decoding means making sense
+of the symbols.
+
+26
+00:01:38,659 --> 00:01:41,853
+Does that sign mean bike
+parking or car parking?
+
+27
+00:01:42,281 --> 00:01:44,877
+A question sent to Pedal is feedback.
+
+28
+00:01:45,305 --> 00:01:48,362
+It tells the sender
+how the message came across.
+
+29
+00:01:49,248 --> 00:01:51,729
+Noise is anything that gets in the way.
+
+30
+00:01:52,157 --> 00:01:55,260
+Physical noise could be
+a crowd blocking the map.
+
+31
+00:01:55,688 --> 00:01:58,468
+Physiological noise comes from the body.
+
+32
+00:01:58,896 --> 00:02:03,126
+The commuter's eyes are tired
+and the small print is hard to read.
+
+33
+00:02:04,013 --> 00:02:07,368
+Psychological noise could be worry
+about a meeting.
+
+34
+00:02:07,796 --> 00:02:09,771
+The rider barely looks up.
+
+35
+00:02:10,199 --> 00:02:14,429
+Semantic noise is confusion about meaning.
+Pedal says dock.
+
+36
+00:02:14,857 --> 00:02:16,855
+The commuter pictures a boat.
+
+37
+00:02:17,283 --> 00:02:20,247
+Which problem could a better
+choice of words fix?
+
+38
+00:02:21,425 --> 00:02:24,665
+Try showing the poster
+to someone for a few seconds.
+
+39
+00:02:25,094 --> 00:02:27,160
+Ask where they would leave the bike.
+
+40
+00:02:27,589 --> 00:02:32,118
+If they point to the car park,
+replace the symbol and test the map again.
+
+41
+00:02:33,004 --> 00:02:37,188
+Three ideas.
+Decide what communication needs to achieve.
+
+42
+00:02:37,616 --> 00:02:41,248
+Trace how a message travels
+from sender to receiver.
+
+43
+00:02:41,676 --> 00:02:45,077
+Use feedback to find
+where noise changed its meaning.
+
+44
+00:02:45,964 --> 00:02:48,008
+Bring this question to class.
+
+45
+00:02:48,436 --> 00:02:50,733
+An ad you misunderstood at first.
+
+46
+00:02:51,161 --> 00:02:53,058
+Where did the noise come from?
+

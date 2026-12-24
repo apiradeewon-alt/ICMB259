@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ICMB259 Pricing lab</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="pro.css">
+<link rel="stylesheet" href="lab.css">
+</head>
+<body class="lab">
+<header class="wtop">
+  <a class="iconbtn" href="index.html" onclick="if(document.referrer&&new URL(document.referrer).origin===location.origin&&history.length>1){history.back();return false}" aria-label="Back"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></a>
+  <b>Pricing lab</b>
+  <span></span>
+</header>
+
+<div class="mbar" aria-label="Price control">
+  <div class="row">
+    <div class="big">฿<span class="pvm">45</span></div>
+    <button class="stepb" data-step="-1" aria-label="Lower price by 1 baht">−</button>
+    <input type="range" class="pr" min="10" max="200" step="1" value="45" aria-label="Your price in baht">
+    <button class="stepb" data-step="1" aria-label="Raise price by 1 baht">+</button>
+  </div>
+  <div class="dots" id="dots"></div>
+</div>
+
+<div class="lhero">
+  <p class="eyebrow">Week 7 · Price</p>
+  <h1>Pricing lab</h1>
+  <p class="sub">Price one drink for one kind of customer, and check it four ways: your costs, your rivals, the value you offer and what customers say. The numbers are examples — replace them with what your group found.</p>
+  <ol class="how3"><li><b>1</b>Enter your data</li><li><b>2</b>Move the price</li><li><b>3</b>Copy the summary into your slides</li></ol>
+</div>
+
+<main class="labgrid">
+<div class="col-in">
+
+  <details class="card lstep" open id="s1">
+    <summary><span class="lnum">1</span><span><h2>Drink and customer</h2><span class="res" id="r1"></span></span><span></span><svg class="lchev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <div class="lbody">
+      <p class="lead">Price for one target customer. Different customers compare you with different alternatives.</p>
+      <div class="fields">
+        <label class="fld">Drink<div class="ig"><input id="drink" type="text" value="Large milk tea"></div></label>
+        <label class="fld">Mall<div class="ig"><input id="mall" type="text" value="A mall near you"></div></label>
+        <label class="fld">Target customer<div class="ig"><input id="target" type="text" value="Office workers on a lunch break"></div></label>
+      </div>
+    </div>
+  </details>
+
+  <details class="card lstep" open id="s2">
+    <summary><span class="lnum">2</span><span><h2>Cost · your floor</h2><span class="res" id="r2"></span></span><span id="b2"></span><svg class="lchev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <div class="lbody">
+      <p class="lead">What one cup costs you, what the kiosk costs each month, and how many cups you must sell.</p>
+      <div class="grp">Per cup</div>
+      <div class="fields">
+        <label class="fld">Ingredients<div class="ig"><i>฿</i><input id="ing" type="number" inputmode="decimal" min="0" step="0.5" value="10"></div></label>
+        <label class="fld">Cup, lid and straw<div class="ig"><i>฿</i><input id="pack" type="number" inputmode="decimal" min="0" step="0.5" value="4"></div></label>
+        <label class="fld">Mall's share of sales<div class="ig"><input id="share" type="number" inputmode="decimal" min="0" max="60" step="1" value="10"><em>%</em></div></label>
+      </div>
+      <div class="grp">Per month</div>
+      <div class="fields">
+        <label class="fld">Rent and staff<div class="ig"><i>฿</i><input id="fixed" type="number" inputmode="decimal" min="0" step="1000" value="40000"></div></label>
+        <label class="fld">Days open<div class="ig"><input id="days" type="number" inputmode="numeric" min="1" max="31" step="1" value="30"><em>days</em></div></label>
+        <label class="fld">Cups you expect to sell<div class="ig"><input id="cups" type="number" inputmode="numeric" min="1" step="1" value="60"><em>a day</em></div></label>
+      </div>
+      <div class="grp">Rule of thumb</div>
+      <div class="fields">
+        <label class="fld">Cost % target<div class="ig"><input id="target_pct" type="number" inputmode="decimal" min="5" max="90" step="1" value="25"><em>% of price</em></div><small>Drink shops often aim for about a quarter.</small></label>
+      </div>
+      <div class="kpi"><b id="k2">–</b><span>cups a day to break even</span></div>
+      <div class="mini">
+        <div><b id="o_vc">–</b>variable cost a cup</div>
+        <div><b id="o_cm">–</b>left per cup after costs and mall share</div>
+        <div><b id="o_floor">–</b>lowest price at your expected sales</div>
+        <div><b id="o_tprice">–</b>price at your cost % target</div>
+        <div><b id="o_costpct">–</b>cost as a share of your price</div>
+        <div><b id="o_markup">–</b>markup on cost</div>
+      </div>
+      <div class="note" id="v2"></div>
+      <details class="how"><summary>How this is worked out</summary><p>Variable cost = ingredients + packaging. Each cup leaves price × (1 − mall's share) − variable cost to pay rent and staff: its contribution. Break-even cups a day = rent and staff ÷ contribution ÷ days open. The lowest price is the one at which your expected cups exactly cover rent and staff.</p></details>
+    </div>
+  </details>
+
+  <details class="card lstep" open id="s3">
+    <summary><span class="lnum">3</span><span><h2>Competition · your position</h2><span class="res" id="r3"></span></span><span id="b3"></span><svg class="lchev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <div class="lbody">
+      <p class="lead">Three rival drinks in the same mall. Use prices from photos taken at the counter, not in delivery apps.</p>
+      <div class="pair"><div class="ig"><input id="c1n" type="text" value="Food-court tea stall" aria-label="Rival 1 name"></div><div class="ig"><i>฿</i><input id="c1" type="number" inputmode="decimal" min="0" value="35" aria-label="Rival 1 price"></div></div>
+      <div class="pair"><div class="ig"><input id="c2n" type="text" value="Tea kiosk by the cinema" aria-label="Rival 2 name"></div><div class="ig"><i>฿</i><input id="c2" type="number" inputmode="decimal" min="0" value="55" aria-label="Rival 2 price"></div></div>
+      <div class="pair"><div class="ig"><input id="c3n" type="text" value="Café on the ground floor" aria-label="Rival 3 name"></div><div class="ig"><i>฿</i><input id="c3" type="number" inputmode="decimal" min="0" value="85" aria-label="Rival 3 price"></div></div>
+      <div class="kpi"><b id="k3">–</b><span id="k3s"></span></div>
+      <div class="note" id="v3"></div>
+    </div>
+  </details>
+
+  <details class="card lstep" open id="s4">
+    <summary><span class="lnum">4</span><span><h2>Value · your ceiling</h2><span class="res" id="r4"></span></span><span id="b4"></span><svg class="lchev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <div class="lbody">
+      <p class="lead">Economic value: the price of your customer's best alternative, plus what's better about yours, minus what's worse — each in baht this customer would actually pay.</p>
+      <div class="grp">Their best alternative</div>
+      <div class="pair"><div class="ig"><input id="refn" type="text" value="Food-court tea stall" aria-label="Best alternative"></div><div class="ig"><i>฿</i><input id="ref" type="number" inputmode="decimal" min="0" value="40" aria-label="Its price"></div></div>
+      <div class="grp">What's better about yours</div>
+      <div class="pair"><div class="ig"><input id="p1n" type="text" value="Real tea leaves, fresh milk" aria-label="Difference 1"></div><div class="ig"><i>+฿</i><input id="p1" type="number" inputmode="decimal" min="0" value="8" aria-label="Worth"></div></div>
+      <div class="pair"><div class="ig"><input id="p2n" type="text" value="Choose your sugar level" aria-label="Difference 2"></div><div class="ig"><i>+฿</i><input id="p2" type="number" inputmode="decimal" min="0" value="3" aria-label="Worth"></div></div>
+      <div class="pair"><div class="ig"><input id="p3n" type="text" placeholder="Another difference (optional)" aria-label="Difference 3"></div><div class="ig"><i>+฿</i><input id="p3" type="number" inputmode="decimal" min="0" value="" aria-label="Worth"></div></div>
+      <div class="grp">What's worse</div>
+      <div class="pair"><div class="ig"><input id="n1n" type="text" value="A new name nobody knows yet" aria-label="Drawback 1"></div><div class="ig"><i>−฿</i><input id="n1" type="number" inputmode="decimal" min="0" value="5" aria-label="Worth"></div></div>
+      <div class="pair"><div class="ig"><input id="n2n" type="text" placeholder="Another drawback (optional)" aria-label="Drawback 2"></div><div class="ig"><i>−฿</i><input id="n2" type="number" inputmode="decimal" min="0" value="" aria-label="Worth"></div></div>
+      <div class="kpi"><b id="k4">–</b><span>economic value</span></div>
+      <div class="note" id="v4"></div>
+    </div>
+  </details>
+
+  <details class="card lstep" open id="s5">
+    <summary><span class="lnum">5</span><span><h2>Customers · what they say</h2><span class="res" id="r5"></span></span><span id="b5"></span><svg class="lchev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <div class="lbody">
+      <p class="lead">Van Westendorp answers from people in your target. One line per person: <b>too cheap, a bargain, getting expensive, too expensive</b>.</p>
+      <div class="tbar"><span class="cnt" id="vwcount"></span><button class="btn sm" id="vwex" type="button">Use example</button><button class="btn sm" id="vwclr" type="button">Clear</button></div>
+      <textarea id="vwdata" spellcheck="false" aria-label="Van Westendorp answers" placeholder="20, 35, 55, 70">20, 35, 55, 70
+25, 40, 55, 75
+15, 30, 45, 60
+25, 40, 60, 80
+20, 35, 50, 65
+30, 45, 65, 90
+20, 30, 45, 60
+25, 40, 55, 70
+15, 35, 50, 65
+20, 35, 55, 75</textarea>
+      <svg class="vw" id="vwchart" viewBox="0 0 340 190" role="img" aria-label="Van Westendorp chart"></svg>
+      <div class="legend"><span><i style="background:#8FB39C"></i>Too cheap</span><span><i style="background:#2F7D5B"></i>A bargain</span><span><i style="background:#D08A2B"></i>Getting expensive</span><span><i style="background:#C0392B"></i>Too expensive</span><span><i style="background:currentColor"></i>Your price</span></div>
+      <div class="kpi"><b id="k5">–</b><span>range people say they'd accept</span></div>
+      <div class="note" id="v5"></div>
+      <details class="how"><summary>How to read it</summary><p>The lines show the share of people who call each price too cheap, a bargain, getting expensive or too expensive. The acceptable range runs from where "too cheap" crosses "getting expensive" to where "too expensive" crosses "a bargain". It shows what people <i>say</i> — not what they'll do, and not the price that earns the most. Ten answers is practice; real studies ask hundreds of people.</p></details>
+    </div>
+  </details>
+
+  <details class="card lstep" open id="s6">
+    <summary><span class="lnum">6</span><span><h2>Promotion · what a discount costs</h2><span class="res" id="r6"></span></span><span id="b6"></span><svg class="lchev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <div class="lbody">
+      <p class="lead">How many more cups must a promotion sell, just to earn the same as at your normal price?</p>
+      <div class="chipsel" id="dseg"><button class="btn sm" type="button" data-d="0">None</button><button class="btn sm" type="button" data-d="10">10% off</button><button class="btn sm" type="button" data-d="20">20% off</button><button class="btn sm" type="button" data-d="30">30% off</button><button class="btn sm" type="button" data-d="50">Buy 1 get 1 free</button></div>
+      <input type="hidden" id="disc" value="20">
+      <div class="kpi"><b id="k6">–</b><span id="k6s"></span></div>
+      <div class="mini"><div><b id="o_np">–</b>price per cup on promotion</div><div><b id="o_ncm">–</b>left per cup on promotion</div><div><b id="o_needd">–</b>cups a day to earn the same</div></div>
+      <div class="note" id="v6"></div>
+      <details class="how"><summary>How this is worked out</summary><p>Extra cups needed = what each cup leaves now ÷ what it leaves on promotion − 1. It's the same as: price cut ÷ (contribution margin − price cut). Buy one, get one free works like 50% off each cup.</p></details>
+    </div>
+  </details>
+</div>
+
+<aside class="col-out" aria-label="Results">
+  <div class="card pc">
+    <div class="lbl">Your price</div>
+    <div class="row"><div class="big">฿<span class="pvm">45</span></div><button class="stepb" data-step="-1" aria-label="Lower price by 1 baht">−</button><button class="stepb" data-step="1" aria-label="Raise price by 1 baht">+</button></div>
+    <input type="range" class="pr" min="10" max="200" step="1" value="45" aria-label="Your price in baht">
+    <div class="rng"><span>฿10</span><span>฿200</span></div>
+    <p class="charm" id="charm"></p>
+  </div>
+  <div class="card ov">
+    <h3 id="ovh">–</h3><p id="ovp"></p>
+    <div class="map" id="map" aria-hidden="true"></div>
+    <div class="mlegend"><span><i style="background:color-mix(in srgb,var(--bad) 45%,transparent)"></i>Below your floor</span><span><i style="background:color-mix(in srgb,var(--lime) 55%,transparent)"></i>Customers accept</span><span><i style="background:var(--mute);border-radius:5px"></i>Rivals</span><span><i style="background:#0E3B2E;border-radius:5px"></i>You</span></div>
+  </div>
+  <div class="card lenses" id="lenses"></div>
+  <div class="acts"><button class="btn pri" id="copy" type="button"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Copy summary</button><button class="btn" id="reset" type="button">Reset example</button></div>
+  <p class="meta" style="margin:0;font-size:12px">Your entries are saved on this device only.</p>
+</aside>
+</main>
+<footer>ICMB259 Principles of Marketing · Mahidol University International College</footer>
+
+<script>
+(function(){
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const KEY="icmb-pricelab-v2";
+const ids=["drink","mall","target","ing","pack","share","fixed","days","cups","target_pct","c1n","c1","c2n","c2","c3n","c3","refn","ref","p1n","p1","p2n","p2","p3n","p3","n1n","n1","n2n","n2","vwdata","disc"];
+const defaults={};ids.forEach(i=>defaults[i]=$("#"+i).value);
+let price=45;
+try{const s=JSON.parse(localStorage.getItem(KEY)||"{}");ids.forEach(i=>{if(s[i]!==undefined)$("#"+i).value=s[i]});if(s.price)price=+s.price}catch(e){}
+const save=()=>{try{const s={price};ids.forEach(i=>s[i]=$("#"+i).value);localStorage.setItem(KEY,JSON.stringify(s))}catch(e){}};
+const n=id=>{const v=parseFloat($("#"+id).value);return isFinite(v)?v:0};
+const B=v=>"฿"+(Math.round(v*100)/100).toLocaleString("en-US",{maximumFractionDigits:2});
+const B0=v=>"฿"+Math.round(v).toLocaleString("en-US");
+const P=v=>(Math.round(v*10)/10).toLocaleString("en-US")+"%";
+const C=v=>Math.ceil(v).toLocaleString("en-US");
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const ICON={ok:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>',
+ warn:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 7v6M12 17h.01"/></svg>',
+ bad:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M7 7l10 10M17 7L7 17"/></svg>',
+ none:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M7 12h10"/></svg>',
+ info:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>'};
+const pill=(s,t)=>`<span class="st ${s}">${ICON[s]}${t}</span>`;
+const note=(id,s,html)=>{const e=$(id);e.className="note"+(s&&s!=="none"?" "+s:"");e.innerHTML=(ICON[s==="none"||!s?"info":s])+`<span>${html}</span>`};
+
+function vwRows(){return $("#vwdata").value.split(/\n+/).map(l=>l.trim()).filter(Boolean).map(l=>l.split(/[,\s;]+/).filter(Boolean).map(Number))}
+const vwOK=r=>r.length>=4&&r.slice(0,4).every(x=>isFinite(x)&&x>=0)&&r[0]<=r[1]&&r[1]<=r[2]&&r[2]<=r[3];
+function vwCalc(rows){
+  rows=rows.filter(vwOK).map(r=>r.slice(0,4));
+  if(rows.length<3)return{m:rows.length};
+  const all=rows.flat(),lo=Math.max(0,Math.min(...all)-5),hi=Math.max(...all)+5,m=rows.length;
+  const tc=p=>rows.filter(r=>r[0]>=p).length/m,ch=p=>rows.filter(r=>r[1]>=p).length/m,ex=p=>rows.filter(r=>r[2]<=p).length/m,te=p=>rows.filter(r=>r[3]<=p).length/m;
+  const cross=(f,g)=>{for(let p=lo;p<=hi;p+=0.5){if(f(p)-g(p)<=0)return p}return null};
+  const low=cross(tc,ex),high=cross(ch,te);
+  return{m,lo,hi,tc,ch,ex,te,low,high,ok:low!=null&&high!=null&&high>low};
+}
+function vwDraw(v){
+  const svg=$("#vwchart");
+  if(!v.ok){svg.innerHTML=`<text x="170" y="95" text-anchor="middle" font-size="12" fill="currentColor" opacity=".55">${v.m<3?"Add at least 3 people's answers":"The lines don't cross cleanly — check the order of each line"}</text>`;return}
+  const L=34,R=330,T=10,Bm=160,x=p=>L+(p-v.lo)/(v.hi-v.lo)*(R-L),y=s=>Bm-s*(Bm-T);
+  const path=f=>{let d="";for(let p=v.lo;p<=v.hi;p+=0.5)d+=(d?"L":"M")+x(p).toFixed(1)+","+y(f(p)).toFixed(1);return d};
+  let g='<g font-size="10" fill="currentColor" opacity=".6">';
+  [0,.5,1].forEach(s=>g+=`<text x="${L-6}" y="${y(s)+3}" text-anchor="end">${s*100}%</text><line x1="${L}" x2="${R}" y1="${y(s)}" y2="${y(s)}" stroke="currentColor" stroke-opacity=".18"/>`);
+  const step=(v.hi-v.lo)>120?20:10;for(let p=Math.ceil(v.lo/step)*step;p<=v.hi;p+=step)g+=`<text x="${x(p)}" y="${Bm+15}" text-anchor="middle">฿${p}</text>`;
+  g+="</g>";
+  g+=`<rect x="${x(v.low)}" y="${T}" width="${x(v.high)-x(v.low)}" height="${Bm-T}" fill="#C6F24E" fill-opacity=".22"/>`;
+  g+=`<path d="${path(v.tc)}" fill="none" stroke="#8FB39C" stroke-width="2.2" stroke-dasharray="5 3"/><path d="${path(v.ch)}" fill="none" stroke="#2F7D5B" stroke-width="2.2"/><path d="${path(v.ex)}" fill="none" stroke="#D08A2B" stroke-width="2.2"/><path d="${path(v.te)}" fill="none" stroke="#C0392B" stroke-width="2.2" stroke-dasharray="5 3"/>`;
+  if(price>=v.lo&&price<=v.hi)g+=`<line x1="${x(price)}" x2="${x(price)}" y1="${T}" y2="${Bm}" stroke="currentColor" stroke-width="2"/>`;
+  svg.innerHTML=g;
+}
+
+function update(){
+  $$(".pvm").forEach(e=>e.textContent=price);$$(".pr").forEach(e=>{if(+e.value!==price)e.value=price});
+  const nine=Math.floor((price+1)/10)*10-1,fd=x=>String(Math.round(x))[0];
+  $("#charm").textContent=fd(nine)!==fd(nine+1)?`฿${nine} instead of ฿${nine+1} drops the first digit, so it can feel noticeably cheaper.`:`฿${nine} vs ฿${nine+1}: the first digit stays the same, so a 9 ending changes little. Round prices can signal quality.`;
+
+  // 1
+  $("#r1").textContent=`${$("#drink").value} · ${$("#target").value}`;
+
+  // 2 cost
+  const vc=n("ing")+n("pack"),sh=Math.min(.95,n("share")/100),fixed=n("fixed"),days=Math.max(1,n("days")),cups=Math.max(1,n("cups")),tp=n("target_pct")/100;
+  const cm=price*(1-sh)-vc,bed=cm>0?fixed/cm/days:Infinity,floor=(fixed/(days*cups)+vc)/(1-sh),tprice=tp>0?vc/tp:0;
+  $("#k2").textContent=isFinite(bed)?C(bed):"Never";
+  $("#o_vc").textContent=B(vc);$("#o_cm").textContent=B(cm);$("#o_floor").textContent=B(floor);$("#o_tprice").textContent=B0(tprice);
+  $("#o_costpct").textContent=price>0?P(vc/price*100):"–";$("#o_markup").textContent=vc>0?P((price-vc)/vc*100):"–";
+  let s2;
+  if(cm<=0){s2="bad";note("#v2","bad",`Each cup loses money before rent is paid: cost plus the mall's share is more than ${B0(price)}.`)}
+  else if(price<floor){s2="bad";note("#v2","bad",`You'd need <b>${C(bed)} cups a day</b> — more than the ${cups} you expect. Raise the price, cut costs, or show why you'll sell more.`)}
+  else{s2="ok";note("#v2","ok",`You break even at <b>${C(bed)} cups a day</b>, within the ${cups} you expect. Your cost % target suggests ${B0(tprice)}.`)}
+  $("#r2").textContent=isFinite(bed)?`Break even at ${C(bed)} cups a day · floor ${B0(floor)}`:"Each cup loses money";
+  $("#b2").innerHTML=pill(s2,s2==="ok"?"Covers costs":"Below floor");
+
+  // 3 competition
+  const comp=[["c1n","c1"],["c2n","c2"],["c3n","c3"]].map(([a,b])=>[$("#"+a).value||"Rival",n(b)]).filter(c=>c[1]>0);
+  let s3="none",t3="No rivals yet",cmin=0,cmax=0;
+  if(comp.length){
+    cmin=Math.min(...comp.map(c=>c[1]));cmax=Math.max(...comp.map(c=>c[1]));const avg=comp.reduce((a,c)=>a+c[1],0)/comp.length;
+    $("#k3").textContent=`${B0(cmin)}–${B0(cmax)}`;$("#k3s").textContent=`rivals' range · average ${B0(avg)}`;
+    if(price<cmin){s3="warn";t3="Below every rival";note("#v3","warn",`${B0(price)} is the cheapest. Good for trial — but will customers read it as lower quality, and can you afford a price war?`)}
+    else if(price>cmax){s3="warn";t3="Above every rival";note("#v3","warn",`${B0(price)} is the most expensive. You need a difference customers clearly see and value — see step 4.`)}
+    else{s3="ok";t3=price>avg?"Upper half of rivals":"Lower half of rivals";note("#v3","ok",`${B0(price)} sits within the rivals' range. Which rival is your customer really comparing you with?`)}
+    $("#r3").textContent=`Rivals ${B0(cmin)}–${B0(cmax)} · you ${B0(price)}`;
+  }else{$("#k3").textContent="–";$("#k3s").textContent="";note("#v3","none","Add at least one rival's price.");$("#r3").textContent="No rivals entered"}
+  $("#b3").innerHTML=pill(s3,t3.replace(/ of rivals| rival/,""));
+
+  // 4 value
+  const plus=n("p1")+n("p2")+n("p3"),minus=n("n1")+n("n2"),ev=n("ref")+plus-minus,alt=esc($("#refn").value||"the alternative");
+  $("#k4").textContent=B0(ev);
+  let s4;
+  if(price<=ev){s4="ok";note("#v4","ok",`At ${B0(price)} a well-informed customer gains <b>${B0(ev-price)}</b> compared with ${alt}. That gain is their reason to switch.`)}
+  else{s4="bad";note("#v4","bad",`${B0(price)} is <b>${B0(price-ev)} above</b> the value. Customers would be better off with ${alt} — add a real difference, or lower the price.`)}
+  $("#r4").textContent=`${B0(n("ref"))} + ${B0(plus)} − ${B0(minus)} = ${B0(ev)}`;
+  $("#b4").innerHTML=pill(s4,s4==="ok"?"Below value":"Above value");
+
+  // 5 VW
+  const rows=vwRows(),badL=rows.map((r,i)=>vwOK(r)?-1:i+1).filter(i=>i>0),bad=badL.length?badL[0]-1:-1;
+  const v=vwCalc(rows);vwDraw(v);
+  $("#vwcount").textContent=`${v.m} valid ${v.m===1?"answer":"answers"}`+(badL.length?` · left out: line ${badL.join(", ")} (four prices that go up from left to right)`:"");
+  let s5="none",t5="No answers";
+  if(!v.ok){$("#k5").textContent="–";note("#v5","none",v.m<3?"Add at least 3 people's answers.":"The lines don't cross cleanly. Check each line goes: too cheap, bargain, expensive, too expensive.");$("#r5").textContent=v.m<3?"Add answers":"Check the data"}
+  else{
+    const inR=price>=v.low&&price<=v.high;s5=inR?"ok":"warn";t5=inR?"Accepted":"Outside range";
+    $("#k5").textContent=`${B0(v.low)}–${B0(v.high)}`;
+    let msg=inR?`${B0(price)} is inside the range ${v.m} people accept.`:price<v.low?`${B0(price)} is below the range — some may doubt the quality.`:`${B0(price)} is above the range — most would call it too expensive.`;
+    if(ev>v.high+3)msg+=` Your economic value (${B0(ev)}) is higher than they'll accept: they don't see your difference yet. That's a job for the message, not just the price.`;
+    note("#v5",s5,msg);$("#r5").textContent=`${v.m} people accept ${B0(v.low)}–${B0(v.high)}`;
+  }
+  $("#b5").innerHTML=pill(s5,t5);
+
+  // 6 promotion
+  const d=n("disc")/100;$$("#dseg .btn").forEach(b=>b.setAttribute("aria-pressed",String(+b.dataset.d===Math.round(d*100))));
+  const np=price*(1-d),ncm=np*(1-sh)-vc;
+  $("#o_np").textContent=B(np);$("#o_ncm").textContent=B(ncm);
+  let s6="none",t6="No promotion";
+  if(d===0){$("#k6").textContent="—";$("#k6s").textContent="pick a promotion";$("#o_needd").textContent=C(cups);note("#v6","none","Pick a promotion to see what it costs.");$("#r6").textContent="No promotion selected"}
+  else if(ncm<=0||cm<=0){s6="bad";t6="Loses money";$("#k6").textContent="—";$("#k6s").textContent="each cup loses money";$("#o_needd").textContent="—";note("#v6","bad",`At ${B(np)} each cup loses money. Extra sales can't make that up — only new customers who return at full price.`);$("#r6").textContent="Each promoted cup loses money"}
+  else{const need=cm/ncm-1;s6=need>1?"warn":"ok";t6=need>1?"Hard to pay off":"Could pay off";
+    $("#k6").textContent="+"+P(need*100);$("#k6s").textContent="more cups needed";$("#o_needd").textContent=C(cups*(1+need));
+    note("#v6",s6==="warn"?"warn":"none",`To earn the same, sell <b>${C(cups*(1+need))} cups a day</b> instead of ${cups}. ${need>1?"That's more than double — the promotion must bring new customers who return at full price.":"Will the promotion really bring that many extra customers?"}`);
+    $("#r6").textContent=`${Math.round(d*100)}% off needs ${P(need*100)} more cups`}
+  $("#b6").innerHTML=pill(s6,t6);
+
+  // overview
+  const L4=[["s2","Cost",s2,s2==="ok"?`Breaks even at ${C(bed)} a day`:(isFinite(bed)?`Needs ${C(bed)} cups a day`:"Loses money per cup")],
+            ["s3","Competition",s3,t3],["s4","Economic value",s4,`Value ${B0(ev)} · ${s4==="ok"?"you're below":"you're above"}`],["s5","Customers say",s5,v.ok?`Accept ${B0(v.low)}–${B0(v.high)}`:t5]];
+  $("#lenses").innerHTML=L4.map(([id,t,s,d])=>`<a class="lens" href="#${id}">${pill(s,{ok:"OK",warn:"Check",bad:"Fix",none:"—"}[s])}<span><span class="t">${t}</span><span class="d" style="display:block">${d}</span></span></a>`).join("");
+  $("#dots").innerHTML=L4.map(([id,t,s])=>pill(s,t)).join("");
+  const nOk=L4.filter(l=>l[2]==="ok").length,nBad=L4.filter(l=>l[2]==="bad").length;
+  $("#ovh").textContent=nOk===4?`${B0(price)} works on all four lenses`:nBad?`${B0(price)}: ${nBad} ${nBad>1?"lenses need":"lens needs"} fixing`:`${B0(price)}: ${nOk} of 4 lenses OK`;
+  $("#ovp").textContent=nOk===4?"Now explain why this price, and not one nearby.":"Tap a lens below to see why.";
+
+  // price map
+  const pts=[price,floor,ev].concat(comp.map(c=>c[1])).concat(v.ok?[v.low,v.high]:[]).filter(isFinite);
+  const mn=Math.max(0,Math.min(...pts)-6),mx=Math.max(...pts)+6,X=p=>((p-mn)/(mx-mn)*100);
+  let h='<div class="maxis"></div>';
+  if(floor>mn)h+=`<div class="mloss" style="left:0;width:${Math.min(100,X(floor))}%"></div>`;
+  if(v.ok)h+=`<div class="mband" style="left:${X(v.low)}%;width:${X(v.high)-X(v.low)}%"></div>`;
+  h+=comp.map(c=>`<div class="mrv" style="left:${X(c[1])}%" title="${esc(c[0])} ${B0(c[1])}"></div>`).join("");
+  const labs=[[floor,"Floor",B0(floor),"var(--bad)"],[ev,"Value",B0(ev),"var(--ok)"]].sort((a,b)=>a[0]-b[0]);
+  labs.forEach((l,i)=>{const close=i===1&&Math.abs(X(labs[1][0])-X(labs[0][0]))<18;h+=`<div class="mtick" style="left:${X(l[0])}%;background:${l[3]}"></div><div class="mlab" style="left:${Math.min(92,Math.max(8,X(l[0])))}%;top:${close?0:14}px;color:${l[3]}">${l[1]} ${l[2]}</div>`});
+  h+=`<div class="myou" style="left:${X(price)}%"></div><div class="mlab" style="left:${Math.min(92,Math.max(8,X(price)))}%;top:66px;color:var(--ink)">You ${B0(price)}</div>`;
+  $("#map").innerHTML=h;
+
+  // summary
+  window.__sum=`${$("#drink").value} · ${$("#mall").value} · for ${$("#target").value}
+Recommended price: ${B0(price)}
+Cost: variable cost ${B(vc)} a cup; ${B(cm)} left per cup; break-even ${isFinite(bed)?C(bed):"never"} cups a day; cost % target price ${B0(tprice)}
+Competition: ${comp.map(c=>c[0]+" "+B0(c[1])).join(", ")||"none entered"}
+Economic value: ${B0(ev)} (${$("#refn").value} ${B0(n("ref"))}, plus ${B0(plus)}, minus ${B0(minus)})
+Customers say: ${v.ok?`acceptable range ${B0(v.low)}–${B0(v.high)} (${v.m} people)`:"not enough answers"}`;
+  save();
+}
+const setPrice=p=>{price=Math.max(10,Math.min(200,Math.round(p)));update()};
+$$(".pr").forEach(r=>r.addEventListener("input",()=>setPrice(+r.value)));
+$$("[data-step]").forEach(b=>b.addEventListener("click",()=>setPrice(price+ +b.dataset.step)));
+document.addEventListener("input",e=>{if(e.target.matches("input:not(.pr),textarea"))update()});
+$$("#dseg .btn").forEach(b=>b.addEventListener("click",()=>{$("#disc").value=b.dataset.d;update()}));
+$("#vwex").addEventListener("click",()=>{$("#vwdata").value=defaults.vwdata;update()});
+$("#vwclr").addEventListener("click",()=>{$("#vwdata").value="";$("#vwdata").focus();update()});
+$("#copy").addEventListener("click",()=>{const b=$("#copy"),old=b.innerHTML;(navigator.clipboard?navigator.clipboard.writeText(window.__sum):Promise.reject()).then(()=>{b.textContent="Copied ✓"},()=>{prompt("Copy this summary:",window.__sum)});setTimeout(()=>b.innerHTML=old,1800)});
+$("#reset").addEventListener("click",()=>{ids.forEach(i=>$("#"+i).value=defaults[i]);price=45;update()});
+if(innerWidth<600)["s1"].forEach(id=>$("#"+id).open=false);
+update();
+})();
+</script>
+</body>
+</html>

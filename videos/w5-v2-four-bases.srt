@@ -1,0 +1,437 @@
+1
+00:00:00,508 --> 00:00:02,874
+Two dog owners are the same age.
+
+2
+00:00:04,043 --> 00:00:07,076
+They earn the same amount
+and own the same breed.
+
+3
+00:00:07,495 --> 00:00:10,620
+One spends three times
+as much on dog food.
+
+4
+00:00:11,039 --> 00:00:13,244
+Where would you look for an explanation?
+
+5
+00:00:14,412 --> 00:00:17,975
+A segmentation base is a way
+to divide a market.
+
+6
+00:00:18,394 --> 00:00:20,737
+Imagine looking through four lenses.
+
+7
+00:00:21,155 --> 00:00:23,729
+Each lens highlights a different pattern.
+
+8
+00:00:24,147 --> 00:00:28,722
+We'll use the same two owners, Ann and Bo,
+to see what each lens adds.
+
+9
+00:00:29,600 --> 00:00:31,966
+The first lens is geographic.
+
+10
+00:00:32,384 --> 00:00:36,384
+It looks at where people live or buy.
+Ann rents a city condo.
+
+11
+00:00:36,803 --> 00:00:38,916
+Bo has a house with a garden.
+
+12
+00:00:39,335 --> 00:00:42,069
+A location can affect delivery routes,
+
+13
+00:00:42,488 --> 00:00:46,418
+the shops nearby and the space
+available for storing food.
+
+14
+00:00:47,296 --> 00:00:50,444
+Suppose fifty customers live
+in one building.
+
+15
+00:00:50,863 --> 00:00:54,264
+Paw & Co could deliver
+many bags in one stop.
+
+16
+00:00:54,683 --> 00:00:58,614
+Fifty homes spread over a wide
+area create a different cost.
+
+17
+00:00:59,033 --> 00:01:03,332
+Location matters to the customer
+and to the company serving them.
+
+18
+00:01:04,209 --> 00:01:07,610
+Does a condo address tell us
+how much storage Ann has?
+
+19
+00:01:08,029 --> 00:01:12,696
+We need to ask. A postcode
+can identify a place to test an offer,
+
+20
+00:01:13,115 --> 00:01:16,724
+but it can't measure the exact
+problem inside every home.
+
+21
+00:01:17,601 --> 00:01:20,059
+The second lens is demographic.
+
+22
+00:01:20,478 --> 00:01:24,685
+It describes measurable characteristics
+of people and households.
+
+23
+00:01:25,103 --> 00:01:27,585
+Age and income are two examples.
+
+24
+00:01:28,003 --> 00:01:30,162
+Family structure matters too.
+
+25
+00:01:30,581 --> 00:01:33,131
+Does one person make all the choices,
+
+26
+00:01:33,550 --> 00:01:36,146
+or do several people share the shopping?
+
+27
+00:01:37,314 --> 00:01:40,532
+In a pet market we can also
+describe the animal.
+
+28
+00:01:40,951 --> 00:01:45,457
+A puppy and an adult dog can belong
+to different product categories.
+
+29
+00:01:45,875 --> 00:01:48,909
+A larger dog may use a bag more quickly.
+
+30
+00:01:49,328 --> 00:01:52,959
+Even the same breed doesn't
+guarantee identical needs.
+
+31
+00:01:53,836 --> 00:01:56,295
+The third lens is psychographic.
+
+32
+00:01:56,713 --> 00:02:00,115
+It asks about values,
+interests and lifestyles.
+
+33
+00:02:00,534 --> 00:02:03,521
+What does looking
+after a dog mean to each owner?
+
+34
+00:02:03,940 --> 00:02:08,331
+Listen to the words Ann and Bo use
+when they describe feeding time.
+
+35
+00:02:09,208 --> 00:02:11,344
+Ann calls herself a pet parent.
+
+36
+00:02:11,763 --> 00:02:15,509
+Choosing something special is part
+of her family routine.
+
+37
+00:02:15,928 --> 00:02:19,790
+Bo wants a dependable product
+that's simple to reorder.
+
+38
+00:02:20,209 --> 00:02:22,091
+Both care about their dogs.
+
+39
+00:02:22,510 --> 00:02:24,853
+They express that care in different ways.
+
+40
+00:02:25,730 --> 00:02:29,569
+Imagine Ann tells a researcher
+that special meals matter.
+
+41
+00:02:29,988 --> 00:02:33,297
+Her purchase history shows
+mostly standard bags.
+
+42
+00:02:33,716 --> 00:02:35,691
+Is she contradicting herself?
+
+43
+00:02:36,110 --> 00:02:39,741
+Maybe the special purchase
+is reserved for a birthday.
+
+44
+00:02:40,160 --> 00:02:42,319
+The next lens can help us check.
+
+45
+00:02:43,196 --> 00:02:48,600
+Behavioural segmentation groups buyers
+by what they do or how they respond.
+
+46
+00:02:49,019 --> 00:02:50,901
+Start with benefits sought.
+
+47
+00:02:51,320 --> 00:02:53,709
+One owner looks for easy storage.
+
+48
+00:02:54,128 --> 00:02:58,933
+Another searches for a particular
+ingredient list or a grain-free option.
+
+49
+00:02:59,352 --> 00:03:03,076
+A preference alone tells us nothing
+about a health effect.
+
+50
+00:03:03,953 --> 00:03:08,827
+Usage rate describes how much
+or how often customers use a product.
+
+51
+00:03:09,246 --> 00:03:12,371
+Look at the total quantity
+over the same period.
+
+52
+00:03:12,790 --> 00:03:16,215
+Counting orders alone
+could make three small bags
+
+53
+00:03:16,633 --> 00:03:19,989
+look like more consumption
+than one large bag.
+
+54
+00:03:20,866 --> 00:03:23,048
+You may hear the eighty twenty rule.
+
+55
+00:03:23,467 --> 00:03:28,617
+A relatively small group of customers
+may account for a large share of sales.
+
+56
+00:03:29,036 --> 00:03:32,368
+Imagine twenty out
+of a hundred households account
+
+57
+00:03:32,787 --> 00:03:35,038
+for eighty out of a hundred bags.
+
+58
+00:03:35,457 --> 00:03:39,112
+Check the real distribution
+before assuming that split.
+
+59
+00:03:39,989 --> 00:03:44,311
+User status asks where someone stands
+in relation to the product.
+
+60
+00:03:44,730 --> 00:03:47,349
+A potential buyer may want a sample.
+
+61
+00:03:47,767 --> 00:03:50,801
+A first-time buyer may
+need help reordering.
+
+62
+00:03:51,220 --> 00:03:54,253
+A former customer could tell
+us what made them leave.
+
+63
+00:03:55,130 --> 00:03:58,831
+Loyalty concerns the strength
+of a customer's commitment.
+
+64
+00:03:59,250 --> 00:04:02,835
+Buying the same bag
+repeatedly is a useful clue.
+
+65
+00:04:03,254 --> 00:04:05,804
+What if it was the only brand
+in the shop?
+
+66
+00:04:06,223 --> 00:04:10,407
+Ask what the buyer would choose
+if several alternatives were available.
+
+67
+00:04:11,284 --> 00:04:15,974
+Occasion means the situation
+in which a product is bought or used.
+
+68
+00:04:16,393 --> 00:04:19,265
+A regular meal and a festival treat can
+
+69
+00:04:19,684 --> 00:04:22,188
+lead the same owner to different shelves.
+
+70
+00:04:22,607 --> 00:04:24,513
+The person stays the same.
+
+71
+00:04:24,931 --> 00:04:27,044
+The buying occasion changes.
+
+72
+00:04:27,921 --> 00:04:29,781
+Now combine the lenses.
+
+73
+00:04:30,200 --> 00:04:35,143
+Imagine city condo residents
+with small dogs who value convenience,
+
+74
+00:04:35,562 --> 00:04:38,872
+buy regularly online
+and want compact packs.
+
+75
+00:04:39,290 --> 00:04:41,472
+Which part tells you where to find them?
+
+76
+00:04:41,891 --> 00:04:44,004
+Which part tells you what to offer?
+
+77
+00:04:45,172 --> 00:04:47,469
+Why did Ann spend three times more?
+
+78
+00:04:47,888 --> 00:04:51,704
+Compare quantities,
+price per meal and special purchases.
+
+79
+00:04:52,123 --> 00:04:56,836
+Then ask her why. The four lenses
+helped us generate explanations.
+
+80
+00:04:57,254 --> 00:04:59,851
+The evidence decides which one we keep.
+
+81
+00:05:00,728 --> 00:05:04,129
+Suppose the team has only
+enough money for one test.
+
+82
+00:05:04,548 --> 00:05:07,190
+It can offer a discount on a large bag
+
+83
+00:05:07,609 --> 00:05:10,688
+or a reminder before
+a small bag runs out.
+
+84
+00:05:11,107 --> 00:05:13,726
+Which evidence would
+help choose between them?
+
+85
+00:05:14,145 --> 00:05:17,478
+Ask about storage, check
+how often the owner buys
+
+86
+00:05:17,896 --> 00:05:21,045
+and look for a response
+to previous price offers.
+
+87
+00:05:21,464 --> 00:05:23,968
+Each piece answers a different question.
+
+88
+00:05:24,386 --> 00:05:29,284
+None of them requires guessing what
+all owners of a particular age want.
+
+89
+00:05:30,161 --> 00:05:31,883
+Remember three ideas.
+
+90
+00:05:32,301 --> 00:05:35,450
+Location and demographics
+tell us where and who.
+
+91
+00:05:35,868 --> 00:05:38,050
+Psychographics explore why.
+
+92
+00:05:38,469 --> 00:05:41,157
+Behaviour shows what
+customers do and when.
+
+93
+00:05:41,576 --> 00:05:46,082
+Combine the lenses only
+when the extra detail changes a decision.
+
+94
+00:05:46,959 --> 00:05:49,003
+Bring this question to class.
+
+95
+00:05:49,422 --> 00:05:53,068
+Which base would you trust
+most for your own favourite product?
+

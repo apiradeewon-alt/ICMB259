@@ -1,0 +1,305 @@
+1
+00:00:00,504 --> 00:00:03,971
+A hundred ideas go
+into Ruam's meeting room.
+
+2
+00:00:04,865 --> 00:00:07,236
+How many deserve space in a freezer?
+
+3
+00:00:07,387 --> 00:00:11,264
+Let's follow one idea,
+a small cup of oat ice cream,
+
+4
+00:00:11,415 --> 00:00:13,239
+and see where it could stop.
+
+5
+00:00:13,844 --> 00:00:17,927
+Screening means checking
+ideas against basic criteria
+
+6
+00:00:18,078 --> 00:00:19,856
+before spending heavily.
+
+7
+00:00:20,006 --> 00:00:24,021
+Does the idea solve a customer problem?
+Can Ruam make it?
+
+8
+00:00:24,172 --> 00:00:27,821
+Does it fit the brand?
+Imagine twelve ideas survive.
+
+9
+00:00:27,972 --> 00:00:30,343
+Our numbers illustrate the process.
+
+10
+00:00:30,949 --> 00:00:34,598
+Business analysis asks
+whether a product could earn enough
+
+11
+00:00:34,749 --> 00:00:36,824
+to justify the investment.
+
+12
+00:00:36,974 --> 00:00:39,300
+Estimate sales, production costs
+
+13
+00:00:39,451 --> 00:00:42,073
+and what it takes
+to keep the product frozen.
+
+14
+00:00:42,224 --> 00:00:45,599
+Which assumption would hurt
+most if it turned out to be wrong?
+
+15
+00:00:46,493 --> 00:00:49,892
+Imagine Ruam receives
+forty baht for each cup
+
+16
+00:00:50,042 --> 00:00:53,236
+and spends twenty-five
+on making and delivering it.
+
+17
+00:00:53,386 --> 00:00:57,606
+That leaves fifteen baht per cup
+towards fixed costs and profit.
+
+18
+00:00:57,757 --> 00:01:02,502
+If frozen transport costs five more,
+the contribution falls to ten.
+
+19
+00:01:03,107 --> 00:01:07,464
+Before building a factory,
+describe the concept to potential buyers.
+
+20
+00:01:07,615 --> 00:01:11,835
+A smooth oat dessert in a small cup
+for a short afternoon break.
+
+21
+00:01:11,985 --> 00:01:15,292
+Ask people to explain the idea
+in their own words.
+
+22
+00:01:15,443 --> 00:01:17,244
+What would they buy instead?
+
+23
+00:01:18,138 --> 00:01:22,472
+Product development turns the concept
+into something people can use.
+
+24
+00:01:22,623 --> 00:01:26,615
+Ruam makes samples,
+tests textures after transport
+
+25
+00:01:26,765 --> 00:01:30,301
+and checks how easily a frozen
+scoop comes out of the cup.
+
+26
+00:01:30,451 --> 00:01:34,375
+A promising description can still lead
+to an awkward product.
+
+27
+00:01:34,980 --> 00:01:38,424
+Buyers often want every feature
+when asked separately.
+
+28
+00:01:38,574 --> 00:01:42,817
+Conjoint analysis estimates
+how people value attributes
+
+29
+00:01:42,968 --> 00:01:47,530
+by looking at trade-offs between
+combinations. Imagine two offers.
+
+30
+00:01:47,681 --> 00:01:50,281
+A small vanilla cup at a lower price.
+
+31
+00:01:50,431 --> 00:01:53,282
+A larger chocolate cup at a higher price.
+
+32
+00:01:53,887 --> 00:01:55,437
+Which would you choose?
+
+33
+00:01:55,588 --> 00:02:00,629
+One answer cannot tell us whether size,
+flavour or price drove the decision.
+
+34
+00:02:00,780 --> 00:02:04,977
+Vary the combinations
+systematically across many choices.
+
+35
+00:02:05,128 --> 00:02:08,207
+The pattern helps estimate
+which attributes matter
+
+36
+00:02:08,357 --> 00:02:11,025
+and how much buyers
+trade one for another.
+
+37
+00:02:11,631 --> 00:02:15,965
+Test marketing puts a realistic offer
+into a limited market.
+
+38
+00:02:16,115 --> 00:02:17,620
+Try a few shops.
+
+39
+00:02:17,770 --> 00:02:22,995
+Check first purchases, repeat purchases,
+waste and freezer reliability.
+
+40
+00:02:23,145 --> 00:02:26,886
+Ask staff what shoppers say
+when they leave the product behind.
+
+41
+00:02:27,491 --> 00:02:30,707
+If the results support a launch,
+choose where to start,
+
+42
+00:02:30,858 --> 00:02:34,758
+arrange supply, train retailers
+and plan communication.
+
+43
+00:02:34,909 --> 00:02:39,540
+Confirm that customers who see
+the message can actually find the product.
+
+44
+00:02:39,690 --> 00:02:43,591
+Keep monitoring complaints
+and repeat sales after launch.
+
+45
+00:02:44,196 --> 00:02:48,462
+A product can fail because nobody
+needed it, it didn't fit the brand,
+
+46
+00:02:48,612 --> 00:02:52,102
+the launch left shelves empty
+or the price felt wrong.
+
+47
+00:02:52,253 --> 00:02:54,464
+Match each problem to a stage.
+
+48
+00:02:54,615 --> 00:02:57,420
+A weak need belongs in concept testing.
+
+49
+00:02:57,571 --> 00:03:00,581
+An empty shelf calls
+for a distribution check.
+
+50
+00:03:01,186 --> 00:03:05,110
+At every stage the team can continue,
+revise or stop.
+
+51
+00:03:05,260 --> 00:03:09,161
+Suppose buyers love the flavour
+but reject the large cup.
+
+52
+00:03:09,311 --> 00:03:11,500
+Would you cancel the whole project?
+
+53
+00:03:11,651 --> 00:03:15,437
+A smaller prototype might answer
+the question more cheaply.
+
+54
+00:03:16,043 --> 00:03:21,130
+Imagine every sample disappears
+but hardly anyone buys a second cup.
+
+55
+00:03:21,280 --> 00:03:23,766
+Free tasting showed curiosity.
+
+56
+00:03:23,917 --> 00:03:26,767
+It didn't show a willingness
+to pay repeatedly.
+
+57
+00:03:26,918 --> 00:03:29,678
+Compare the regular price
+with alternatives,
+
+58
+00:03:29,828 --> 00:03:34,254
+then ask former trial customers
+what happened on the next occasion.
+
+59
+00:03:34,859 --> 00:03:38,554
+Three ideas.
+Screen for fit and financial sense.
+
+60
+00:03:38,705 --> 00:03:40,848
+Test trade-offs before scaling.
+
+61
+00:03:40,998 --> 00:03:43,553
+Use real buying behaviour to decide
+
+62
+00:03:43,703 --> 00:03:46,394
+when a product is ready
+for a wider launch.
+
+63
+00:03:46,999 --> 00:03:49,029
+Bring this question to class.
+
+64
+00:03:49,179 --> 00:03:51,071
+Pick a product that flopped.
+
+65
+00:03:51,222 --> 00:03:53,357
+At which stage should it have stopped?
+
