@@ -337,10 +337,10 @@ renderWeeks();renderCases();show();addEventListener("hashchange",show);
   const keys=w=>[w+"-1",w+"-2"],PLAY='<div class="pplay"></div>';
   function draw(){const d=Q.read(),ws=Object.keys(N).map(Number).sort((a,b)=>a-b),
       r=ws.map(w=>{const v=Object.values(d[w]||{});return {w,n:N[w],ok:v.filter(x=>x).length,bad:v.filter(x=>!x).length}}),
-      ok=r.reduce((a,x)=>a+x.ok,0),bad=r.reduce((a,x)=>a+x.bad,0),tot=r.reduce((a,x)=>a+x.n,0);
-    if(!ok&&!bad){box.innerHTML=`<div class="phead"><div><h2>My progress</h2><p>Play the recap quizzes and review games in any week. Your score for each week will show up here.</p></div></div>`;return}
-    box.innerHTML=`<div class="phead"><div><h2>My progress</h2><p><b>${ok}</b> of ${tot} review questions right so far</p></div><div class="pbtns">${bad?`<button type="button" class="btn-p" data-pr="miss">Practise ${Math.min(bad,10)} you missed</button>`:""}<button type="button" class="btn-s" data-pr="mix">10 mixed questions</button></div></div>
-     <div class="pbars">${r.map(x=>`<a href="week-${x.w}.html" aria-label="Week ${x.w}: ${x.ok} of ${x.n} right"><i><u style="height:${Math.max(x.ok/x.n*100,x.ok?6:0)}%"></u></i><b>${x.w}</b><small>${x.ok}<span>/${x.n}</span></small></a>`).join("")}</div>${PLAY}
+      ok=r.reduce((a,x)=>a+x.ok,0),bad=r.reduce((a,x)=>a+x.bad,0),G=10,full=r.filter(x=>x.ok>=G).length;
+    if(!ok&&!bad){box.innerHTML=`<div class="phead"><div><h2>My progress</h2><p>Play the warm-up quizzes and review games in any week. Get 10 right in a week to fill its bar.</p></div></div>`;return}
+    box.innerHTML=`<div class="phead"><div><h2>My progress</h2><p>${full?`<b>${full} ${full==1?"week":"weeks"} filled.</b> `:""}Get 10 right in a week to fill its bar.</p></div><div class="pbtns">${bad?`<button type="button" class="btn-p" data-pr="miss">Practise ${Math.min(bad,10)} you missed</button>`:""}<button type="button" class="btn-s" data-pr="mix">10 mixed questions</button></div></div>
+     <div class="pbars">${r.map(x=>`<a href="week-${x.w}.html" class="${x.ok>=G?"pdone":""}" aria-label="Week ${x.w}: ${x.ok} right, goal ${G}"><i><u style="height:${Math.min(x.ok/G,1)*100}%"></u></i><b>${x.w}</b><small>${x.ok>=G?"Done":x.ok?x.ok+"/"+G:"–"}</small></a>`).join("")}</div>${PLAY}
      <p class="pnote">Saved on this device only. It isn’t graded and your instructor can’t see it. <button type="button" class="plink" data-pr="clear">Clear my progress</button></p>`}
   box.addEventListener("click",e=>{const b=e.target.closest("[data-pr]");if(!b)return;const k=b.dataset.pr;
     if(k=="clear"){if(b.dataset.sure){Q.clear();draw()}else{b.dataset.sure=1;b.textContent="Tap again to clear everything"}return}

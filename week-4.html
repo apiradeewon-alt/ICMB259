@@ -192,6 +192,7 @@ function glossIn(root){const seen=new Set(),rx=new RegExp("(^|[^A-Za-z])("+GLOSS
     let at=m.index+m[1].length+name.length;if(/^['’]s/.test(n.nodeValue.slice(at)))at+=2;
     const after=n.splitText(at);nodes.splice(j+1,0,after);if(seen.has(name)||seen.has(g[1]))continue;seen.add(name);seen.add(g[1]);
     const sp=document.createElement("span");sp.className="gloss";sp.textContent=" ("+g[1]+")";n.parentNode.insertBefore(sp,after)}}
+function quizCard(key){const sk=key.slice(8),pv=window.ICMB_QUIZ&&ICMB_QUIZ.prev(sk);return pv?`<div class="warm" id="${key}-quiz"><div class="warm-t"><h3>Warm-up quiz</h3><p>5 questions on Session ${pv.replace("-",".")}, about 2 min</p></div><button type="button" class="rcbtn" data-recap="${sk}">Start the quiz</button><div></div></div>`:""}
 function beforeBox(key,base){const s=L[key],p=(EXTRA.prep||{})[key],lat=(EXTRA.later||{})[key]||[];
   const now=s.vids.map((v,i)=>[v,i]).filter(([v,i])=>!lat.includes(i)),later=s.vids.map((v,i)=>[v,i]).filter(([v,i])=>lat.includes(i));
   if(!now.length&&!p)return "";const mm=m=>Math.max(1,Math.round(m)),tot=now.reduce((a,[v])=>a+v[1],0);
@@ -199,7 +200,7 @@ function beforeBox(key,base){const s=L[key],p=(EXTRA.prep||{})[key],lat=(EXTRA.l
   const items=now.map(([v,i])=>`<li><label class="todo">${ck(key+"-v"+i)}<span>Watch <a href="#${key}-vid${i}">Video ${base+i+1} · ${v[0]}</a> <small>${mm(v[1])} min</small></span></label></li>`);
   if(p){const task=p[0].replace(/^Before class\s*·\s*/i,"");items.push(`<li><label class="todo">${ck(key+"-prep")}<span><b>${task.charAt(0).toUpperCase()+task.slice(1)}</b></span></label><div class="todo-body">${p[1]}</div></li>`)}
   const sk=key.slice(8),pv=window.ICMB_QUIZ&&ICMB_QUIZ.prev(sk);
-  if(pv)items.unshift(`<li><label class="todo">${ck(key+"-recap")}<span><b>Quick recap of Session ${pv.replace("-",".")}</b> <small>5 questions, about 2 min</small></span></label><div class="todo-body"><button type="button" class="rcbtn" data-recap="${sk}">Start the recap</button><div></div></div></li>`);
+  if(pv)items.unshift(`<li><label class="todo">${ck(key+"-recap")}<span><a href="#${key}-quiz">Warm-up quiz on Session ${pv.replace("-",".")}</a> <small>5 questions, about 2 min</small></span></label></li>`);
   const lt=later.length?`<p class="todo-later"><b>Also this week</b>: ${later.map(([v,i])=>`<a href="#${key}-vid${i}">Video ${base+i+1}</a> (${mm(v[1])} min)`).join(", ")}.</p>`:"";
   return `<div class="prep before" id="${key}-before"><h4>Before class${tot?` · about ${Math.round(tot)} min of video`:""} <span class="todo-count" data-for="${key}"></span></h4><ul class="todos">${items.join("")}</ul>${lt}</div>`}
 function zoneIn(v,key){if(v.querySelector(":scope>section.zone"))return;
@@ -245,7 +246,7 @@ function renderLesson(key){
     return `<div class="vrow" id="${key}-vid${i}"><div class="vid">${media}<span class="vtag ${lt?"wk":"bc"}">${lt?"This week":"Before class"}</span><h4>Video ${base+i+1} · ${t}</h4><p>${cov}</p>${status}<span class="teach meta">From slides ${sl}</span></div>${sum?`<div class="vsum"><small>At a glance · Video ${base+i+1}</small>${sum}</div>`:""}</div>`}).join("");
   const map=s.map.map(([sl,what,t,where])=>`<tr><td>${sl}</td><td>${what}</td><td><span class="tag ${TAG[t][0]}">${TAG[t][1]}</span></td><td>${where}</td></tr>`).join("");
   $("#v-"+key).innerHTML=`
-   <div class="lhead"><h2>${s.title}</h2><div class="goals"><h4>By the end you can</h4><ul>${s.goals.map(g=>`<li>${g}</li>`).join("")}</ul></div></div>
+   <div class="lhead"><h2>${s.title}</h2>${quizCard(key)}<div class="goals"><h4>By the end you can</h4><ul>${s.goals.map(g=>`<li>${g}</li>`).join("")}</ul></div></div>
    <div class="phase">${s.vids.length?`<a href="#${key}-watch"><b>Watch</b><small>${s.vids.length} short videos</small></a>`:""}${s.summary?`<a href="#${key}-watch"><b>Review map</b><small>Nine weeks, one page</small></a>`:""}${s.caseHtml?`<a href="#${key}-case"><b>Practice case</b><small>Six exam questions</small></a>`:""}<a href="#${key}-class"><b>In class</b><small>Brainstorm, discuss, reflect</small></a>${extra.length?`<a href="#${key}-extra"><b>Extra</b><small>If there's time</small></a>`:""}<a href="#${key}-after"><b>Review</b><small>Recap and review games</small></a>${key.endsWith("-2")&&(window.ICMB_FORMS||{})[s.wk]?`<a href="#${key}-checkin"><b>Check-in</b><small>Weekly form</small></a>`:""}</div>
    ${beforeBox(key,base)}${summaryBox(key,s)}${s.vids.length?`<h2 class="sec" id="${key}-watch">Watch</h2><p>Short videos, one idea each — the concepts that don't change. Each comes with an at-a-glance summary to check yourself. Current cases and examples happen in class. ${((EXTRA.later||{})[key]||[]).length?`Watch the <b>Before class</b> videos before you come — class starts with your answers to the question at the end of each one. Finish the <b>This week</b> videos before next week.`:`Watch before you come: class starts with your answers to the question at the end of each video.`}</p>
    <div class="vlist">${vids}</div>`:""}
@@ -319,12 +320,12 @@ function slideView(key,k,h,body,num,cls,lab){
   return `<div class="sv-g${right?"":" solo"}"><div class="sv-t"><p class="sv-k"><span class="pn">${num}</span> <span class="kind ${cls}">${lab}</span></p><h2>${h}</h2>${q?`<p class="sv-q">${q}</p>`:""}${sp.sub?`<p class="sv-s">${sp.sub}</p>`:""}${how?how.outerHTML:""}${(EXTRA.call||{})[h]?`<details class="call sv-call"><summary>Your call →</summary><p>${EXTRA.call[h]}</p><p class="call-how">Talk it over with your group for a minute, then one group answers: <b>Decide</b> · <b>Because</b> · <b>Risk</b></p></details>`:""}</div>${right?`<div class="sv-v">${right}</div>`:""}</div>`;
 }
 function askList(key){const A=(EXTRA.ask||{})[key]||[],b=key.endsWith("-1")?0:((L[key.replace(/-2$/,"-1")]||{}).vids||[]).length;return A.map(([i,q])=>`<li><a href="#${key}-vid${i}">Video ${b+i+1}</a> ${q}</li>`).join("")}
-function askBox(key){const l=askList(key);return l?`<div class="askbox"><small>Start of class · about 5 min</small><h3>You recap the videos</h3><p>Each video ended with a question. Your instructor picks a name at random for each one: answer in one or two sentences. Stuck? Ask a teammate.</p><ul>${l}</ul></div>`:""}
+function askBox(key){const l=askList(key);return l?`<div class="askbox"><small>Start of class · about 5 min</small><h3>Answer the video questions</h3><p>Each video ended with a question. Your instructor picks a name at random for each one: answer in one or two sentences. Stuck? Ask a teammate.</p><ul>${l}</ul></div>`:""}
 function openPres(key,xo){
   const s=L[key];let n=0;pKinds=["title"];
   const slides=[`<section class="ps title"><div><p class="kick">ICMB259 · ${s.sub}</p><h2>${s.title}</h2><ul>${s.goals.map(g=>`<li>${g}</li>`).join("")}</ul></div></section>`]
    .concat((()=>{const {core,extra}=orderSteps(key),sl=(x,isX)=>{const [k,h,body]=x;pKinds.push(k);const [cls,lab]=KIND[k];return `<section class="ps sv">${slideView(key,k,h,body,isX?"+":++n,cls,lab)}</section>`};
-    if(xo){pKinds=["title"];return extra.map(x=>sl(x,1))}const al=askList(key),as=al?[`<section class="ps ask"><div><p class="kick">Start of class</p><h2>You recap the videos</h2><ul>${al}</ul></div></section>`]:[];if(al)pKinds.push("refl");
+    if(xo){pKinds=["title"];return extra.map(x=>sl(x,1))}const al=askList(key),as=al?[`<section class="ps ask"><div><p class="kick">Start of class</p><h2>Answer the video questions</h2><ul>${al}</ul></div></section>`]:[];if(al)pKinds.push("refl");
     return as.concat(core.map(c=>{if(c.part){pKinds.push("part");return `<section class="ps title"><div><p class="kick">Part ${c.part}</p><h2>${c.label}</h2></div></section>`}return sl(c)}))})());
   track.innerHTML=slides.join("");track.querySelectorAll("img[loading]").forEach(i=>i.loading="eager");$("#pt").textContent=s.title;
   $("#pres").hidden=false;document.body.style.overflow="hidden";
