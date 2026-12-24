@@ -838,3 +838,7 @@ details.call .ptiles{margin:10px 14px}
 .funnel>div:nth-child(4){background:var(--brand);color:#fff;border-color:var(--brand)}.funnel>div:nth-child(4) em,.funnel>div:nth-child(4) span{color:#e8f3ec}
 .funnel b{display:block;font:600 16px "Inter Tight",sans-serif}.funnel span{display:block;color:var(--ink2)}.funnel em{display:block;font-size:13px;color:var(--mute)}
 .pfig.narrow svg{max-width:320px}
+.thm{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);display:grid;place-items:center;cursor:pointer;padding:0}
+.thm:hover{background:var(--soft)}
+.wtop{grid-template-columns:44px minmax(0,1fr) auto auto}
+.topr{display:flex;align-items:center;gap:10px}
