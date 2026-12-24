@@ -970,3 +970,14 @@ body .lhero,body .labgrid{max-width:none;padding-left:var(--gut);padding-right:v
 .wn-eg>summary::after{content:"+";font-size:20px;font-weight:400}.wn-eg[open]>summary::after{content:"–"}
 .wn-eg>div{padding:2px 14px 12px;font-size:14.5px;color:var(--ink2)}.wn-eg p{margin:8px 0 4px}.wn-eg ul{margin:0;padding-left:18px}
 .pane [id]{scroll-margin-top:52px}
+.pfig.draw{padding:12px 8px}.pfig.draw svg{max-width:460px}
+.pfig.draw.w{display:grid;gap:10px;padding:10px;justify-items:center;align-items:center}.pfig.draw.w>div{width:100%}
+.draw .sc{background:var(--limeS);border-radius:16px;padding:4px 2px;box-sizing:border-box;align-self:stretch;display:grid;align-items:start}
+@media(min-width:900px){.pfig.draw.c2{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.pfig.draw.c2 .sc{align-self:center}.pfig.draw.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.sv-g:has(.draw.w){grid-template-columns:minmax(0,1fr);gap:18px;max-width:1360px}.sv-g:has(.draw.w) .sv-t h2{margin:.15em 0 .2em}.sv-g:has(.draw.w) .sv-q{margin:0}.sv-g:has(.draw.w) .sv-v{zoom:1;max-height:none}.sv-v .draw.w svg{max-width:560px}}
+@media(min-width:900px){.vsum .pfig.draw.c3{grid-template-columns:repeat(2,minmax(0,1fr))}.sv-v .draw.c2 svg{max-height:52vh}}
+.pfig.draw.atop{align-items:start}.sv-v .draw:not(.w) svg{max-height:56vh}
+/* picture cards */
+.icd>div{position:relative;padding-left:66px!important;min-height:68px;box-sizing:border-box}.icd>div>.ici+b{display:block;font-family:"Inter Tight",Inter,sans-serif;font-weight:600;color:var(--ink);margin-bottom:2px}.icd>.new>.ici+b,.icd>.dark>.ici+b{color:#fff}.ici{position:absolute;left:12px;top:13px;width:42px;height:42px;padding:9px;box-sizing:border-box;border-radius:50%;background:var(--limeS);color:var(--brandT)}
+.icd>div:nth-of-type(3n+2)>.ici{background:light-dark(#FBE9D2,#3A2A14);color:light-dark(#A85F0C,#F2B65F)}.icd>div:nth-of-type(3n)>.ici{background:light-dark(#DDEAF5,#17303F);color:light-dark(#2F628F,#7FB2DA)}
+@media(min-width:760px){.icd>div,.sv-v .icd>div{padding-left:14px!important}.icd .ici{position:static;display:block;margin:0 0 8px}}
