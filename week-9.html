@@ -8,6 +8,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="pro.css">
 <script src="theme.js"></script>
+<script src="quiz.js"></script>
 </head>
 <body>
 
@@ -205,6 +206,8 @@ function beforeBox(key,base){const s=L[key],p=(EXTRA.prep||{})[key],lat=(EXTRA.l
   const ck=id=>`<input type="checkbox" data-todo="${id}"${store.get("icmb-todo-"+id)=="1"?" checked":""}>`;
   const items=now.map(([v,i])=>`<li><label class="todo">${ck(key+"-v"+i)}<span>Watch <a href="#${key}-vid${i}">Video ${base+i+1} · ${v[0]}</a> <small>${mm(v[1])} min</small></span></label></li>`);
   if(p){const task=p[0].replace(/^Before class\s*·\s*/i,"");items.push(`<li><label class="todo">${ck(key+"-prep")}<span><b>${task.charAt(0).toUpperCase()+task.slice(1)}</b></span></label><div class="todo-body">${p[1]}</div></li>`)}
+  const sk=key.slice(8),pv=window.ICMB_QUIZ&&ICMB_QUIZ.prev(sk);
+  if(pv)items.unshift(`<li><label class="todo">${ck(key+"-recap")}<span><b>Quick recap of Session ${pv.replace("-",".")}</b> <small>5 questions, about 2 min</small></span></label><div class="todo-body"><button type="button" class="rcbtn" data-recap="${sk}">Start the recap</button><div></div></div></li>`);
   const lt=later.length?`<p class="todo-later"><b>Also this week</b>: ${later.map(([v,i])=>`<a href="#${key}-vid${i}">Video ${base+i+1}</a> (${mm(v[1])} min)`).join(", ")}.</p>`:"";
   return `<div class="prep before" id="${key}-before"><h4>Before class${tot?` · about ${Math.round(tot)} min of video`:""} <span class="todo-count" data-for="${key}"></span></h4><ul class="todos">${items.join("")}</ul>${lt}</div>`}
 function zoneIn(v,key){if(v.querySelector(":scope>section.zone"))return;
@@ -275,7 +278,7 @@ document.addEventListener("click",e=>{
   if(o){const box=o.closest(".sorter"),s=SORTS[box.dataset.sort],it=s.items[+o.dataset.i],row=o.closest(".si"),N=s.items.length;
     if(row.dataset.done)return;row.dataset.done=1;
     row.querySelectorAll(".opt").forEach(b=>{if(+b.dataset.j==it[1])b.classList.add("right")});
-    const ok=+o.dataset.j==it[1];if(!ok)o.classList.add("wrong");
+    const ok=+o.dataset.j==it[1];window.ICMB_QUIZ&&ICMB_QUIZ.rec(box.closest("[id^=v-session]").id.split("-")[2],it[0],ok);if(!ok)o.classList.add("wrong");
     const fb=row.querySelector(".fb");fb.hidden=false;fb.textContent=(ok?"✓ ":"✗ It's "+s.opts[it[1]]+". ")+it[2];fb.className="fb "+(ok?"good":"miss");
     if(ok)row.dataset.ok=1;
     box.querySelector(".qs").textContent=`${box.querySelectorAll(".si[data-ok]").length} correct`;
@@ -286,8 +289,12 @@ document.addEventListener("click",e=>{
     items[i].classList.remove("on");qn.hidden=true;
     if(i<N-1){items[i+1].classList.add("on");box.querySelector(".qn").textContent=`Question ${i+2} of ${N}`}
     else{const k=box.querySelectorAll(".si[data-ok]").length,end=box.querySelector(".qend");end.hidden=false;box.querySelector(".qn").textContent="Finished";
-      end.innerHTML=`<b>${k} of ${N} correct</b><span>${k==N?"All correct — nice work.":k>=N*0.7?"Good. Start again to try the ones you missed.":"Worth another go — reread the key takeaways first."}</span>`}
+      end.innerHTML=`<b>${k} of ${N} correct</b><span>${k==N?"All correct — nice work.":k>=N*0.7?"Good. Now try the ones you missed.":"Worth another go — reread the key takeaways first."}</span>${k<N&&window.ICMB_QUIZ?`<button type="button" class="qmiss">Try the ${N-k} you missed →</button><div></div>`:""}`}
     return}
+  const qm=e.target.closest(".qmiss");
+  if(qm){const box=qm.closest(".sorter"),S=SORTS[box.dataset.sort],k=box.closest("[id^=v-session]").id.slice(10),ti=box.previousElementSibling.textContent;
+    const qs=[...box.querySelectorAll(".si:not([data-ok])")].map(x=>S.items[+x.querySelector(".opt").dataset.i]).map(it=>({w:k.split("-")[0],s:k,t:ti,q:it[0],opts:S.opts,a:it[1],why:it[2]}));
+    qm.hidden=true;ICMB_QUIZ.run(qm.nextElementSibling,qs);return}
   const r=e.target.closest(".reset");
   if(r){const box=r.closest(".sorter");box.outerHTML=sorter(box.dataset.sort);return}
   const t=e.target.closest(".tbtn");if(t)openTimer(t.dataset.lbl);

@@ -8,6 +8,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="pro.css">
 <script src="theme.js"></script>
+<script src="quiz.js"></script>
+<script src="quiz-index.js"></script>
 </head>
 <body class="hub">
 
@@ -39,6 +41,7 @@
 <main class="band" style="padding-top:24px"><div class="wrap">
 
 <section id="v-weeks" hidden>
+  <div class="prog-card" id="myprog"></div>
   <div class="tools">
     <input id="q" type="search" placeholder="Search topics and cases — e.g. pricing, TikTok, Starbucks" aria-label="Search weeks">
   </div>
@@ -329,6 +332,22 @@ $("#term").addEventListener("click",e=>{const b=e.target.closest("[data-go]");if
 const inst=$("#inst");inst.checked=store.get("icmb-inst")=="1";document.body.classList.toggle("inst",inst.checked);
 inst.addEventListener("change",()=>{document.body.classList.toggle("inst",inst.checked);store.set("icmb-inst",inst.checked?"1":"0")});
 renderWeeks();renderCases();show();addEventListener("hashchange",show);
+/* my progress */
+(()=>{const box=$("#myprog"),Q=window.ICMB_QUIZ,N=window.ICMB_QN;if(!box||!Q||!N)return;
+  const keys=w=>[w+"-1",w+"-2"],PLAY='<div class="pplay"></div>';
+  function draw(){const d=Q.read(),ws=Object.keys(N).map(Number).sort((a,b)=>a-b),
+      r=ws.map(w=>{const v=Object.values(d[w]||{});return {w,n:N[w],ok:v.filter(x=>x).length,bad:v.filter(x=>!x).length}}),
+      ok=r.reduce((a,x)=>a+x.ok,0),bad=r.reduce((a,x)=>a+x.bad,0),tot=r.reduce((a,x)=>a+x.n,0);
+    if(!ok&&!bad){box.innerHTML=`<div class="phead"><div><h2>My progress</h2><p>Play the recap quizzes and review games in any week. Your score for each week will show up here.</p></div></div>`;return}
+    box.innerHTML=`<div class="phead"><div><h2>My progress</h2><p><b>${ok}</b> of ${tot} review questions right so far</p></div><div class="pbtns">${bad?`<button type="button" class="btn-p" data-pr="miss">Practise ${Math.min(bad,10)} you missed</button>`:""}<button type="button" class="btn-s" data-pr="mix">10 mixed questions</button></div></div>
+     <div class="pbars">${r.map(x=>`<a href="week-${x.w}.html" aria-label="Week ${x.w}: ${x.ok} of ${x.n} right"><i><u style="height:${Math.max(x.ok/x.n*100,x.ok?6:0)}%"></u></i><b>${x.w}</b><small>${x.ok}<span>/${x.n}</span></small></a>`).join("")}</div>${PLAY}
+     <p class="pnote">Saved on this device only. It isn’t graded and your instructor can’t see it. <button type="button" class="plink" data-pr="clear">Clear my progress</button></p>`}
+  box.addEventListener("click",e=>{const b=e.target.closest("[data-pr]");if(!b)return;const k=b.dataset.pr;
+    if(k=="clear"){if(b.dataset.sure){Q.clear();draw()}else{b.dataset.sure=1;b.textContent="Tap again to clear everything"}return}
+    const el=document.createElement("div");box.querySelector(".pplay").replaceChildren(el);box.querySelectorAll(".pbtns button").forEach(x=>x.disabled=true);
+    Q.bank().then(B=>{const d=Q.read(),all=Q.list(B,Object.keys(d).flatMap(keys)),qs=k=="miss"?Q.missed(all).slice(0,10):Q.pick(all,10);
+      Q.run(el,qs,()=>{draw();box.querySelector(".pplay").replaceChildren(el)})}).catch(()=>{box.querySelectorAll(".pbtns button").forEach(x=>x.disabled=false);Q.fail(el)})});
+  draw();addEventListener("pageshow",e=>{if(e.persisted)draw()})})();
 }
 </script>
 </body>

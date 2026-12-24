@@ -921,3 +921,24 @@ body{--gut:max(16px,4vw,calc((100% - 1120px)/2))}
 .casebox{max-width:none}.casebox>p,.casebox>.meta{max-width:78ch}
 body .lhero,body .labgrid{max-width:none;padding-left:var(--gut);padding-right:var(--gut)}
 @media(min-width:620px) and (max-width:1023px){.vrow .vid>.vtag,.vrow .vid>.soon,.vrow .vid>.go{justify-self:start}}
+
+/* recap quiz + my progress */
+.qrun{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 18px;margin-top:10px;font-size:15px;line-height:1.5;color:var(--ink)}
+.qrun:empty{display:none}.qrun .qfrom{display:block;color:var(--mute);font-size:13px;margin-bottom:4px}
+.qrun .qq1{font-size:17px;font-weight:500;line-height:1.45;margin:0 0 14px;color:var(--ink)}
+.qrun .opt{font-family:inherit}
+.rcbtn,.btn-p,.btn-s,.qmiss{font:600 14.5px Inter,sans-serif;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--brand);background:var(--brand);color:#fff;cursor:pointer}
+.btn-s{background:transparent;color:var(--ink);border-color:var(--line)}.rcbtn:disabled,.btn-p:disabled,.btn-s:disabled{opacity:.5;cursor:default}
+.qmiss{margin-top:12px}
+.prog-card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px 20px;margin-bottom:16px}
+.phead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 20px}.phead h2{font-size:20px}.phead p{margin:2px 0 0;color:var(--ink2);font-size:15px}
+.pbtns{display:flex;flex-wrap:wrap;gap:8px}
+.pbars{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:8px;margin-top:16px}
+.pbars a{display:grid;justify-items:center;gap:1px;text-decoration:none;color:var(--ink)}
+.pbars i{position:relative;width:100%;max-width:64px;height:64px;border-radius:10px;background:var(--soft);overflow:hidden;margin-bottom:5px}
+.pbars u{position:absolute;left:0;right:0;bottom:0;background:light-dark(#2E7A5E,#C6F24E)}
+.pbars b{font:600 15px "Inter Tight",Inter,sans-serif}.pbars small{font-size:12px;color:var(--mute)}
+.pnote{margin:14px 0 0;font-size:13px;color:var(--mute)}.plink{border:0;background:none;color:inherit;text-decoration:underline;font:inherit;cursor:pointer;min-height:32px;padding:0}
+@media(max-width:520px){.pbars{gap:5px}.pbars i{height:52px;border-radius:8px}.pbars small{font-size:10.5px}.pbtns{width:100%}.pbtns button{flex:1 1 auto}}
+@media(max-width:520px){.pbars small{font-size:12px}.pbars small span{display:none}
+.homegrid .shead{flex-direction:column;gap:2px;align-items:flex-start}.homegrid .term .wk{min-height:58px;align-content:center}}
