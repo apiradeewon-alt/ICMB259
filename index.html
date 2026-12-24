@@ -164,7 +164,7 @@
       <div><b>3 · Easy to mix up</b>Two ideas you could confuse, and how you tell them apart</div>
     </div>
     <p style="margin:0 0 6px"><b>How it's marked:</b> all three parts, on time. English isn't graded. No note in week 10.</p>
-    <p style="margin:0"><b>Keep your notes.</b> In week 10 you turn them into your exam cheat sheet. The warm-up quizzes and practice games are optional and not graded.</p>
+    <p style="margin:0"><b>Keep your notes.</b> In week 10 you turn them into your exam cheat sheet. The recap quizzes and practice games are for practice, not marks.</p>
   </div>
 
   <div class="panel" style="margin-bottom:18px">
@@ -182,9 +182,9 @@
     <h2>How to use this site</h2>
     <p style="margin:0">Everything for the course is here: what to watch before class, what we do in class, how to review, and how you're assessed. It works on your phone.</p>
     <div class="steps4">
-      <div><span>1</span><b>Before class</b>Open the week and the session. Do the <i>Before class</i> task if there is one, then watch the short videos. Check yourself with the <i>At a glance</i> summary beside each video.</div>
-      <div><span>2</span><b>In class</b>Follow along under <i>In class</i>: three parts, each a short idea and an activity. Labels tell you the format — Discuss, Writing · group slide, Presentation, Hands-on.</div>
-      <div><span>3</span><b>After class</b>Under <i>Review after class</i>: read the key takeaways. In session 2, write your <i>weekly note</i>: it's the only thing to submit. The practice games are optional.</div>
+      <div><span>1</span><b>Before class</b>Open the week and the session. The <i>Before</i> tab has a recap quiz on the last class, what to prepare and the videos to watch. Check yourself with the <i>At a glance</i> summary beside each video.</div>
+      <div><span>2</span><b>In class</b>Follow along in the <i>In class</i> tab: three parts, each a short idea and an activity. Labels tell you the format — Discuss, Writing · group slide, Presentation, Hands-on.</div>
+      <div><span>3</span><b>After class</b>In the <i>Review</i> tab, read the key takeaways. In session 2, write your weekly note in the <i>My note</i> tab: it's the only thing to submit.</div>
       <div><span>4</span><b>Before the exam</b>Week 10 has all nine weeks on one page and a mock exam case with six questions. Try each question before you open its guide.</div>
     </div>
     <h4>Finding your way</h4>
@@ -346,7 +346,7 @@ renderWeeks();renderCases();show();addEventListener("hashchange",show);
   function draw(){const d=Q.read(),ws=Object.keys(N).map(Number).sort((a,b)=>a-b),
       r=ws.map(w=>{const v=Object.values(d[w]||{});return {w,n:N[w],ok:v.filter(x=>x).length,bad:v.filter(x=>!x).length}}),
       ok=r.reduce((a,x)=>a+x.ok,0),bad=r.reduce((a,x)=>a+x.bad,0),G=10,full=r.filter(x=>x.ok>=G).length;
-    if(!ok&&!bad){box.innerHTML=`<div class="phead"><div><h2>My progress</h2><p>Optional practice, not graded. Warm-up quizzes and practice games both count: get 10 right in a week to fill its bar.</p></div></div>`;return}
+    if(!ok&&!bad){box.innerHTML=`<div class="phead"><div><h2>My progress</h2><p>Recap quizzes and practice games both count: get 10 right in a week to fill its bar.</p></div></div>`;return}
     box.innerHTML=`<div class="phead"><div><h2>My progress</h2><p>${full?`<b>${full} ${full==1?"week":"weeks"} filled.</b> `:""}Get 10 right in a week to fill its bar.</p></div><div class="pbtns">${bad?`<button type="button" class="btn-p" data-pr="miss">Practise ${Math.min(bad,10)} you missed</button>`:""}<button type="button" class="btn-s" data-pr="mix">10 mixed questions</button></div></div>
      <div class="pbars">${r.map(x=>`<a href="week-${x.w}.html" class="${x.ok>=G?"pdone":""}" aria-label="Week ${x.w}: ${x.ok} right, goal ${G}"><i><u style="height:${Math.min(x.ok/G,1)*100}%"></u></i><b>${x.w}</b><small>${x.ok>=G?"Done":x.ok?x.ok+"/"+G:"–"}</small></a>`).join("")}</div>${PLAY}
      <p class="pnote">Saved on this device only. It isn’t graded and your instructor can’t see it. <button type="button" class="plink" data-pr="clear">Clear my progress</button></p>`}

@@ -114,7 +114,7 @@ const L={
   ["disc","Propose or evaluate?","<p>Take one weak answer — \"The brand should use TikTok influencers\" — and rewrite it so it judges the current strategy first: verdict, evidence, fix, reason.</p>"],
   ["act","Nine notes, one sheet",`<ol><li><b>Sort (5 min):</b> on your own, open your nine weekly notes. Mark each idea <b>know it</b>, <b>need a reminder</b> or <b>still confused</b>.</li><li><b>Build (8 min):</b> start your cheat sheet with the last two groups only. For each idea write the name, a few words of meaning and one example. Put pairs that are easy to mix up side by side.</li><li><b>Swap (5 min):</b> trade with a partner. Each of you names one thing that's missing and one thing the other can cut.</li></ol><p><b>The rule:</b> one sheet of paper, both sides, handwritten or typed. Finish it at home.</p>`,"Students who missed weekly notes can use Nine weeks on one page. Remind them that a sheet full of copied slides is slow to search in the exam."],
   ["refl","Exit ticket","<p><b>Tell your group</b> (1 minute): which week will you revise first, and why?</p><p class='meta'>One or two groups then share with the class.</p>"],
-  ["brain","Marketing quiz relay","<p>Teams take turns: one member answers a quick concept question from the practice games below; a wrong answer passes to the next team. First to ten points wins.</p>"],
+  ["brain","Marketing quiz relay","<p>Teams take turns: one member answers a quick concept question from the practice games in the Review tab; a wrong answer passes to the next team. First to ten points wins.</p>"],
   ["debate","Which week matters most for a new product?","<p>Each group defends one week as the one a new-product launch can least afford to get wrong. Use an example.</p>"]],
  recap:["Situation → customer → STP → the 4Ps → promotion → verdict: the chain behind every case.","Know the exact terms for each part of the plan — targeting strategies, adoption factors, pricing strategies, channel intensity, communication tools.","The exam rewards judging the current strategy first, with numbers from the case."],
  review:[["Which part of the plan?","SORT_MIX"],["Which targeting strategy?","SORT_TARGET"],["Which adoption factor?","SORT_ADOPT"],["Intensive, selective or exclusive?","SORT_INT"]],map:[]},
@@ -202,7 +202,8 @@ function glossIn(root){const seen=new Set(),rx=new RegExp("(^|[^A-Za-z])("+GLOSS
     let at=m.index+m[1].length+name.length;if(/^['’]s/.test(n.nodeValue.slice(at)))at+=2;
     const after=n.splitText(at);nodes.splice(j+1,0,after);if(seen.has(name)||seen.has(g[1]))continue;seen.add(name);seen.add(g[1]);
     const sp=document.createElement("span");sp.className="gloss";sp.textContent=" ("+g[1]+")";n.parentNode.insertBefore(sp,after)}}
-function quizCard(key){const sk=key.slice(8),pv=window.ICMB_QUIZ&&ICMB_QUIZ.prev(sk);return pv?`<div class="warm" id="${key}-quiz"><div class="warm-t"><h3>Warm-up quiz</h3><p>5 questions on Session ${pv.replace("-",".")}, about 2 min</p></div><button type="button" class="rcbtn" data-recap="${sk}">Start the quiz</button><div></div></div>`:""}
+const LAST={"1-1":"Marketing concepts","1-2":"Marketing planning & trend analysis","2-1":"Marketing data & research planning","2-2":"Marketing research tools","3-1":"Culture and consumers","3-2":"Social and personal influence","4-1":"Why consumers buy","4-2":"How consumers decide","5-1":"Segmenting the market","5-2":"Targeting and positioning","6-1":"Designing the product","6-2":"New products and product life","7-1":"Setting the price","7-2":"Pricing strategies","8-1":"Channels and channel design","8-2":"Channel decisions, management and trends","9-1":"Communication and the big idea","9-2":"The communication mix, 5A and IMC","10-1":"Course review"};
+function quizCard(key){const sk=key.slice(8),pv=window.ICMB_QUIZ&&ICMB_QUIZ.prev(sk);return pv?`<div class="warm" id="${key}-quiz"><div class="warm-t"><h3>Recap quiz</h3><p><b>Last class: ${LAST[pv]}</b><br>5 questions on Session ${pv.replace("-",".")}, about 2 min</p></div><button type="button" class="rcbtn" data-recap="${sk}">Start the quiz</button><div></div></div>`:""}
 function beforeBox(key,base){const s=L[key],p=(EXTRA.prep||{})[key],lat=(EXTRA.later||{})[key]||[];
   const now=s.vids.map((v,i)=>[v,i]).filter(([v,i])=>!lat.includes(i)),later=s.vids.map((v,i)=>[v,i]).filter(([v,i])=>lat.includes(i));
   if(!now.length&&!p)return "";const mm=m=>Math.max(1,Math.round(m)),tot=now.reduce((a,[v])=>a+v[1],0);
@@ -210,18 +211,18 @@ function beforeBox(key,base){const s=L[key],p=(EXTRA.prep||{})[key],lat=(EXTRA.l
   const items=now.map(([v,i])=>`<li><label class="todo">${ck(key+"-v"+i)}<span>Watch <a href="#${key}-vid${i}">Video ${base+i+1} · ${v[0]}</a> <small>${mm(v[1])} min</small></span></label></li>`);
   if(p){const task=p[0].replace(/^Before class\s*·\s*/i,"");items.push(`<li><label class="todo">${ck(key+"-prep")}<span><b>${task.charAt(0).toUpperCase()+task.slice(1)}</b></span></label><div class="todo-body">${p[1]}</div></li>`)}
   const sk=key.slice(8),pv=window.ICMB_QUIZ&&ICMB_QUIZ.prev(sk);
-  if(pv)items.unshift(`<li><label class="todo">${ck(key+"-recap")}<span><a href="#${key}-quiz">Warm-up quiz on Session ${pv.replace("-",".")}</a> <small>5 questions, about 2 min</small></span></label></li>`);
+  if(pv)items.unshift(`<li><label class="todo">${ck(key+"-recap")}<span><a href="#${key}-quiz">Recap quiz: Session ${pv.replace("-",".")}</a> <small>5 questions, about 2 min</small></span></label></li>`);
   const lt=later.length?`<p class="todo-later"><b>Also this week</b>: ${later.map(([v,i])=>`<a href="#${key}-vid${i}">Video ${base+i+1}</a> (${mm(v[1])} min)`).join(", ")}.</p>`:"";
   return `<div class="prep before" id="${key}-before"><h4>Before class${tot?` · about ${Math.round(tot)} min of video`:""} <span class="todo-count" data-for="${key}"></span></h4><ul class="todos">${items.join("")}</ul>${lt}</div>`}
-function zoneIn(v,key){if(v.querySelector(":scope>section.zone"))return;
-  const N={watch:"1",class:"2",extra:"3",after:"4",case:"2"},hs=[...v.querySelectorAll(":scope>h2.sec")];
-  hs.forEach((h,i)=>{const kind=h.id.slice(key.length+1),z=document.createElement("section");z.className="zone zone-"+kind;h.dataset.label=h.textContent.trim();h.before(z);let n=h;const stop=hs[i+1];while(n&&n!==stop){const nx=n.nextSibling;z.appendChild(n);n=nx}
-    if(N[kind])h.insertAdjacentHTML("afterbegin",`<span class="znum" aria-hidden="true">${kind=="case"&&hs.length>1&&hs[0].id.endsWith("-watch")?"2":N[kind]}</span>`)});
-  const zs=[...v.querySelectorAll(":scope>section.zone")];
-  zs.forEach((z,i)=>{const nx=zs[i+1];if(!nx)return;const h=nx.querySelector("h2.sec");z.insertAdjacentHTML("beforeend",`<a class="znext" href="#${h.id}">Next: ${h.dataset.label} ↓</a>`)});
-  const wk=+key.split("-")[1],sn=key.endsWith("-1")?1:2,last=zs[zs.length-1];
-  if(last){if(sn==1&&L["session-"+wk+"-2"])last.insertAdjacentHTML("beforeend",`<a class="znext znext-s" href="#session-${wk}-2">Next: Session ${wk}.2 →</a>`);
-    else if(sn==2&&wk<10)last.insertAdjacentHTML("beforeend",`<a class="znext znext-s" href="week-${wk+1}.html">Next: Week ${wk+1} →</a>`)}
+function zoneIn(v,key){if(v.querySelector(":scope>.pane"))return;
+  const wk=+key.split("-")[1],sn=key.endsWith("-1")?1:2,hs=[...v.querySelectorAll(":scope>h2.sec")],mk=k=>{const d=document.createElement("div");d.className="pane";d.dataset.pane=k;return d};
+  hs.forEach((h,i)=>{const kind=h.id.slice(key.length+1),z=document.createElement("section");z.className="zone zone-"+kind;h.before(z);let n=h;const stop=hs[i+1];while(n&&n!==stop){const nx=n.nextSibling;z.appendChild(n);n=nx}});
+  /* one pane per tab: Before (recap, goals, checklist, videos), In class, Extra, Review, My note */
+  const bf=mk("before"),ph=v.querySelector(":scope>.phase");ph.after(bf);
+  [...v.children].forEach(c=>{if(c===ph||c===bf||c.matches(".lhead"))return;const m=(c.className.match(/zone-(class|extra|after)/)||[])[1];if(!m)bf.appendChild(c);else{const p=mk(m);v.appendChild(p);p.appendChild(c)}});
+  const af=v.querySelector(".pane[data-pane=after]"),nt=af&&af.querySelector(".wnote");let end=af;
+  if(nt){const p=mk("note"),z=document.createElement("section");z.className="zone zone-after";z.appendChild(nt);p.appendChild(z);af.after(p);end=p;af.firstElementChild.insertAdjacentHTML("beforeend",`<a class="znext znext-s" href="#${key}-checkin">Next: write my weekly note →</a>`)}
+  if(end){const z=end.firstElementChild;if(sn==1&&L["session-"+wk+"-2"])z.insertAdjacentHTML("beforeend",`<a class="znext znext-s" href="#session-${wk}-2">Next: Session ${wk}.2 →</a>`);else if(sn==2&&wk<10)z.insertAdjacentHTML("beforeend",`<a class="znext znext-s" href="week-${wk+1}.html">Next: Week ${wk+1} →</a>`)}
   v.querySelectorAll(".run").forEach(r=>{let k=0;[...r.children].forEach(c=>{if(c.classList.contains("part"))k++;c.dataset.p=k%2})});}
 function todoCount(key){const b=document.getElementById(key+"-before");if(!b)return;const c=[...b.querySelectorAll("input[data-todo]")],d=c.filter(x=>x.checked).length;const el=b.querySelector(".todo-count");el.textContent=d+" of "+c.length+" done";b.classList.toggle("alldone",d==c.length)}
 document.addEventListener("change",e=>{const c=e.target.closest&&e.target.closest("input[data-todo]");if(!c)return;store.set("icmb-todo-"+c.dataset.todo,c.checked?"1":"0");todoCount(c.closest(".before").id.replace(/-before$/,""))});
@@ -240,8 +241,8 @@ const NOTE={
 const NOTE_EG=`<details class="wn-eg"><summary>See a sample note</summary><div><p><b>Three ideas to keep</b></p><ul><li>Marketing starts with what people need. Selling starts with what you already have.</li><li>Value = what I get minus what I give up, and I give up more than money.</li><li>A trend needs a reason behind it. A fad is only popular for a short time.</li></ul><p><b>My example</b><br>I took Grab to campus on Tuesday because it was raining. Functional value: I arrived dry and on time. Emotional value: less stress before my presentation. Besides money, it cost me 12 minutes of waiting and the worry that the driver might cancel.</p><p><b>Easy to mix up</b><br>Need and want. I'm thirsty = need. I'd like an iced matcha = want. My test: a need can be met in many ways, a want names one of them.</p></div></details>`;
 function checkinBox(key,wk){const u=(window.ICMB_FORMS||{})[wk],N=NOTE[wk];if(!u||!N)return EXTRA.next&&key.endsWith("-2")?`<div class="checkin"><div class="next"><b>Coming up</b> ${EXTRA.next}</div></div>`:"";if(!key.endsWith("-2")){const k2=key.replace(/-1$/,"-2"),p2=(EXTRA.prep||{})[k2];return key.endsWith("-1")&&L[k2]?(p2?`<p class="checkin-note">📋 Before Session ${wk}.2: ${p2[0].replace(/^Before class\s*·\s*/i,"")}. <a href="#${k2}-before">See what to prepare →</a></p>`:"")+`<p class="checkin-note">📝 Your weekly note is at the end of <a href="#${k2}-checkin">Session ${wk}.2 →</a></p>`:""}
   return `<div class="checkin wnote" id="${key}-checkin"><h3>My weekly note · Week ${wk}</h3><p>About 10 minutes, 100–150 words in all, before next week's class. Keep your notes: in Week 10 you turn them into your exam cheat sheet.</p><ol><li><b>Three ideas to keep</b><span>In your own words, one line each.</span></li><li><b>My example</b><span>${N[0]}</span></li><li><b>Easy to mix up</b><span>Two ideas you could confuse, and how you tell them apart. For example, ${N[1]}.</span></li></ol>${wk==1?NOTE_EG:""}<p><a class="go pri" href="${u.replace(/[?&]embedded=true/,"")}" target="_blank" rel="noopener">Write my week ${wk} note →</a></p><p class="wn-s">Counts toward your 5% weekly notes: all three parts, on time. English isn't graded.</p>${EXTRA.next?`<div class="next"><b>Coming up</b> ${EXTRA.next}</div>`:""}</div>`}
-/* ---------- practice games, folded ---------- */
-function gamesBox(key,s){const n=s.review.length;return n?`<details class="games" id="${key}-games"><summary><span><b>Practice games</b><small>${n} short ${n==1?"game":"games"} · optional, not graded</small></span></summary><div class="gbody">${s.review.map(([t,id])=>`<h3>${t}</h3>${sorter(id)}`).join("")}</div></details>`:""}
+/* ---------- practice games ---------- */
+function gamesBox(key,s){return s.review.length?`<div class="games" id="${key}-games"><h3 class="gh">Practice games</h3>${s.review.map(([t,id])=>`<h4>${t}</h4>${sorter(id)}`).join("")}</div>`:""}
 function orderSteps(key){const s=L[key],B=(EXTRA.blocks||{})[key];if(!B)return{core:s.steps,extra:[]};
   const used=new Set(B.flatMap(b=>b[1])),find=t=>s.steps.find(x=>x[1]==t);
   const core=s.steps.filter(x=>x[0]=="hook");B.forEach(([lab,ts],j)=>{core.push({part:j+1,label:lab});ts.forEach(t=>core.push(find(t)))});
@@ -269,8 +270,9 @@ function renderLesson(key){
     return `<div class="vrow" id="${key}-vid${i}"><div class="vid">${media}<span class="vtag ${lt?"wk":"bc"}">${lt?"This week":"Before class"}</span><h4>Video ${base+i+1} · ${t}</h4><p>${cov}</p>${status}<span class="teach meta">From slides ${sl}</span></div>${sum?`<div class="vsum"><small>At a glance · Video ${base+i+1}</small>${sum}</div>`:""}</div>`}).join("");
   const map=s.map.map(([sl,what,t,where])=>`<tr><td>${sl}</td><td>${what}</td><td><span class="tag ${TAG[t][0]}">${TAG[t][1]}</span></td><td>${where}</td></tr>`).join("");
   $("#v-"+key).innerHTML=`
-   <div class="lhead"><h2>${s.title}</h2>${quizCard(key)}<div class="goals"><h4>By the end you can</h4><ul>${s.goals.map(g=>`<li>${g}</li>`).join("")}</ul></div></div>
-   <div class="phase">${s.vids.length?`<a href="#${key}-watch"><b>Watch</b><small>${s.vids.length} short videos</small></a>`:""}${s.summary?`<a href="#${key}-watch"><b>Review map</b><small>Nine weeks, one page</small></a>`:""}${s.caseHtml?`<a href="#${key}-case"><b>Practice case</b><small>Six exam questions</small></a>`:""}<a href="#${key}-class"><b>In class</b><small>Brainstorm, discuss, reflect</small></a>${extra.length?`<a href="#${key}-extra"><b>Extra</b><small>If there's time</small></a>`:""}<a href="#${key}-after"><b>Review</b><small>Recap and practice</small></a>${key.endsWith("-2")&&(window.ICMB_FORMS||{})[s.wk]?`<a href="#${key}-checkin"><b>My note</b><small>Submit weekly</small></a>`:""}</div>
+   <div class="lhead"><h2>${s.title}</h2></div>
+   <nav class="phase" aria-label="Parts of this session"><a href="#${key}" data-pane="before"><b>Before</b></a><a href="#${key}-class" data-pane="class"><b>In class</b></a>${extra.length?`<a href="#${key}-extra" data-pane="extra"><b>Extra</b></a>`:""}<a href="#${key}-after" data-pane="after"><b>Review</b></a>${key.endsWith("-2")&&(window.ICMB_FORMS||{})[s.wk]?`<a href="#${key}-checkin" data-pane="note"><b>My note</b></a>`:""}</nav>
+   ${quizCard(key)}<div class="goals"><h4>By the end you can</h4><ul>${s.goals.map(g=>`<li>${g}</li>`).join("")}</ul></div>
    ${beforeBox(key,base)}${summaryBox(key,s)}${s.vids.length?`<h2 class="sec" id="${key}-watch">Watch</h2><p>Short videos, one idea each — the concepts that don't change. Each comes with an at-a-glance summary to check yourself. Current cases and examples happen in class. ${((EXTRA.later||{})[key]||[]).length?`Watch the <b>Before class</b> videos before you come — class starts with your answers to the question at the end of each one. Finish the <b>This week</b> videos before next week.`:`Watch before you come: class starts with your answers to the question at the end of each video.`}</p>
    <div class="vlist">${vids}</div>`:""}
    <h2 class="sec" id="${key}-class">In class</h2><p>${s.vids.length?"Class starts with your answers to the video questions, then you work in groups.":"You work in groups through review and exam practice."} More activities are in Extra.</p>${tot?`<p class="teach meta">Core ≈ ${tot} min${FX?` · Flex ≈ ${MN[FX]||15} min`:""} · 110 min class</p>`:""}
@@ -285,9 +287,12 @@ function renderLesson(key){
    ${(s.map||[]).length?`<table class="stack"><thead><tr><th>Slides</th><th>Content</th><th>Becomes</th><th>Where</th></tr></thead><tbody>${map}</tbody></table>`:""}</div>`;
 }
 
-/* ---------- phase highlight ---------- */
-const phaseSpy=()=>{document.querySelectorAll(".phase").forEach(ph=>{if(!ph.offsetParent)return;const links=[...ph.querySelectorAll('a[href^="#"]')];let cur=links[0];links.forEach(a=>{const t=document.getElementById(a.getAttribute("href").slice(1));if(t&&t.getBoundingClientRect().top<170)cur=a});links.forEach(a=>a.classList.toggle("on",a===cur))})};
-addEventListener("scroll",phaseSpy,{passive:true});addEventListener("hashchange",()=>setTimeout(phaseSpy,60));setTimeout(phaseSpy,300);
+/* ---------- tabs: one part of the session at a time ---------- */
+function setPane(v,k){const ps=[...v.querySelectorAll(":scope>.pane")];if(!ps.some(p=>p.dataset.pane==k))k="before";
+  ps.forEach(p=>{const off=p.dataset.pane!=k;if(off)p.querySelectorAll("video").forEach(x=>x.pause());p.classList.toggle("off",off)});
+  v.querySelectorAll(".phase a").forEach(a=>{const on=a.dataset.pane==k;a.classList.toggle("on",on);on?a.setAttribute("aria-current","true"):a.removeAttribute("aria-current")});
+  const on=v.querySelector(".phase a.on");if(on&&on.parentNode.scrollWidth>on.parentNode.clientWidth)on.parentNode.scrollLeft=on.offsetLeft-60}
+document.addEventListener("click",e=>{const a=e.target.closest('a[href^="#session-"]');if(a&&a.getAttribute("href")==location.hash){e.preventDefault();show()}});
 /* ---------- sorter + timer events ---------- */
 document.addEventListener("click",e=>{
   const o=e.target.closest(".opt");
@@ -375,8 +380,11 @@ function show(){
   const v=VIEWS.find(x=>h==x||h.startsWith(x+"-"))||VIEWS[0];
   VIEWS.forEach(x=>{$("#v-"+x).hidden=x!=v});
   $$(".tab").forEach(t=>t.setAttribute("aria-selected",t.dataset.v==v));
-  const el=h&&h!=v?document.getElementById(h):null;
-  if(el)requestAnimationFrame(()=>el.scrollIntoView({behavior:"smooth"}));else scrollTo(0,0);
+  const box=$("#v-"+v),el=h&&h!=v?document.getElementById(h):null,pn=el&&el.closest(".pane");
+  setPane(box,pn?pn.dataset.pane:"before");
+  const tabs=box.querySelector(".phase"),top=!el||tabs.querySelector(`a[href="#${h}"]`);
+  if(top){const y=tabs.previousElementSibling.getBoundingClientRect().bottom+scrollY-60;scrollTo({top:h==v||!h?0:Math.min(scrollY,Math.max(0,y)),behavior:"instant"})}
+  else requestAnimationFrame(()=>el.scrollIntoView({behavior:"instant"}));
 }
 (()=>{const q=new URLSearchParams(location.search).get("teacher");if(q!==null)store.set("icmb-teacher",q=="0"?"0":"1");if(store.get("icmb-teacher")!="1"){$("#inst").closest(".sw").style.display="none";store.set("icmb-inst","0")}})();
 const inst=$("#inst");inst.checked=store.get("icmb-inst")=="1";document.body.classList.toggle("inst",inst.checked);
