@@ -18,8 +18,14 @@
 </header>
 <section class="hello"><h1>Principles of Marketing</h1><p>Real brands, real trends, real decisions.</p></section>
 <div class="homegrid">
-  <a class="hero" id="cont" href="week-1.html"><span class="tag">Continue</span><span><small id="contwk">Week 1</small><h2 id="conttt">Marketing concepts &amp; planning</h2></span><span class="row"><small id="contmeta">2 sessions</small><span class="open">Open <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></a>
-  <div><div class="shead"><h2>Your term</h2><span class="meta" style="margin:0">Tap a week to open it · dark = where you left off</span></div><div class="term" id="term"></div></div>
+  <div class="hero idea"><div class="idea-t"><small>Marketing is</small><h2>Creating value for consumers and society</h2></div>
+    <svg viewBox="0 0 310 188" role="img" aria-label="Two overlapping circles, consumers and society, with value where they meet">
+      <defs><clipPath id="vclip"><circle cx="98" cy="94" r="92"/></clipPath></defs>
+      <circle cx="98" cy="94" r="92" fill="#1F5A46"/><circle cx="212" cy="94" r="92" fill="#2E7A5E"/>
+      <circle cx="212" cy="94" r="92" fill="#C6F24E" clip-path="url(#vclip)"/>
+      <g text-anchor="middle" font-family="'Inter Tight',Inter,sans-serif"><text x="64" y="100" fill="#fff" font-size="17" font-weight="600">Consumers</text><text x="247" y="100" fill="#fff" font-size="17" font-weight="600">Society</text><text x="155" y="101" fill="#0E3B2E" font-size="20" font-weight="700">Value</text></g>
+    </svg></div>
+  <div><div class="shead"><h2>Your term</h2><span class="meta" style="margin:0">Tap a week to open it. The green one is where you left off.</span></div><div class="term" id="term"></div></div>
 </div>
 </div>
 
@@ -172,7 +178,7 @@
     </div>
     <h4>Finding your way</h4>
     <ul class="rm">
-      <li><b>Home:</b> <i>Continue</i> takes you back to the last week you opened; <i>Your term</i> jumps to any week.</li>
+      <li><b>Home:</b> tap a number under <i>Your term</i> to open that week. The green one is the last week you opened.</li>
       <li><b>Weeks</b> tab: every week's topics, briefs and cases. Use the search box to find a topic, such as "positioning" or "5A".</li>
       <li><b>Cases</b> tab: all the case readings, with the year each was written.</li>
       <li><b>Assessment</b> tab: the exam, the midterm video, the group project, presentations and how each is graded.</li>
@@ -267,7 +273,6 @@ const caseLink=c=>{const y=(c.u.match(/\/(20\d\d)\//)||[])[1];return `<a class="
 const TITLE=["Marketing concepts & planning","Marketing research","Culture & social influence","Psychology & decision-making","Segmentation, targeting & positioning","Product","Price","Place","Promotion","Review & exam preparation"];
 let last=+(store.get("icmb-last")||0);if(!W[last-1]?.lessons)last=1;
 $("#term").innerHTML=W.map(w=>`<button class="wk${w.n==last?" now":""}${w.lessons?" ready":""}" data-go="${w.n}" aria-label="Week ${w.n}: ${SHORT[w.n-1]}${w.lessons?", lessons ready":""}"><b>${w.n}</b><small>${SHORT[w.n-1]}</small></button>`).join("");
-$("#cont").href="week-"+last+".html";$("#contwk").textContent="Week "+last+" of 10";$("#conttt").textContent=TITLE[last-1];$("#contmeta").textContent=W[last-1].t.length+" sessions · lessons, cases and review";
 $("#clos").innerHTML=CLO.map(([a,b,c])=>`<div class="clo"><b>${a}</b><span>${b}</span>${c?`<small>${c}</small>`:""}</div>`).join("");
 
 
