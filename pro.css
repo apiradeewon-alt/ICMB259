@@ -842,3 +842,8 @@ details.call .ptiles{margin:10px 14px}
 .thm:hover{background:var(--soft)}
 .wtop{grid-template-columns:44px minmax(0,1fr) auto auto}
 .topr{display:flex;align-items:center;gap:10px}
+
+.askbox{border:1px solid var(--line);border-radius:16px;background:var(--card);padding:16px 18px;margin-top:14px}
+.askbox small{color:var(--mute);font-weight:600}.askbox h3{font-size:19px;margin:2px 0 6px}.askbox p{margin:0 0 8px;color:var(--ink2)}
+.askbox ul{margin:0;padding-left:20px}.askbox li{margin:6px 0}.askbox li a{font-weight:600;margin-right:4px}
+.ps.ask ul{font-size:.92em;padding-left:1.1em}.ps.ask li{margin:.55em 0}.ps.ask li a{font-weight:600;margin-right:.25em;color:var(--brandT)}
