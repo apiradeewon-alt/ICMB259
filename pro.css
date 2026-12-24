@@ -990,3 +990,16 @@ body .lhero,body .labgrid{max-width:none;padding-left:var(--gut);padding-right:v
 @media(min-width:700px){.ptiles:has(>figure:nth-child(6):last-child){grid-template-columns:repeat(3,minmax(0,1fr))}.phs .ptiles:has(>figure:nth-child(6)){grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:12px 18px}.phs .ptiles:has(>figure:nth-child(6)) img{height:22vh}}
 .ptiles figcaption b{color:var(--ink)}
 .pfig.draw.one{display:grid;justify-items:center;padding:10px}.pfig.draw.one>div{width:100%;max-width:560px}.pfig.draw.one svg{max-width:560px}.sv-v .pfig.draw.one svg{max-height:62vh}
+
+/* step tables and three-step flows */
+.ig-flow.ig-flow3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.ptab{padding:0;overflow:hidden;border-radius:14px}.ptab table.mini-t{margin:0;font-size:15px}
+.ptab table.mini-t th,.ptab table.mini-t td{padding:10px 14px;white-space:normal}.ptab td:first-child{color:var(--ink);font-weight:500}.ptab:not(.nt) td:first-child{width:25%}.ptab tr:last-child td{border-bottom:0}
+.sv-v .ptab table.mini-t{font-size:.86em}
+@media(max-width:600px){.ig-flow.ig-flow3{grid-template-columns:1fr}.ig-flow.ig-flow3>div::after{content:none!important}
+.ptab.nt table.mini-t{font-size:14px}.ptab.nt table.mini-t th,.ptab.nt table.mini-t td{padding:9px 8px}
+.ptab:not(.nt){background:none;overflow:visible}.ptab:not(.nt) table.mini-t,.ptab:not(.nt) tbody{display:block;background:none}.ptab:not(.nt) thead{display:none}
+.ptab:not(.nt) tr{display:block;background:var(--soft);border-radius:14px;padding:11px 14px;margin:0 0 8px}
+.ptab:not(.nt) table.mini-t td{display:block;width:auto!important;border:0;padding:0;font-size:15px;line-height:1.45;color:var(--ink2)}
+.ptab:not(.nt) table.mini-t td:first-child{color:var(--ink)}
+.ptab:not(.nt) td:not(:first-child)::before{content:attr(data-l) ": ";font-weight:600;color:var(--ink)}}
