@@ -16,11 +16,10 @@
   <b>Week 5</b>
   <button class="hp" id="hpres"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg>Present</button>
 </header>
-<div class="wintro">
-  <p class="eyebrow">Week 5 of 10 · 2 sessions</p>
+<div class="wintro"><div class="whero"><p class="eyebrow">Week 5 of 10 · 2 sessions</p>
   <h1>Segmentation, targeting and positioning</h1>
-  <div class="prog"><i style="width:50%"></i></div>
-  <nav class="tabs seg" aria-label="Sessions" role="tablist"><a class="tab" role="tab" href="#session-5-1" data-v="session-5-1">5.1 Segmentation</a><a class="tab" role="tab" href="#session-5-2" data-v="session-5-2">5.2 Targeting &amp; positioning</a></nav>
+  <div class="ticks" role="img" aria-label="Week 5 of 10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i></div></div>
+  <nav class="tabs seg" aria-label="Sessions" role="tablist"><a class="tab" role="tab" href="#session-5-1" data-v="session-5-1"><small>Session 5.1</small><b>Segmentation</b></a><a class="tab" role="tab" href="#session-5-2" data-v="session-5-2"><small>Session 5.2</small><b>Targeting &amp; positioning</b></a></nav>
 </div>
 <main class="band" style="padding-top:18px"><div class="wrap">
 <section id="v-session-5-1" hidden></section>
@@ -225,8 +224,7 @@ function renderLesson(key){
     return `<div class="vrow" id="${key}-vid${i}"><div class="vid">${media}<span class="vtag ${lt?"wk":"bc"}">${lt?"This week":"Before class"}</span><h4>Video ${base+i+1} · ${t}</h4><p>${cov}</p>${status}<span class="teach meta">From slides ${sl}</span></div>${sum?`<div class="vsum"><small>At a glance · Video ${base+i+1}</small>${sum}</div>`:""}</div>`}).join("");
   const map=s.map.map(([sl,what,t,where])=>`<tr><td>${sl}</td><td>${what}</td><td><span class="tag ${TAG[t][0]}">${TAG[t][1]}</span></td><td>${where}</td></tr>`).join("");
   $("#v-"+key).innerHTML=`
-   <div class="lhead"><div><p class="kick">${s.sub}</p><h2>${s.title}</h2></div>
-   <div class="goals"><h4>By the end you can</h4><ul>${s.goals.map(g=>`<li>${g}</li>`).join("")}</ul></div></div>
+   <div class="lhead"><h2>${s.title}</h2><div class="goals"><h4>By the end you can</h4><ul>${s.goals.map(g=>`<li>${g}</li>`).join("")}</ul></div></div>
    <div class="phase">${s.vids.length?`<a href="#${key}-watch"><b>Watch</b><small>${s.vids.length} short videos</small></a>`:""}${s.summary?`<a href="#${key}-watch"><b>Review map</b><small>Nine weeks, one page</small></a>`:""}${s.caseHtml?`<a href="#${key}-case"><b>Practice case</b><small>Six exam questions</small></a>`:""}<a href="#${key}-class"><b>In class</b><small>Brainstorm, discuss, reflect</small></a>${extra.length?`<a href="#${key}-extra"><b>Extra</b><small>If there's time</small></a>`:""}<a href="#${key}-after"><b>Review</b><small>Recap and review games</small></a>${key.endsWith("-2")&&(window.ICMB_FORMS||{})[s.wk]?`<a href="#${key}-checkin"><b>Check-in</b><small>Weekly form</small></a>`:""}</div>
    ${beforeBox(key,base)}${summaryBox(key,s)}${s.vids.length?`<h2 class="sec" id="${key}-watch">Watch</h2><p>Short videos, one idea each — the concepts that don't change. Each comes with an at-a-glance summary to check yourself. Current cases and examples happen in class. ${((EXTRA.later||{})[key]||[]).length?`Watch the <b>Before class</b> videos before you come — class starts with your answers to the question at the end of each one. Finish the <b>This week</b> videos before next week.`:`Watch before you come: class starts with your answers to the question at the end of each video.`}</p>
    <div class="vlist">${vids}</div>`:""}
