@@ -208,7 +208,19 @@ function zoneIn(v,key){if(v.querySelector(":scope>.pane"))return;
   const af=v.querySelector(".pane[data-pane=after]"),nt=af&&af.querySelector(".wnote");let end=af;
   if(nt){const p=mk("note"),z=document.createElement("section");z.className="zone zone-after";z.appendChild(nt);p.appendChild(z);af.after(p);end=p;af.firstElementChild.insertAdjacentHTML("beforeend",`<a class="znext znext-s" href="#${key}-checkin">Next: write my weekly note →</a>`)}
   if(end){const z=end.firstElementChild;if(sn==1&&L["session-"+wk+"-2"])z.insertAdjacentHTML("beforeend",`<a class="znext znext-s" href="#session-${wk}-2">Next: Session ${wk}.2 →</a>`);else if(sn==2&&wk<10)z.insertAdjacentHTML("beforeend",`<a class="znext znext-s" href="week-${wk+1}.html">Next: Week ${wk+1} →</a>`)}
-  v.querySelectorAll(".run").forEach(r=>{let k=0;[...r.children].forEach(c=>{if(c.classList.contains("part"))k++;c.dataset.p=k%2})});}
+  v.querySelectorAll(".run").forEach(r=>{let k=0;[...r.children].forEach(c=>{if(c.classList.contains("part"))k++;c.dataset.p=k%2})});partsIn(v,key)}
+/* phones: the class plan opens one part at a time. Wider screens show every part. */
+const PHONE=matchMedia("(max-width:600px)");
+function partsIn(v,key){const run=v.querySelector(".pane[data-pane=class] .run"),B=(EXTRA.blocks||{})[key];if(!run||!B)return;const ps=[...run.querySelectorAll(":scope>.part")];
+  ps.forEach((p,i)=>{const n=(B[i]||[0,[]])[1].length,b=document.createElement("div");b.className="pbody";b.id=key+"-part"+(i+1);let c=p.nextElementSibling;for(let j=0;j<n&&c;j++){const x=c.nextElementSibling;b.appendChild(c);c=x}p.after(b);
+    p.insertAdjacentHTML("beforeend",`<small class="pn">${n} ${n==1?"step":"steps"}</small>`);
+    if(ps[i+1])b.insertAdjacentHTML("beforeend",`<button type="button" class="pnext" data-to="${i+2}">Next: ${ps[i+1].querySelector("b").textContent} →</button>`);
+    const go=()=>{if(PHONE.matches)openPart(run,p.classList.contains("open")?-1:i,1)};p.addEventListener("click",go);p.addEventListener("keydown",e=>{if(e.key=="Enter"||e.key==" "){e.preventDefault();go()}})});
+  run.addEventListener("click",e=>{const n=e.target.closest(".pnext");if(n)openPart(run,+n.dataset.to-1,1)});
+  const set=()=>ps.forEach(p=>{if(PHONE.matches){p.setAttribute("role","button");p.tabIndex=0;p.setAttribute("aria-controls",p.nextElementSibling.id);p.setAttribute("aria-expanded",p.classList.contains("open"))}else["role","tabindex","aria-controls","aria-expanded"].forEach(a=>p.removeAttribute(a))});
+  openPart(run,0);set();PHONE.addEventListener("change",set)}
+function openPart(run,i,go){const ps=[...run.querySelectorAll(":scope>.part")];ps.forEach((p,j)=>{p.classList.toggle("open",j==i);if(p.hasAttribute("role"))p.setAttribute("aria-expanded",j==i)});
+  if(go&&ps[i]){const y=ps[i].getBoundingClientRect().top+scrollY-132;scrollTo({top:y,behavior:"instant"});ps[i].focus({preventScroll:true})}}
 function todoCount(key){const b=document.getElementById(key+"-before");if(!b)return;const c=[...b.querySelectorAll("input[data-todo]")],d=c.filter(x=>x.checked).length;const el=b.querySelector(".todo-count");el.textContent=d+" of "+c.length+" done";b.classList.toggle("alldone",d==c.length)}
 document.addEventListener("change",e=>{const c=e.target.closest&&e.target.closest("input[data-todo]");if(!c)return;store.set("icmb-todo-"+c.dataset.todo,c.checked?"1":"0");todoCount(c.closest(".before").id.replace(/-before$/,""))});
 document.addEventListener("ended",e=>{const v=e.target;if(!v.dataset||!v.dataset.todo)return;store.set("icmb-todo-"+v.dataset.todo,"1");const c=document.querySelector(`input[data-todo="${v.dataset.todo}"]`);if(c){c.checked=true;todoCount(c.closest(".before").id.replace(/-before$/,""))}},true);
@@ -226,6 +238,8 @@ const NOTE={
 const NOTE_EG=`<details class="wn-eg"><summary>See a sample note</summary><div><p><b>Three ideas to keep</b></p><ul><li>Marketing starts with what people need. Selling starts with what you already have.</li><li>Value = what I get minus what I give up, and I give up more than money.</li><li>A trend needs a reason behind it. A fad is only popular for a short time.</li></ul><p><b>My example</b><br>I took Grab to campus on Tuesday because it was raining. Functional value: I arrived dry and on time. Emotional value: less stress before my presentation. Besides money, it cost me 12 minutes of waiting and the worry that the driver might cancel.</p><p><b>Easy to mix up</b><br>Need and want. I'm thirsty = need. I'd like an iced matcha = want. My test: a need can be met in many ways, a want names one of them.</p></div></details>`;
 function checkinBox(key,wk){const u=(window.ICMB_FORMS||{})[wk],N=NOTE[wk];if(!u||!N)return EXTRA.next&&key.endsWith("-2")?`<div class="checkin"><div class="next"><b>Coming up</b> ${EXTRA.next}</div></div>`:"";if(!key.endsWith("-2")){const k2=key.replace(/-1$/,"-2"),p2=(EXTRA.prep||{})[k2];return key.endsWith("-1")&&L[k2]?(p2?`<p class="checkin-note">📋 Before Session ${wk}.2: ${p2[0].replace(/^Before class\s*·\s*/i,"")}. <a href="#${k2}-before">See what to prepare →</a></p>`:"")+`<p class="checkin-note">📝 Your weekly note is at the end of <a href="#${k2}-checkin">Session ${wk}.2 →</a></p>`:""}
   return `<div class="checkin wnote" id="${key}-checkin"><h3>My weekly note · Week ${wk}</h3><p>About 10 minutes, 100–150 words in all, before next week's class. Keep your notes: in Week 10 you turn them into your exam cheat sheet.</p><ol><li><b>Three ideas to keep</b><span>In your own words, one line each.</span></li><li><b>My example</b><span>${N[0]}</span></li><li><b>Easy to mix up</b><span>Two ideas you could confuse, and how you tell them apart. For example, ${N[1]}.</span></li></ol>${wk==1?NOTE_EG:""}<p><a class="go pri" href="${u.replace(/[?&]embedded=true/,"")}" target="_blank" rel="noopener">Write my week ${wk} note →</a></p><p class="wn-s">Counts toward your 5% weekly notes: all three parts, on time. English isn't graded.</p>${EXTRA.next?`<div class="next"><b>Coming up</b> ${EXTRA.next}</div>`:""}</div>`}
+/* ---------- week map: the whole week on one page, in the second session ---------- */
+function wmapBox(key,wk){const m=EXTRA.wmap;if(!m)return "";return key.endsWith("-2")?`<div class="wmapbox" id="${key}-map"><h3>${m.title}</h3><p>${m.sub}</p>${FIG[m.fig]}</div>`:`<p class="checkin-note">🗺 The whole week on one page: <a href="#${key.replace(/-1$/,"-2")}-map">see the Week ${wk} map →</a></p>`}
 /* ---------- practice games ---------- */
 function gamesBox(key,s){return s.review.length?`<div class="games" id="${key}-games"><h3 class="gh">Practice games</h3>${s.review.map(([t,id])=>`<h4>${t}</h4>${sorter(id)}`).join("")}</div>`:""}
 function orderSteps(key){const s=L[key],B=(EXTRA.blocks||{})[key];if(!B)return{core:s.steps,extra:[]};
@@ -265,7 +279,7 @@ function renderLesson(key){
    ${askBox(key)}<div class="run" style="margin-top:14px">${steps}</div>
    ${extra.length?`<h2 class="sec" id="${key}-extra">Extra</h2><p>Use in class if there's time, or practise on your own. <b>From your life</b> questions need no preparation: think alone for a minute, then talk in pairs. <b>From a case</b> questions work best in groups.${FX?" The one marked <b>Flex</b> fits this class best.":""}</p><button class="go pbtn" data-p="${key}" data-x="1">▶ Present extras</button><div class="run" style="margin-top:14px">${xsteps}</div>`:""}
    <h2 class="sec" id="${key}-after">Review after class</h2>${checkinBox(key,s.wk)}
-   <div class="recap"><h4>Key takeaways</h4><ul>${s.recap.map(r=>`<li>${r}</li>`).join("")}</ul></div>
+   ${wmapBox(key,s.wk)}<div class="recap"><h4>Key takeaways</h4><ul>${s.recap.map(r=>`<li>${r}</li>`).join("")}</ul></div>
    ${s.figs&&!(EXTRA.vfigs||{})[key]?`<h3 style="margin:24px 0 10px">Key visuals</h3><div class="figs">${s.figs.map(k=>`<div>${FIG[k]}</div>`).join("")}</div>`:""}
    ${gamesBox(key,s)}
    <div class="teach" style="margin-top:30px"><h2 class="sec" style="margin-top:0">Where each slide went</h2><p class="meta">Videos hold only concepts that stay true every term; examples that date go live in class or are dropped; quick-check questions move to the after-class review.</p>
@@ -368,7 +382,7 @@ function show(){
   VIEWS.forEach(x=>{$("#v-"+x).hidden=x!=v});
   $$(".tab").forEach(t=>t.setAttribute("aria-selected",t.dataset.v==v));
   const box=$("#v-"+v),el=h&&h!=v?document.getElementById(h):null,pn=el&&el.closest(".pane");
-  setPane(box,pn?pn.dataset.pane:"before");
+  setPane(box,pn?pn.dataset.pane:"before");const pb=el&&el.closest(".pbody");if(pb){const r=pb.parentNode;openPart(r,[...r.querySelectorAll(":scope>.pbody")].indexOf(pb))}
   const tabs=box.querySelector(".phase"),top=!el||tabs.querySelector(`a[href="#${h}"]`);
   if(top){const y=tabs.previousElementSibling.getBoundingClientRect().bottom+scrollY-60;scrollTo({top:h==v||!h?0:Math.min(scrollY,Math.max(0,y)),behavior:"instant"})}
   else requestAnimationFrame(()=>el.scrollIntoView({behavior:"instant"}));
