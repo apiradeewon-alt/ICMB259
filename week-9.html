@@ -34,7 +34,7 @@
 <div class="pres" id="pres" hidden role="dialog" aria-label="Present mode">
  <div class="pbar"><b id="pt"></b><span class="sp"></span><span id="pc"></span><button id="ptim" hidden>⏱ Timer</button><button id="pclose">✕ Close</button></div>
  <div class="ptrack" id="ptrack"></div>
- <div class="pfoot"><button id="pprev">← Back</button><button id="pnext">Next →</button></div>
+ <div class="pfoot"><button id="pprev">← Back</button><button id="pmore" hidden>↓ More</button><button id="pnext">Next →</button></div>
 </div>
 <script src="forms.js"></script>
 <script>
@@ -393,11 +393,22 @@ function openPres(key,xo){
   track.innerHTML=slides.join("");track.querySelectorAll("img[loading]").forEach(i=>i.loading="eager");$("#pt").textContent=s.title;
   $("#pres").hidden=false;document.body.style.overflow="hidden";
   try{document.documentElement.requestFullscreen?.().catch(()=>{})}catch(e){}
-  pIdx=0;track.scrollLeft=0;pUpdate();$("#pnext").focus();requestAnimationFrame(()=>setTimeout(pFit,60));
+  pIdx=0;track.scrollLeft=0;pUpdate();$("#pnext").focus();requestAnimationFrame(()=>setTimeout(pFit,60));if(document.fonts)document.fonts.ready.then(()=>{if(!$("#pres").hidden)pFit()});
 }
-function pFit(){track.querySelectorAll("section.sv").forEach(s=>{const v=s.querySelector(".sv-v");if(!v)return;v.style.zoom="";if(s.scrollHeight<=s.clientHeight+4||v.getBoundingClientRect().height<s.clientHeight-24)return;const z=parseFloat(getComputedStyle(v).zoom)||1;let f=z;for(let i=0;i<6&&v.getBoundingClientRect().height>s.clientHeight-24&&f>z*0.6;i++){f*=Math.max(0.6,(s.clientHeight-24)/v.getBoundingClientRect().height)**0.5*0.98;v.style.zoom=f}})}
+/* fit every slide to the screen: shrink a tall slide a little; if it would get too small to read, keep it full size and let it scroll from the top */
+function pFit1(s){const d=s.firstElementChild;if(!d)return;const st=s.scrollTop,v=d.querySelector(".sv-v"),ph=innerWidth<700||innerHeight<480;d.style.zoom="";if(v)v.style.zoom="";
+  const fits=()=>s.matches(".title")?d.getBoundingClientRect().height<=s.clientHeight-28:s.scrollHeight<=s.clientHeight+1&&s.scrollWidth<=s.clientWidth+1;
+  const seek=(e,lo,hi)=>{for(let z=hi;z>=lo-.001;z-=.04){e.style.zoom=z;if(fits())return true}return false};
+  if(!fits()){const b=v?parseFloat(getComputedStyle(v).zoom)||1:1;
+    if(!(v&&!ph&&seek(v,b*.68,b))){if(v&&!ph)v.style.zoom=b*.75;if(!seek(d,ph?.8:.6,1)){if(ph)d.style.zoom=""}else if(v&&!ph)seek(v,b*.75,b*1.1)||(v.style.zoom=b*.75)}}
+  s.scrollTop=st}
+function pFit(){track.querySelectorAll("section.ps").forEach(pFit1);pMore()}
+function pMore(){const s=track.children[pIdx],m=$("#pmore");if(s&&m)m.hidden=s.scrollHeight-s.clientHeight-s.scrollTop<24}
+let pft;const pRefit=e=>{const s=e.target.closest&&e.target.closest("section.ps");if(!s)return;if(e.type=="toggle"){pFit1(s);pMore();return}clearTimeout(pft);pft=setTimeout(pFit,80)};
+track.addEventListener("load",pRefit,true);track.addEventListener("toggle",pRefit,true);track.addEventListener("scroll",pMore,true);
+$("#pmore").addEventListener("click",()=>{const s=track.children[pIdx];s.scrollBy({top:s.clientHeight*.7,behavior:"smooth"})});
 function pGo(i){pIdx=Math.max(0,Math.min(track.children.length-1,i));track.scrollTo({left:pIdx*track.clientWidth,behavior:"smooth"});pUpdate()}
-function pUpdate(){$("#pc").textContent=`${pIdx+1} / ${track.children.length}`;$("#ptim").hidden=!["disc","brain","debate","refl","act"].includes(pKinds[pIdx]);$("#pprev").disabled=pIdx==0;$("#pnext").disabled=pIdx==track.children.length-1}
+function pUpdate(){$("#pc").textContent=`${pIdx+1} / ${track.children.length}`;$("#ptim").hidden=!["disc","brain","debate","refl","act"].includes(pKinds[pIdx]);$("#pprev").disabled=pIdx==0;$("#pnext").disabled=pIdx==track.children.length-1;pMore()}
 function closePres(){$("#pres").hidden=true;document.body.style.overflow="";try{if(document.fullscreenElement)document.exitFullscreen().catch(()=>{})}catch(e){}}
 let pst;track.addEventListener("scroll",()=>{clearTimeout(pst);pst=setTimeout(()=>{const i=Math.round(track.scrollLeft/track.clientWidth);if(i!=pIdx){pIdx=i;pUpdate()}},80)});
 $("#pnext").addEventListener("click",()=>pGo(pIdx+1));$("#pprev").addEventListener("click",()=>pGo(pIdx-1));$("#pclose").addEventListener("click",closePres);
