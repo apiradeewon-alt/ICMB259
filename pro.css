@@ -1061,3 +1061,6 @@ body .lhero,body .labgrid{max-width:none;padding-left:var(--gut);padding-right:v
 
 /*concept*/
 .askbox .askp{margin:12px 0 0;padding-top:12px;border-top:1px solid var(--line)}.ps.ask .askp{margin-top:1em}
+
+/*five*/
+@media(min-width:900px){.four.five{grid-template-columns:repeat(6,minmax(0,1fr))}.four.five>div{grid-column:span 2}.four.five>div:nth-child(n+4){grid-column:span 3}}
