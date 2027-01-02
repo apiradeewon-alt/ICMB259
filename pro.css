@@ -1116,3 +1116,16 @@ span.csrc{text-decoration:none}
 .steps4.three{grid-template-columns:repeat(3,minmax(0,1fr))}@media(max-width:760px){.steps4.three{grid-template-columns:minmax(0,1fr)}}
 .term .wk.pjt b{font-size:15px;line-height:20px}
 .term .wk i{white-space:nowrap;letter-spacing:-.01em}
+.bridge{margin:12px 0;padding:12px 14px;border-radius:12px;background:var(--mintS);font-size:15.5px;line-height:1.5}.cv-ask{margin:14px 0 10px}.cv-ask ol{margin:6px 0 8px;padding-left:22px}.cv-ans{margin:0 0 16px;border:1px solid var(--line);border-radius:12px;padding:0 12px}.cv-ans summary{cursor:pointer;padding:10px 0;font-weight:600}.cv-ans table{width:100%;border-collapse:collapse;font-size:14px}.cv-ans th,.cv-ans td{text-align:left;vertical-align:top;padding:7px 8px 7px 0;border-top:1px solid var(--line)}.cv-ans tr>th:first-child{color:var(--mute);font-weight:500}.cv-ans p{margin:10px 0 12px}
+.cv-ans table th,.cv-ans table td{padding-left:8px}
+.gc{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0 14px}.gc>div{border-radius:14px;padding:12px 14px;background:var(--mintS)}.gc>.c{background:#FBEAE5}html[data-theme=dark] .gc>.c{background:#3a2622}.gc h4{margin:0 0 6px;font-size:15px}.gc p{margin:0;padding:6px 0;font-size:14px;line-height:1.4;border-top:1px solid rgba(0,0,0,.08)}.gc b{display:block}
+.sv-v .gc p{font-size:15px}.sv-v .gc h4{font-size:17px}
+/* assessment: one colour for each graded item */
+.c-exam{--ac:#DDEFE6;--at:#0E3A2C}.c-proj{--ac:#E6F4C0;--at:#33500B}.c-mid{--ac:#FCE7BF;--at:#6B4300}.c-inc{--ac:#DCE9F7;--at:#173F66}
+html[data-theme=dark] .c-exam{--ac:#1D4034;--at:#BFEBD6}html[data-theme=dark] .c-proj{--ac:#37470F;--at:#DDF59A}html[data-theme=dark] .c-mid{--ac:#4B3610;--at:#FFDc94}html[data-theme=dark] .c-inc{--ac:#1E3A57;--at:#BFDCFA}
+.agrid>a[class^=c-]{background:var(--ac);border-color:transparent}.agrid>a[class^=c-] b,.agrid>a[class^=c-] span{color:var(--at)}
+#v-assess details.acard>summary.haspc{grid-template-columns:auto minmax(0,1fr) auto}.pc{display:grid;place-items:center;min-width:54px;height:44px;padding:0 8px;border-radius:12px;background:var(--ac);color:var(--at);font:700 18px "Inter Tight",sans-serif}
+.acard[class*=c-]:not(.c-non) .abody .four>div,.acard[class*=c-]:not(.c-non) .steps4>div{background:var(--ac)}.acard:not(.c-non) .steps4>div{color:var(--at)}
+.ah{margin:26px 0 10px;font-size:16px;color:var(--mute)}
+.sub{border-top:1px solid var(--line)}.sub:first-of-type{margin-top:14px}.sub>summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:48px;padding:6px 0;font-weight:600}.sub>summary::-webkit-details-marker{display:none}.sub>summary::after{content:"+";font:500 22px Inter,sans-serif;color:var(--mute)}.sub[open]>summary::after{content:"–"}.sub>div{padding:0 0 14px}.sub>div>p:first-child{margin-top:0}.sub .four,.sub .steps4{margin-top:0}.sub .peer{margin-top:0}.sub .peer h4{display:none}
+.acth{margin:18px 0 8px;font-size:18px}
