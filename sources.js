@@ -13,6 +13,8 @@ const FSRC={
 };
 function addSrc(FIG,w){for(const[k,v]of Object.entries(FSRC["w"+w]||{}))if(FIG[k])FIG[k]+=`<p class="fsrc">${v}</p>`}
 const PIC={
+ "w6-pk-promote.jpg":["Gawatt / Backbone Branding","https://packageinspiration.com/gawatt-emotions/"],
+ "w6-pk-reuse.jpg":["Samsung","https://news.samsung.com/global/samsung-to-introduce-eco-packaging-for-its-lifestyle-tv-lineup"],
  "w6-r-banana.jpg":["E-mart","https://time.com/5361209/banana-hack"],
  "w6-r-wickes.jpg":["Wickes / Iris","https://www.thedrum.com/news/2017/08/24/wickes-raises-awareness-skin-cancer-offering-tradespeople-sun-cream-paint-pot"],
  "w8-makro-deskshop.jpg":["Makro Colombia / VML","https://www.vml.com/work/deskshops"],
@@ -32,7 +34,9 @@ const PIC={
  "w9-bv-tv.jpg":["belVita / Droga5","https://www.mediapost.com/publications/article/219566/belvita-uses-3d-printing-for-campaign-trophies.html"],
  "w9-bv-swag.jpg":["belVita / Droga5","https://lbbonline.com/news/get-some-belvita-swag-with-virtual-morningwin-shop"]
 };
-function creditPics(){document.querySelectorAll('figure img[src^="img/"]').forEach(i=>{const c=PIC[i.getAttribute("src").slice(4)],f=i.closest("figure");if(!c||c[2]||f.querySelector(".csrc"))return;let k=f.querySelector("figcaption");if(!k){k=document.createElement("figcaption");f.appendChild(k)}k.insertAdjacentHTML("beforeend",` <a class="csrc" href="${c[1]}" target="_blank" rel="noopener">Source: ${c[0]}</a>`)})}
+const BRAND={"w5-p-paper.jpg": "Double A", "w4-p-dyson.jpg": "Dyson Zone", "w4-p-garden.jpg": "aspara", "w4-p-robot.jpg": "Ninebot", "w4-p-shoe.jpg": "Panasonic", "w5-p-bear.jpg": "Build-A-Bear Workshop", "w5-p-domino-reg.jpg": "Domino’s", "w5-p-downy.jpg": "Downy", "w5-p-ff.jpg": "Fitness First", "w5-p-lefty.jpg": "Lefty’s", "w5-p-moon.jpg": "Wildalp", "w5-p-right.jpg": "The Right Stuff", "w5-p-thredup.jpg": "thredUP", "w6-f-avert.jpg": "Kleenex Avert", "w6-f-carton.jpg": "Kellogg’s Special K", "w6-f-cereal.jpg": "Kellogg’s Breakfast Mates", "w6-f-yogurt.jpg": "Clairol", "w7-p-glasses.jpg": "Ray-Ban Stories", "w7-t-grab.jpg": "Uber", "w8-d-chat.jpg": "Jumbo", "w8-t-golf.jpg": "PGA TOUR Superstore", "w9-t-sample.jpg": "Jumbo", "w9-t-inspire.jpg": "Nike", "w9-t-placement.jpg": "CP", "w3-p-camera.jpg": "Panasonic Lumix", "w5-p-car-beh.jpg": "Mitsubishi", "w5-p-car-demo.jpg": "Toyota Alphard", };
+const SHORT={"w6-pk-promote.jpg": "Backbone Branding", "w6-pk-reuse.jpg": "Samsung Newsroom, 2020", "w6-r-banana.jpg": "TIME", "w6-r-wickes.jpg": "Iris", "w8-makro-deskshop.jpg": "VML", "w8-pimkie-photo.jpg": "Happiness Brussels", "w9-t-aware.jpg": "@TheEllenShow, 2014", "w9-t-appeal.jpg": "Leo Burnett", "w9-t-ruavieja1.jpg": "Leo Burnett Madrid", "w9-t-hillhouse.jpg": "Ad Addict", "w9-t-kfc.jpg": "VML", "w9-t-dyson.jpg": "Amarin TV", "w9-bv-tv.jpg": "Droga5"};
+function creditPics(){document.querySelectorAll('figure img[src^="img/"]').forEach(i=>{const n=BRAND[i.getAttribute("src").slice(4)],k=i.closest("figure").querySelector("figcaption");if(n&&k&&!k.querySelector(".csrc"))k.insertAdjacentHTML("beforeend",` <span class="csrc">Brand: ${n}</span>`)});document.querySelectorAll('figure img[src^="img/"]').forEach(i=>{const f=i.getAttribute("src").slice(4),n=SHORT[f],k=i.closest("figure").querySelector("figcaption");if(n&&k&&!k.querySelector(".cin"))k.insertAdjacentHTML("beforeend",` / <a class="cin" href="${PIC[f][1]}" target="_blank" rel="noopener">${n}</a>`)})}
 document.addEventListener("DOMContentLoaded",()=>setTimeout(creditPics,0));
 // tabs inside one key idea (works on the page and in Present)
 document.addEventListener("click",e=>{const b=e.target.closest(".tset-b button");if(!b)return;const s=b.closest(".tset");s.querySelectorAll(".tset-b button").forEach(x=>x.setAttribute("aria-pressed",x===b));s.querySelectorAll(".tset-p>section").forEach(x=>x.classList.toggle("on",x.dataset.p===b.dataset.t))});

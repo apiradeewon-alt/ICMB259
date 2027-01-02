@@ -10,6 +10,7 @@
 <script src="theme.js"></script>
 <script src="quiz.js"></script>
 <script src="quiz-index.js"></script>
+<script src="calendar.js"></script>
 </head>
 <body class="hub">
 
@@ -27,7 +28,7 @@
       <circle cx="212" cy="94" r="92" fill="#C6F24E" clip-path="url(#vclip)"/>
       <g text-anchor="middle" font-family="'Inter Tight',Inter,sans-serif"><text x="62" y="101" fill="#fff" font-size="18.5" font-weight="600">Consumers</text><text x="248" y="101" fill="#fff" font-size="18.5" font-weight="600">Society</text><text x="155" y="101" fill="#0E3B2E" font-size="21.5" font-weight="700">Value</text></g>
     </svg></div>
-  <div><div class="shead"><h2>Your term</h2><span class="meta" style="margin:0">Tap a week to open it. The green one is where you left off.</span></div><div class="term" id="term"></div></div>
+  <div><div class="shead"><h2>Your term</h2><span class="meta" style="margin:0" id="termnote">Tap a week to open it. The green one is where you left off.</span></div><div class="term" id="term"></div><div id="keydates"></div></div>
 </div>
 </div>
 
@@ -97,7 +98,7 @@
   <div class="panel" style="margin-bottom:18px">
     <p class="ey">Midterm · Individual · 15%</p>
     <h2>Consumer in the Wild: Trend Opportunity Snapshot</h2>
-    <p style="margin:0">Five slides with a video of you presenting on each one, 5 minutes maximum in total. Marked out of 20, worth 15% of your grade. Due date announced in class. Find one emerging consumer behaviour in Thailand, explain why it's happening, and show the business opportunity it creates.</p>
+    <p style="margin:0">Five slides with a video of you presenting on each one, 5 minutes maximum in total. Marked out of 20, worth 15% of your grade. Due date announced in class. There is a special consultation class for this video just before week 5: bring your trend and the evidence you have so far. Find one emerging consumer behaviour in Thailand, explain why it's happening, and show the business opportunity it creates.</p>
     <p class="tplb"><a class="go" href="https://apiradeewon-alt.github.io/ICMB259/files/Trend-Snapshot-Template.pptx" target="_blank" rel="noopener">Download the template</a><a class="go" href="https://apiradeewon-alt.github.io/ICMB259/files/Trend-Snapshot-Example.pdf" target="_blank" rel="noopener">See an example</a><span class="meta">PowerPoint file with tips in the notes. It also opens in Canva.</span></p>
     <div class="four five">
       <div><b>1 · The trend</b><small>about 0:45</small><br>Who started it, and who is following: “A small group started doing something new. Now more people are following, because of a reason.”</div>
@@ -126,19 +127,21 @@
   <div class="panel" style="margin-bottom:18px">
     <p class="ey">Group · 35% · Final presentation in week 12</p>
     <h2>Group project: a real brand, a real brief</h2>
-    <p style="margin:0">Each term, your team works on a brief from one real brand, announced in week 1. Investigate the market and recommend how its product should be marketed to its most promising customers. Groups of 6–7; send your member names in the LINE group by the end of week 2. Meet your instructor for project consultations in weeks 5–6 and week 11; the final presentation is in week 12. Dates and times are in Google Classroom. Scores can differ within a group, based on peer evaluation.</p>
+    <p style="margin:0">Each term, your team works on a brief from one real brand, announced in week 1. Investigate the market and recommend how its product should be marketed to its most promising customers. Groups of 6–7; send your member names in Google Classroom by the end of week 2. The final presentation is in week 12. Scores can differ within a group, based on peer evaluation.</p>
+    <div id="client" class="client" hidden></div>
+    <h4 style="margin:0 0 -6px">Three checkpoints before you present</h4>
+    <div class="steps4 three"><div><span>1</span><b>Before week 5 · Research plan</b>Hand in one page per group: what you want to find out, who you will ask and how many, interview or survey, and your full list of questions for customers.</div><div><span>2</span><b>Week 9 · Share your results</b>Bring what your interviews or survey found: the main patterns, a few real answers, and what they mean for the brand. Use the feedback in your campaign.</div><div><span>3</span><b>Week 11 · Consultation</b>Show your plan to your instructor and fix the weak points before the final presentation.</div></div>
+    <h4 style="margin:14px 0 0">Your plan answers four questions</h4>
     <div class="four">
       <div><b>1 · Who</b>should the brand focus on? Find the customer group with the best opportunity: who has the problem, who influences the purchase, what they need and care about.</div>
       <div><b>2 · Why</b>would they choose it? Build a clear value proposition and positioning: which problem, which benefit matters most, why choose it over alternatives.</div>
       <div><b>3 · How</b>should it go to market? Recommend the 4Ps. You don't have to accept the current product, price, channels or ideas — say what will work and why.</div>
       <div><b>4 · Show</b>your idea. Bring the strategy to life with one execution: packaging, social content, a short video, a store display, a campaign or launch event.</div>
     </div>
-    <div class="two" style="margin:0 0 12px">
-      <div><h4 style="margin:0 0 4px">Research evidence · 10</h4><p style="margin:0">What you found out yourselves: visits, photos you took, interviews or a survey, with the date and place. Say what each piece tells the brand.</p></div>
-      <div><h4 style="margin:0 0 4px">Final presentation · 25</h4><p style="margin:0">Your recommendation: who, why, how and one execution, and your answers to questions.</p></div>
-    </div>
+    <!--rub--><div class="rub"><div><h4>Research evidence <b>10</b></h4><ul><li><span>Quantity and relevance: enough of your own evidence, all of it about this brand and its customers</span><b>5</b></li><li><span>Quality of the research and the insight: done carefully, and it tells the brand something useful</span><b>5</b></li></ul></div><div><h4>Final presentation <b>25</b></h4><ul><li><span>Market analysis and positioning: market, competitors, SWOT, target and positioning statement</span><b>5</b></li><li><span>Product idea: a new product, edition, colour or collaboration, or a strong case for a current product, that fits the positioning</span><b>5</b></li><li><span>Campaign: objectives, big idea, communication, channels and timeline</span><b>10</b></li><li><span>Delivery: how you present and answer questions</span><b>5</b></li></ul></div></div><!--/rub-->
     <p style="margin:0"><b>The key rule:</b> don't just tell us what you think — show us what you found. Use observations, interviews, surveys, market information or competitor examples. A strong project connects evidence → customer insight → marketing decision → creative execution.</p>
     <p style="margin:10px 0 0"><b>On the day:</b> be ready for questions — why this segment over others, what evidence shows customers want it, what could make the plan fail, and how you'd know after three months whether it worked. Peer evaluation follows the presentation.</p>
+    <!--peer--><div class="peer" id="peer"><h4>Peer evaluation</h4><p>After the final presentation, you rate each teammate from 1 to 5 on their share of the work, meeting deadlines, and joining discussions. Ratings are private. Your average decides how much of the group's project score you keep.</p><table><thead><tr><th>Your average</th><th>You lose</th><th>If your group gets 30 out of 35</th></tr></thead><tbody><tr><td>4.0–5.0</td><td>Nothing</td><td>30</td></tr><tr><td>3.0–3.9</td><td>10%</td><td>27</td></tr><tr><td>2.0–2.9</td><td>30%</td><td>21</td></tr><tr><td>Below 2.0</td><td>50%</td><td>15</td></tr></tbody></table><p class="meta">If you rate someone below 3, give a real example. Your instructor checks before any marks are taken off. If a teammate stops helping, tell your instructor early, not at the end.</p></div><!--/peer-->
   </div>
 
   <div class="panel" style="margin-bottom:18px">
@@ -178,7 +181,7 @@
   <div class="panel" style="margin-bottom:18px">
     <p class="ey">Throughout the term</p>
     <h2>Participation and penalties</h2>
-    <p style="margin:0"><b>Participation:</b> share real-life marketing news or experiences related to the course, in class or in the LINE group.</p>
+    <p style="margin:0"><b>Participation:</b> share real-life marketing news or experiences related to the course in class.</p>
     <p style="margin:8px 0 0"><b>Penalties:</b> missing a class and group discussion; not completing the weekly check-ins (marked as absent); being a free rider in your group.</p>
   </div>
 
@@ -252,9 +255,9 @@ const W=[
  brief:"Choose one brand with a serious problem in its distribution channels or retail experience. Describe the problems, suggest alternative channels or how its channels can connect better (omnichannel), and propose how to improve its offline and online channels for a better consumer experience."},
 {n:9,m:"on",flag:"Presentation",lessons:1,t:[["Communication Process",["Communication process","Message design","Successful campaigns","Idea pitch"]],["Communication Tools",["Communication mix, 5A and IMC","Presentation: show the campaign"]]],
  brief:"Choose an everyday product whose ads all look alike (detergent, toothpaste, shampoo…) and make it extraordinary. Session 1: pitch the idea in 2 minutes — what's wrong with current ads, the insight and the one line — and get feedback. Session 2: show it built as a 60-second ad video, a 6–8 frame storyboard or a 90-second live role play, with the channels and tools across the 5A path, tagline and call to action."},
-{n:10,m:"on",flag:"Exam review",lessons:1,t:[["Course review",["Nine weeks on one page","Concepts that get mixed up","What the final exam asks"]],["Exam practice",["Mock case: six exam-style questions on STP and the 4Ps","Exam drill and peer marking"]]]}];
+{n:10,m:"on",flag:"Exam review",lessons:1,t:[["Course review",["Nine weeks on one page","Concepts that get mixed up","What the final exam asks"]],["Exam practice",["At home: a mock case with six exam-style questions on STP and the 4Ps"]]]}];
 
-const SHORT=["Concepts","Research","Culture","Decisions","STP","Product","Price","Place","Promotion","Finals"];
+const SHORT=["Concepts","Research","Culture","Decisions","STP","Product","Price","Place","Promotion","Review"];
 const KB="https://kerinmarketing.com/";
 const C=[
 ["K","Marketing in 2026: Strategy Meets Special Sauce",KB+"2026/01/12/marketing-in-2026-strategy-meets-special-sauce/",[1],"What marketing does today and why authenticity matters"],
@@ -291,7 +294,25 @@ const caseLink=c=>{const y=(c.u.match(/\/(20\d\d)\//)||[])[1];return `<a class="
 /* ---------- term strip + weeks ---------- */
 const TITLE=["Marketing concepts & planning","Marketing research","Culture & social influence","Psychology & decision-making","Segmentation, targeting & positioning","Product","Price","Place","Promotion","Review & exam preparation"];
 let last=+(store.get("icmb-last")||0);if(!W[last-1]?.lessons)last=1;
-$("#term").innerHTML=W.map(w=>`<button class="wk${w.n==last?" now":""}${w.lessons?" ready":""}" data-go="${w.n}" aria-label="Week ${w.n}: ${SHORT[w.n-1]}${w.lessons?", lessons ready":""}"><b>${w.n}</b><small>${SHORT[w.n-1]}</small></button>`).join("");
+const CAL=(()=>{const D=s=>{const[y,m,d]=s.split("-");return new Date(y,m-1,d)},now=new Date();now.setHours(0,0,0,0);const T=(window.ICMB_TERMS||[]).find(x=>D(x.end)>=now);if(!T)return null;
+  const s=D(T.start),f=d=>d.getDate()+" "+d.toLocaleString("en-GB",{month:"short"}),off=(T.off||[]).map(h=>+D(h[0])),by={};
+  if(T.days){const c=[];for(let d=new Date(s);d<=D(T.last);d.setDate(d.getDate()+1))if(T.days.includes(d.getDay())&&!off.includes(+d))c.push(new Date(d));
+    const P=[...(window.ICMB_PLAN||[])];by.lost=P.length-c.length;for(let i=by.lost;i>0;i--){const x=P.indexOf("C");if(x<0)break;P.splice(x,1)}
+    c.forEach((d,n)=>{const k={C:11,P:12}[P[n]]||P[n]||11;(by[k]=by[k]||[]).push(d)})}
+  const wk=n=>(by[n]||[]).map((d,i,c)=>c[i+1]&&c[i+1].getMonth()==d.getMonth()?d.getDate():f(d)).join(", ");
+  const k=[...Object.entries(window.ICMB_SPECIAL||{}).flatMap(([c,x])=>(by[c]||[]).flatMap(d=>x.map(([a,u])=>[d,a,u]))),...(T.dates||[]).map(([d,x,u])=>[D(d),x,u]),...(T.off||[]).map(([d,x])=>[D(d),x,""])].sort((a,b)=>a[0]-b[0]);
+  const nxc=[...Array(12)].map((_,i)=>[i+1,(by[i+1]||[]).find(d=>d>=now)]).filter(x=>x[1]).sort((a,b)=>a[1]-b[1])[0],cur=now<s||!nxc?0:nxc[0],DN=["Sundays","Mondays","Tuesdays","Wednesdays","Thursdays","Fridays","Saturdays"];
+  return{T,f,k,now,wk,cur,first:n=>by[n]?+by[n][0]:0,lost:by.lost>0,soft:T.soft&&D(T.soft)>=now?f(D(T.soft)):"",span:T.days?T.days.map(d=>DN[d]).join(" and "):"starts "+f(s)}})();
+const hot=CAL&&CAL.T.days&&CAL.now>=new Date(CAL.T.start+"T00:00")?CAL.cur:last,day=n=>CAL&&CAL.wk(n)?`<i>${CAL.wk(n)}</i>`:CAL&&CAL.T.days&&n==11?"<i>day to be set</i>":"";
+const tiles=W.map(w=>({at:CAL&&CAL.first(w.n)||w.n,h:`<button class="wk${w.n==hot?" now":""}${w.lessons?" ready":""}" data-go="${w.n}" aria-label="Week ${w.n}: ${SHORT[w.n-1]}${CAL&&CAL.wk(w.n)?", "+CAL.wk(w.n):""}${w.lessons?", lessons ready":""}"><b>${w.n}</b><small>${SHORT[w.n-1]}</small>${day(w.n)}</button>`}));
+if(CAL)[[11,"Consult"],[12,"Present"]].forEach(([n,x])=>tiles.push({at:CAL.first(n)||(CAL.T.days?9e15:n),h:`<a class="wk pjt${n==hot?" now":""}" href="#assess-project"><b>${x}</b><small>Project</small>${day(n)}</a>`}));
+$("#term").innerHTML=tiles.sort((a,b)=>a.at-b.at).map(x=>x.h).join("");
+if(CAL){$("#term").classList.add("dated");
+  $("#termnote").textContent=`${CAL.T.name}, ${CAL.span}. ${CAL.T.days&&CAL.cur?"Green is where we are now.":"Tap a week to open it."}`;
+  const nx=CAL.k.find(k=>k[0]>=CAL.now);
+  if(CAL.k.length)$("#keydates").innerHTML=`<details class="kd"><summary><span><b>Key dates</b>${nx?`Next: ${CAL.f(nx[0])}, ${nx[1]}`:""}</span></summary><ul>${CAL.k.map(([d,x,u])=>`<li${u?"":' class="off"'}><span>${CAL.f(d)}</span>${u?`<a href="${u}">${x}</a>`:`<b>${x}</b>`}</li>`).join("")}</ul>${CAL.soft?`<p class="meta">Class dates after ${CAL.soft} may still change.</p>`:""}</details>`;
+  const c=CAL.T.client,el=$("#client");if(c&&el){el.hidden=false;const ds=CAL.k.filter(k=>k[2]=="#assess-project").map(k=>`<li><b>${CAL.f(k[0])}</b> ${k[1].replace(c.name+" ","").replace(/^./,m=>m.toUpperCase())}</li>`);if(CAL.lost)ds.push("<li><b>Week 11</b> Project consultation, day announced in class</li>");if(CAL.wk(11))ds.push(`<li><b>${CAL.wk(11)}</b> Project consultation</li>`);if(CAL.wk(12))ds.push(`<li><b>${CAL.wk(12)}</b> Final presentations</li>`);
+    el.innerHTML=`<h4>This term: ${c.name}</h4><p>${c.about}</p><p><b>Your task:</b> ${c.task}</p><ul>${ds.join("")}</ul>${c.brief?`<p><a class="go" href="${c.brief}">Read the full brief →</a></p>`:""}<p class="meta">${c.note}</p>`}}
 $("#clos").innerHTML=CLO.map(([a,b,c])=>`<div class="clo"><b>${a}</b><span>${b}</span>${c?`<small>${c}</small>`:""}</div>`).join("");
 
 
